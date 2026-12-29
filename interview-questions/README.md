@@ -4,9 +4,9 @@
 
 ## Expanded subjects
 
-**Linux** · [Basic to Advanced](linux-concepts.md) · [Scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
+**Linux · 140** · [Basic to Advanced](linux-concepts.md) · [Scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
 
-**Bash** · [Basic to Advanced](bash-concepts.md) · [Scenarios and tricky](bash-scenarios-and-tricky.md) · [Debug](../cheatsheets/bash.md)
+**Bash · 145** · [Basic to Advanced](bash-concepts.md) · [Scenarios and tricky](bash-scenarios-and-tricky.md) · [Debug](../cheatsheets/bash.md)
 
 **Networking** · [Basic to Advanced](networking-concepts.md) · [Scenarios and tricky](networking-scenarios-and-tricky.md) · [Debug](../cheatsheets/networking.md)
 

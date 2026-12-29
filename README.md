@@ -18,9 +18,13 @@
 - [Scenarios 30](interview-questions/linux-scenarios-and-tricky.md#scenarios) · [Tricky 25](interview-questions/linux-scenarios-and-tricky.md#tricky) · [Six labs](interview-questions/linux-scenarios-and-tricky.md#labs)
 - [Debugging cheatsheet](cheatsheets/linux.md) · [Rapid revision](interview-questions/linux-concepts.md#quick-revision) · [Expansion queue](PROGRESS.md#expansion-queue)
 
-### Next subjects
+### Bash · 145 questions
 
-**[Bash](interview-questions/bash-concepts.md)** · [Basic](interview-questions/bash-concepts.md#basic) · [Intermediate](interview-questions/bash-concepts.md#intermediate) · [Advanced](interview-questions/bash-concepts.md#advanced) · [Scenarios](interview-questions/bash-scenarios-and-tricky.md#scenarios) · [Tricky](interview-questions/bash-scenarios-and-tricky.md#tricky) · [Debug](cheatsheets/bash.md)
+- [Concepts](interview-questions/bash-concepts.md) · [Basic 30](interview-questions/bash-concepts.md#basic) · [Intermediate 30](interview-questions/bash-concepts.md#intermediate) · [Advanced 25](interview-questions/bash-concepts.md#advanced)
+- [Scenarios 30](interview-questions/bash-scenarios-and-tricky.md#scenarios) · [Tricky 30](interview-questions/bash-scenarios-and-tricky.md#tricky) · [Eight labs](interview-questions/bash-scenarios-and-tricky.md#labs)
+- [Debugging cheatsheet](cheatsheets/bash.md) · [Rapid revision](interview-questions/bash-concepts.md#quick-revision) · [Predict output](interview-questions/bash-scenarios-and-tricky.md#b506)
+
+### Next subjects
 
 **[Networking](interview-questions/networking-concepts.md)** · [Basic](interview-questions/networking-concepts.md#basic) · [Intermediate](interview-questions/networking-concepts.md#intermediate) · [Advanced](interview-questions/networking-concepts.md#advanced) · [Scenarios](interview-questions/networking-scenarios-and-tricky.md#scenarios) · [Tricky](interview-questions/networking-scenarios-and-tricky.md#tricky) · [Debug](cheatsheets/networking.md)
 

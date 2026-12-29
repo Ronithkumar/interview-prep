@@ -2,7 +2,7 @@
 
 [Home](../README.md)
 
-Reviewed 2026-12-29. Follow a question’s reference ID directly to its technical source. Linux uses named links beside answers and a combined index. Earlier reference indexes include search terms. Each focused round ends with its own reading list. No public report is treated as authoritative product documentation.
+Reviewed 2026-12-29. Follow a question’s reference ID directly to its technical source. Linux and Bash use named links beside answers and a combined index for each subject. Earlier reference indexes include search terms. Each focused round ends with its own reading list. No public report is treated as authoritative product documentation.
 
 - [Interview evidence and access status](INTERVIEW-EXPERIENCES.md)
 - [Research method](RESEARCH-LOG.md)

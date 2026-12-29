@@ -130,6 +130,48 @@ Links, permissions and discarded output.
 
 Inodes and choosing Linux performance diagnostics.
 
+## E22
+
+[LeetCode · Fortinet DevOps](https://leetcode.com/discuss/post/2106839/fortinet-sde-12-devops-sunnyvale-may-2022/)
+
+A shell-based system report covering memory, CPU and process counts. The host health exercise is an independent adaptation.
+
+## E23
+
+[LeetCode · Amazon System Development Engineer, Chennai](https://leetcode.com/discuss/post/6044784/)
+
+Finding patterns and files as part of a Linux scripting round. The literal-search and traversal cases expand on those themes.
+
+## E24
+
+[Glassdoor · Ascendeum](https://www.glassdoor.co.in/Interview/1-Write-a-shell-script-that-takes-a-string-as-input-and-reverses-it-2-Based-on-the-%E2%80%9CHarry-Potter-Docx%E2%80%9D-File-a-Create-QTN_7623626.htm)
+
+Text reversal, counting input and ordering files by size. The exercises here use synthetic plain text and directories.
+
+## E25
+
+[GeeksforGeeks · Qualys campus interview](https://www.geeksforgeeks.org/interview-experiences/qualys-interview-experience-on-campus/)
+
+A timed assessment included a Bash task. The account does not give the exact task. Used for the timed exercise format only.
+
+## E26
+
+[Glassdoor · DevOps and Kubernetes question listing](https://www.glassdoor.co.in/Interview/devops-engineer-kubernetes-interview-questions-SRCH_KO0%2C26.htm)
+
+A public listing includes filtering processes by memory usage. This is an aggregate listing. The threshold and test data in this handbook are original.
+
+## E27
+
+[LeetCode · Zoho SRE](https://leetcode.com/discuss/post/7374078/zoho-sre-role-freshers-nov-2025-by-anony-yiv9/)
+
+A Linux scripting exercise ran alongside an interview. The report informed the explain-as-you-work practice format.
+
+## E28
+
+[LeetCode · Q2 platform engineering](https://leetcode.com/discuss/post/7614849/)
+
+Mentions Bash scripting as an interview area. No exact question is attributed to the author.
+
 ## Access limits
 
-AmbitionBox blocked automated access through robots.txt. No questions were attributed to it. Glassdoor coverage is limited to three accessible public pages, E8, E19 and E20. The two Reddit excerpts provide context only. Duplicate URLs and syndicated versions are counted once. No login-only posts, private interview material or scraped question banks are included.
+AmbitionBox blocked automated access through robots.txt. No questions were attributed to it. Glassdoor coverage is limited to public pages E8, E19, E20, E24 and the aggregate listing E26. The two Reddit excerpts provide context only. Duplicate URLs and syndicated versions are counted once. No login-only posts, private interview material or scraped question banks are included.

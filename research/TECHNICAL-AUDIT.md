@@ -2,6 +2,22 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Bash expansion
+
+The folder-only revision `e1bee31` consolidated 35 top-level folders into five. Inventory comparison against `6b2cd67` preserved all 442 question texts, 372 external destinations and 103 fenced examples. A new question index and the shared cheatsheet index replaced the old subject navigation. The move changed bookmarks to former numbered subject paths.
+
+The Bash expansion starts from the merged cleanup at `259171d`. All 31 previous Bash IDs, prompts and technical URLs were compared against the new pages. This revision adds 114 questions, giving 30 Basic, 30 Intermediate, 25 Advanced, 30 scenarios and 30 tricky questions. Each has an answer and follow-up. The eight labs, 52 revision links and 30 runbook copies are excluded from the primary count.
+
+- The repository contains 556 primary prompts including 115 incidents. The offline checker found 80 Markdown pages, 2,742 internal links and 409 distinct external URLs. It checks IDs, prompt text duplicates, local destinations, heading fragments, category placement and incident card coverage.
+- Checked retrieval of all 60 distinct technical URLs used in the Bash study and debugging pages. Seven additional public interview sources were opened, including an aggregate listing and accounts that mention a round without giving the question. They inform themes and format only. The GNU Bash web pages attempted in this pass and the AmbitionBox interview page were unavailable. The distributed Bash manual and Debian manual were accessible.
+- Parsed all 145 Bash fences with `bash -n`. There were 125 distinct blocks. Syntax checking alone cannot establish runtime behavior.
+- Executed the 24 new incident probes and 25 new output puzzles directly from the generated Markdown. All 49 matched their expected stdout in separate temporary directories using Bash 5.2.37, a clean environment, C locale and GNU/Linux utilities. The JSON fixtures used jq 1.7.
+- Separately checked the stage capture example, Lab A, behavior behind B501–B505 and the earlier B402 and B403 probes. Under the tested Linux setup the early-close example produced producer status 141 and consumer status zero. Scheduling and producer behavior can affect that example.
+- Checked a synthetic threshold fixture with two qualifying records and one malformed record. Ran five synthetic release-gate cases. The marker was created only for a successful build, functioning logger and valid output.
+- Compared related cases. The Bash cron incident covers invocation and execution context. Linux covers timer state. The Bash lock incident covers writer reconciliation. The advanced lock question explains descriptor lifetime. The CI questions distinguish shell status from decisions made by an external runner.
+
+These tests did not use a live Jenkins or GitHub Actions runner, active scheduler, production service, remote host or real credentials. ShellCheck and Bats were documented but unavailable for execution. No physical phone or independent peer review was used. Shell implementations, cron variants, locale behavior and tool versions can differ.
+
 ## Linux expansion
 
 The baseline was GitHub main at `2641c75`. The former ten Linux pages are consolidated into two interview pages and one separate cheatsheet. All 34 existing question IDs and prompts were checked against the baseline. All previously cited technical URLs in those questions were retained. Use the new links in the home page if an old bookmark breaks.
