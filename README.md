@@ -24,9 +24,13 @@
 - [Scenarios 30](interview-questions/bash-scenarios-and-tricky.md#scenarios) · [Tricky 30](interview-questions/bash-scenarios-and-tricky.md#tricky) · [Eight labs](interview-questions/bash-scenarios-and-tricky.md#labs)
 - [Debugging cheatsheet](cheatsheets/bash.md) · [Rapid revision](interview-questions/bash-concepts.md#quick-revision) · [Predict output](interview-questions/bash-scenarios-and-tricky.md#b506)
 
-### Next subjects
+### Networking · 165 questions
 
-**[Networking](interview-questions/networking-concepts.md)** · [Basic](interview-questions/networking-concepts.md#basic) · [Intermediate](interview-questions/networking-concepts.md#intermediate) · [Advanced](interview-questions/networking-concepts.md#advanced) · [Scenarios](interview-questions/networking-scenarios-and-tricky.md#scenarios) · [Tricky](interview-questions/networking-scenarios-and-tricky.md#tricky) · [Debug](cheatsheets/networking.md)
+- [Concepts](interview-questions/networking-concepts.md) · [Basic 35](interview-questions/networking-concepts.md#basic) · [Intermediate 35](interview-questions/networking-concepts.md#intermediate) · [Advanced 30](interview-questions/networking-concepts.md#advanced)
+- [Scenarios 35](interview-questions/networking-scenarios-and-tricky.md#scenarios) · [Tricky 30](interview-questions/networking-scenarios-and-tricky.md#tricky) · [Nine labs](interview-questions/networking-scenarios-and-tricky.md#labs)
+- [Debugging cheatsheet](cheatsheets/networking.md) · [Rapid revision](interview-questions/networking-concepts.md#quick-revision) · [Trace a request](cheatsheets/networking.md#first-five-minutes)
+
+### Next subject
 
 **[Git](interview-questions/git-concepts.md)** · [Basic](interview-questions/git-concepts.md#basic) · [Intermediate](interview-questions/git-concepts.md#intermediate) · [Advanced](interview-questions/git-concepts.md#advanced) · [Scenarios](interview-questions/git-scenarios-and-tricky.md#scenarios) · [Tricky](interview-questions/git-scenarios-and-tricky.md#tricky) · [Debug](cheatsheets/git.md)
 

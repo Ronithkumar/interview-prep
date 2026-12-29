@@ -78,9 +78,36 @@ Open validation includes an isolated Jenkins agent, GitHub Actions runner, cron 
 
 ### 4. [Networking](../interview-questions/networking-concepts.md)
 
-Expanded · 34 primary questions · 7 incident walkthroughs · [Lab](../interview-questions/networking-scenarios-and-tricky.md#labs) · [Cheatsheet](../cheatsheets/networking.md)
+Expanded · **165 primary questions** including 35 scenarios. [Production debugging](../cheatsheets/networking.md) · [Nine labs](../interview-questions/networking-scenarios-and-tricky.md#labs) · [P0 revision](../interview-questions/networking-concepts.md#quick-revision).
 
-Addressing, resolution, routing, TCP, TLS, HTTP, AWS policy and service diagnosis. More depth is needed on BGP, VPNs and captures in controlled labs.
+| Study area | Questions |
+| --- | --- |
+| [Basic](../interview-questions/networking-concepts.md#basic) | 35 |
+| [Intermediate](../interview-questions/networking-concepts.md#intermediate) | 35 |
+| [Advanced](../interview-questions/networking-concepts.md#advanced) | 30 |
+| [Scenarios](../interview-questions/networking-scenarios-and-tricky.md#scenarios) | 35 |
+| [Tricky](../interview-questions/networking-scenarios-and-tricky.md#tricky) | 30 |
+
+#### Networking coverage by skill
+
+| Skill | Explain | Practise |
+| --- | --- | --- |
+| Ethernet and neighbors | [ARP](../interview-questions/networking-concepts.md#n114) | [Prefix mismatch](../interview-questions/networking-scenarios-and-tricky.md#n508) |
+| Subnets and capacity | [AWS sizing](../interview-questions/networking-concepts.md#n209) | [Reservations](../interview-questions/networking-scenarios-and-tricky.md#n506) |
+| Routing and VPN | [BGP](../interview-questions/networking-concepts.md#n308) | [Return path](../interview-questions/networking-scenarios-and-tricky.md#n431) |
+| DNS and caches | [Private zones](../interview-questions/networking-concepts.md#n218) | [Negative cache](../interview-questions/networking-scenarios-and-tricky.md#n414) |
+| IPv6 | [Fallback](../interview-questions/networking-concepts.md#n327) | [AAAA rollout](../interview-questions/networking-scenarios-and-tricky.md#n416) |
+| TCP | [Flow control](../interview-questions/networking-concepts.md#n223) | [Zero window](../interview-questions/networking-scenarios-and-tricky.md#n433) |
+| TLS | [SNI and ALPN](../interview-questions/networking-concepts.md#n322) | [Client trust](../interview-questions/networking-scenarios-and-tricky.md#n425) |
+| HTTP and CDN | [Validators](../interview-questions/networking-concepts.md#n228) | [Stale error](../interview-questions/networking-scenarios-and-tricky.md#n421) |
+| HTTP/3 and RPC | [QUIC](../interview-questions/networking-concepts.md#n321) | [Deadline](../interview-questions/networking-scenarios-and-tricky.md#n424) |
+| AWS VPC | [Peering](../interview-questions/networking-concepts.md#n214) | [RDS timeout](../interview-questions/networking-scenarios-and-tricky.md#n408) |
+| Load balancing | [ALB path](../interview-questions/networking-concepts.md#n230) | [Drain race](../interview-questions/networking-scenarios-and-tricky.md#n418) |
+| Containers | [Docker bridge](../interview-questions/networking-concepts.md#n233) | [Published port](../interview-questions/networking-scenarios-and-tricky.md#n429) |
+| Kubernetes | [Policies](../interview-questions/networking-concepts.md#n329) | [DNS egress](../interview-questions/networking-scenarios-and-tricky.md#n428) |
+| Packet evidence | [Capture limits](../interview-questions/networking-concepts.md#n319) | [SYN timeline](../interview-questions/networking-scenarios-and-tricky.md#n434) |
+
+Open validation includes actual cloud and cluster routing, browser enforcement, live BGP and VPN convergence, and packet analysis on a controlled network. [Audit details](TECHNICAL-AUDIT.md#networking-expansion).
 
 ### 5. [Git and GitHub](../interview-questions/git-concepts.md)
 
