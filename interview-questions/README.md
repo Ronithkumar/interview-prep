@@ -8,7 +8,7 @@
 
 **Bash · 145** · [Basic to Advanced](bash-concepts.md) · [Scenarios and tricky](bash-scenarios-and-tricky.md) · [Debug](../cheatsheets/bash.md)
 
-**Networking** · [Basic to Advanced](networking-concepts.md) · [Scenarios and tricky](networking-scenarios-and-tricky.md) · [Debug](../cheatsheets/networking.md)
+**Networking · 165** · [Basic to Advanced](networking-concepts.md) · [Scenarios and tricky](networking-scenarios-and-tricky.md) · [Debug](../cheatsheets/networking.md)
 
 **Git and GitHub** · [Basic to Advanced](git-concepts.md) · [Scenarios and tricky](git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md)
 

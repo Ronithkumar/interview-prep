@@ -2,6 +2,25 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Networking expansion
+
+Started at main `37e5fb6`. Compared the previous 34 IDs and prompts and all technical URLs against the three revised Networking files. Retained them and added 131 primary questions. The [coverage matrix](COVERAGE-MATRIX.md) maps skills to individual examples.
+
+- Counted 35 Basic, 35 Intermediate, 30 Advanced, 35 scenarios and 30 tricky questions. All 165 have a follow-up. The 62 priority cues, nine labs and 35 matching incident cards are excluded from that count. Across the repository there are 687 primary prompts including 143 incidents.
+- The offline checker found 80 Markdown files, 3,350 local links and 562 distinct external URLs. Checked IDs, prompt duplicates, heading links, category placement and the pairing of scenarios with incident cards. All 169 Bash blocks (159 distinct) parsed with `bash -n`. Parsing does not test a command against its target.
+- Checked retrieval of all 196 distinct technical URLs linked from the Networking study and debugging files. Reviewed [eleven additional interview pages](INTERVIEW-EXPERIENCES.md#e29) for themes. Public accounts and aggregate listings have different levels of detail. AmbitionBox remained inaccessible.
+- Reviewed overlap between the EC2 timeout and subnet ACL cases, public and private DNS answers, client and gateway deadlines, and service routing versus application binding. Each pair uses different evidence to decide what to check next.
+
+### Networking test results
+
+All 35 checks passed. Ten checked calculations for subnet boundaries, membership, subdivision, reserved addresses, aligned and unaligned aggregation, longest prefix, bandwidth-delay product and the differences between cumulative curl timings. Twenty-five used local fixtures with curl 8.14.1, OpenSSL 3.5.10 and temporary sockets on loopback.
+
+- Checked nine HTTP status codes. A 503 produced curl exit 0 by default and exit 22 with `--fail`. A redirect followed to 200, a bounded loop produced exit 47, a conditional request returned 304 and a deadline expired with exit 28 and no HTTP status. Two OPTIONS requests checked the presence or absence of an allowed origin header.
+- Tested a disposable certificate and local name mapping. The matching name and explicit trust succeeded. Missing trust and a mismatched name each produced exit 60. An HTTP Host override did not repair the name mismatch. Verified both name outcomes separately with `s_client` and observed HTTP/1.1 via ALPN.
+- A closed local listener produced curl exit 7. A UDP socket and TCP socket could bind the same numeric port concurrently.
+
+These checks used no production endpoint, cloud account, customer data or live traffic capture. Browser enforcement, DNS infrastructure, IPv6 paths, AWS, Kubernetes, Docker, SSH, VPN and BGP behavior received documentation review only. No independent peer review or physical phone test was performed.
+
 ## Bash expansion
 
 The folder-only revision `e1bee31` consolidated 35 top-level folders into five. Inventory comparison against `6b2cd67` preserved all 442 question texts, 372 external destinations and 103 fenced examples. A new question index and the shared cheatsheet index replaced the old subject navigation. The move changed bookmarks to former numbered subject paths.

@@ -172,6 +172,72 @@ A Linux scripting exercise ran alongside an interview. The report informed the e
 
 Mentions Bash scripting as an interview area. No exact question is attributed to the author.
 
+## E29
+
+[GeeksforGeeks · AWS Cloud Support Associate](https://www.geeksforgeeks.org/interview-experiences/amazon-aws-interview-experience-for-cloud-support-associate-2020/)
+
+The account covers routers and switches, subnetting, DNS and transport and TLS handshakes.
+
+## E30
+
+[GeeksforGeeks · Newfold Digital operations](https://www.geeksforgeeks.org/interview-experiences/newfold-digital-endurance-international-group-interview-experience-for-operations-engineer-on-campus-2023/)
+
+A detailed browser-to-service walkthrough, addressing, CDN, ARP, routing and TCP/IP layers.
+
+## E31
+
+[LeetCode · Facebook production engineering](https://leetcode.com/discuss/post/644133/facebook-pe-melno-park-pending/)
+
+Diagnosing an unresponsive server across host metrics, packet fragmentation and ICMP. Used to design a cross-layer investigation.
+
+## E32
+
+[LeetCode · Cisco SRE](https://leetcode.com/discuss/post/1417225/cisco-interview-experience-virtual-interview-sre-role-vit-chennai-2021/)
+
+TCP and UDP, plus an explanation of forward and reverse DNS.
+
+## E33
+
+[LeetCode · eBay Cloud SRE, Bengaluru](https://leetcode.com/discuss/post/8159896/ebay-bangalore-cloud-sre-interview-exper-vnhk/)
+
+Compares TCP, UDP and QUIC. The stream behavior examples in this chapter are original.
+
+## E34
+
+[LeetCode · Akamai engineering](https://leetcode.com/discuss/post/6547616/akamai-sse-remotebangalore-offer-by-anon-ow1f/)
+
+DNS, load balancing and project discussion. No exact load-balancing question is attributed.
+
+## E35
+
+[GeeksforGeeks · Cisco advisory services](https://www.geeksforgeeks.org/interview-experiences/cisco-interview-experience-set-16-campus-advisory-services/)
+
+Routing protocols, address resolution and identifying usable hosts in a prefix. The addresses used here are new.
+
+## E36
+
+[Glassdoor · Wipro network engineering listings](https://www.glassdoor.co.in/Interview/Wipro-Interview-Questions-E9936.htm?filter.jobTitleExact=Sr.+Network+Engineer)
+
+Aggregate listing with routing, VLAN, OSPF, BGP, NAT and VPN topics. Individual reports cover different rounds.
+
+## E37
+
+[Glassdoor · DevOps Engineer II listings, India](https://www.glassdoor.co.in/Interview/india-devops-engineer-2-interview-questions-SRCH_IL.0%2C5_IN115_KO6%2C23.htm)
+
+A contributor recalls partial database connection failures between VPCs during scale-out. The linked Networking case uses invented subnets and evidence.
+
+## E38
+
+[Glassdoor · Private connectivity interview entry](https://www.glassdoor.co.in/Interview/-How-to-integrate-Terraform-in-Azure-How-to-integrate-more-than-100-VPC-s-in-Azure-What-is-DNS-and-How-you-will-mana-QTN_8373722.htm)
+
+Private service connectivity, multiple DNS environments and troubleshooting access to a managed database. Used as a theme across providers.
+
+## E39
+
+[Glassdoor · Hyderabad cloud and DevOps listings](https://www.glassdoor.co.in/Interview/hyderabad-cloud-engineer-devops-interview-questions-SRCH_IL.0%2C9_KO10%2C31.htm)
+
+A public listing mentions subnetting and VPCs. It establishes a theme only.
+
 ## Access limits
 
-AmbitionBox blocked automated access through robots.txt. No questions were attributed to it. Glassdoor coverage is limited to public pages E8, E19, E20, E24 and the aggregate listing E26. The two Reddit excerpts provide context only. Duplicate URLs and syndicated versions are counted once. No login-only posts, private interview material or scraped question banks are included.
+AmbitionBox blocked automated access through robots.txt. No questions were attributed to it. Glassdoor coverage is limited to the reviewed public entries and listings E8, E19, E20, E24, E26 and E36–E39. Listings may change or display regional access restrictions. The two Reddit excerpts provide context only. Duplicate URLs and syndicated versions are counted once. No login-only posts, private interview material or scraped question banks are included.

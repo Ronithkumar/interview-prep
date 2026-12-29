@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-29 · Networking expansion
+
+- Preserved all 34 earlier questions and added 131. [100 concepts](interview-questions/networking-concepts.md) and [65 applied questions](interview-questions/networking-scenarios-and-tricky.md) cover five categories.
+- Added 28 incident cards to the [networking guide](cheatsheets/networking.md), a request-path diagram, nine total labs and a 62-question priority index.
+- Reviewed eleven additional public interview sources and checked 35 local results. [Git and GitHub](PROGRESS.md#expansion-queue) is next.
+
 ## 2026-12-29 · Bash expansion
 
 - Retained the existing 31 Bash questions and added 114 across all five categories. [85 concepts](interview-questions/bash-concepts.md) and [60 scenario and tricky questions](interview-questions/bash-scenarios-and-tricky.md) share one priority index.

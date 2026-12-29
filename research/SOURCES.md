@@ -2,13 +2,13 @@
 
 [Home](../README.md)
 
-Reviewed 2026-12-29. Follow a question’s reference ID directly to its technical source. Linux and Bash use named links beside answers and a combined index for each subject. Earlier reference indexes include search terms. Each focused round ends with its own reading list. No public report is treated as authoritative product documentation.
+Reviewed 2026-12-29. Follow a question’s reference ID directly to its technical source. Linux, Bash and Networking use named links beside answers and a combined index for each subject. Earlier reference indexes include search terms. Each focused round ends with its own reading list. No public report is treated as authoritative product documentation.
 
 - [Interview evidence and access status](INTERVIEW-EXPERIENCES.md)
 - [Research method](RESEARCH-LOG.md)
 - [Linux manuals, systemd and the kernel](../interview-questions/linux-concepts.md#references)
 - [Bash, POSIX tools and ShellCheck](../interview-questions/bash-concepts.md#references)
-- [RFCs, AWS networking, curl and TLS tools](../interview-questions/networking-concepts.md#references)
+- [RFCs, cloud networking, container networking, curl and TLS tools](../interview-questions/networking-concepts.md#references)
 - [Git manuals and GitHub guidance](../interview-questions/git-concepts.md#references)
 - [AWS service-specific sources](../interview-questions/aws.md)
 - [Every focused round with its own references](COVERAGE-MATRIX.md)

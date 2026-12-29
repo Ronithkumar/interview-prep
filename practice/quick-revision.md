@@ -8,7 +8,7 @@ Start with the expanded P0 sets. For the focused rounds, answer the opening ques
 
 - [Linux · 46 P0 prompts](../interview-questions/linux-concepts.md#quick-revision)
 - [Bash · 52 P0 prompts](../interview-questions/bash-concepts.md#quick-revision)
-- [Networking · 18 P0 prompts](../interview-questions/networking-concepts.md#quick-revision)
+- [Networking · 62 P0 prompts](../interview-questions/networking-concepts.md#quick-revision)
 - [Git and GitHub · 14 P0 prompts](../interview-questions/git-concepts.md#quick-revision)
 
 ## Focused rounds

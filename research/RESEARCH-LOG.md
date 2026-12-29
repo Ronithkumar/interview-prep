@@ -10,6 +10,18 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Networking expansion · 2026-12-29
+
+Opened eleven additional public sources [E29–E39](INTERVIEW-EXPERIENCES.md#e29), including three GeeksforGeeks accounts, four LeetCode posts and four Glassdoor pages. Some Glassdoor pages collect multiple experiences. These are themes, not a frequency ranking or verbatim employer questions. AmbitionBox was inaccessible during this revision.
+
+- [AWS cloud support](INTERVIEW-EXPERIENCES.md#e29), [Newfold](INTERVIEW-EXPERIENCES.md#e30) and [Cisco](INTERVIEW-EXPERIENCES.md#e35) informed [link-layer reasoning](../interview-questions/networking-concepts.md#n112) and [subnet calculations](../interview-questions/networking-concepts.md#n116).
+- [Production engineering](INTERVIEW-EXPERIENCES.md#e31) inspired a [tunnel size investigation](../interview-questions/networking-scenarios-and-tricky.md#n432). [Cisco SRE](INTERVIEW-EXPERIENCES.md#e32) informed the [reverse lookup discussion](../interview-questions/networking-concepts.md#n129).
+- [eBay](INTERVIEW-EXPERIENCES.md#e33) and [Akamai](INTERVIEW-EXPERIENCES.md#e34) informed [QUIC](../interview-questions/networking-concepts.md#n321) and [steering choices](../interview-questions/networking-concepts.md#n220).
+- [Network engineering listings](INTERVIEW-EXPERIENCES.md#e36) motivated the [BGP and OSPF comparison](../interview-questions/networking-concepts.md#n306). A [DevOps listing](INTERVIEW-EXPERIENCES.md#e37) inspired the [cross-VPC database investigation](../interview-questions/networking-scenarios-and-tricky.md#n408). Its topology, address ranges, evidence and resolution are independent examples.
+- [Private access](INTERVIEW-EXPERIENCES.md#e38) and [Hyderabad listings](INTERVIEW-EXPERIENCES.md#e39) informed [split DNS](../interview-questions/networking-concepts.md#n218) and [subnet planning](../interview-questions/networking-concepts.md#n209).
+
+Matched technical behavior to protocol RFCs, Linux manuals, BIND, IANA, AWS, OpenSSL, curl, NGINX, browser standards, gRPC, Docker, Kubernetes and Wireshark guidance. [Source index](../interview-questions/networking-concepts.md#references). The local checks cover a narrower environment than the production cases. [Validation scope](TECHNICAL-AUDIT.md#networking-expansion).
+
 ## Bash expansion · 2026-12-29
 
 Reviewed seven additional public sources across LeetCode, GeeksforGeeks and Glassdoor. [E22 to E28](INTERVIEW-EXPERIENCES.md#e22) separate first-person accounts, format-only mentions and an aggregate listing. The exercises are original. These sources cannot establish interview frequency.
