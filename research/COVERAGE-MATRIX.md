@@ -47,9 +47,34 @@ Remaining Linux validation includes controlled boot and storage recovery, enforc
 
 ### 3. [Bash](../interview-questions/bash-concepts.md)
 
-Expanded · 31 primary questions · 6 incident walkthroughs · [Lab](../interview-questions/bash-scenarios-and-tricky.md#labs) · [Cheatsheet](../cheatsheets/bash.md)
+Expanded · **145 primary questions** including 30 scenarios. [Production debugging](../cheatsheets/bash.md) · [Eight labs](../interview-questions/bash-scenarios-and-tricky.md#labs) · [P0 revision](../interview-questions/bash-concepts.md#quick-revision).
 
-Shell execution, arguments, pipelines, control flow, scheduling and safe failure. Further work includes job control, test frameworks and parser portability.
+| Study area | Questions |
+| --- | --- |
+| [Basic](../interview-questions/bash-concepts.md#basic) | 30 |
+| [Intermediate](../interview-questions/bash-concepts.md#intermediate) | 30 |
+| [Advanced](../interview-questions/bash-concepts.md#advanced) | 25 |
+| [Scenarios](../interview-questions/bash-scenarios-and-tricky.md#scenarios) | 30 |
+| [Tricky](../interview-questions/bash-scenarios-and-tricky.md#tricky) | 30 |
+
+#### Bash coverage by skill
+
+| Skill | Explain | Practise |
+| --- | --- | --- |
+| Interpreter and startup | [Invocation](../interview-questions/bash-concepts.md#b101) | [Startup output](../interview-questions/bash-scenarios-and-tricky.md#b424) |
+| Arguments | [getopts](../interview-questions/bash-concepts.md#b208) | [Argument boundaries](../interview-questions/bash-scenarios-and-tricky.md#b506) |
+| Patterns and files | [Globs](../interview-questions/bash-concepts.md#b214) | [Empty input](../interview-questions/bash-scenarios-and-tricky.md#b429) |
+| Logging and streams | [Descriptors](../interview-questions/bash-concepts.md#b218) | [A hidden redirect](../interview-questions/bash-scenarios-and-tricky.md#b430) |
+| Exit codes | [errexit](../interview-questions/bash-concepts.md#b306) | [Stage vector](../interview-questions/bash-scenarios-and-tricky.md#b512) |
+| Text processing | [Large logs](../interview-questions/bash-concepts.md#b304) | [Repeated keys](../interview-questions/bash-scenarios-and-tricky.md#b427) |
+| Cleanup | [Trap timing](../interview-questions/bash-concepts.md#b219) | [Wrong path](../interview-questions/bash-scenarios-and-tricky.md#b420) |
+| Concurrency | [Worker pool](../interview-questions/bash-concepts.md#b311) | [Child failure](../interview-questions/bash-scenarios-and-tricky.md#b419) |
+| Security | [Credentials](../interview-questions/bash-concepts.md#b315) | [Exposed trace](../interview-questions/bash-scenarios-and-tricky.md#b406) |
+| CI runners | [Jenkins and Actions](../interview-questions/bash-concepts.md#b316) | [Ignored failure](../interview-questions/bash-scenarios-and-tricky.md#b422) |
+| Recovery | [Retries](../interview-questions/bash-concepts.md#b221) | [Duplicate operations](../interview-questions/bash-scenarios-and-tricky.md#b416) |
+| Testing | [Fake worker](../interview-questions/bash-concepts.md#b321) | [Gate matrix](../interview-questions/bash-scenarios-and-tricky.md#labs) |
+
+Open validation includes an isolated Jenkins agent, GitHub Actions runner, cron daemon and additional shell versions. [Audit details](TECHNICAL-AUDIT.md#bash-expansion).
 
 ### 4. [Networking](../interview-questions/networking-concepts.md)
 

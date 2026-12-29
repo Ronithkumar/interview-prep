@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-29 · Bash expansion
+
+- Retained the existing 31 Bash questions and added 114 across all five categories. [85 concepts](interview-questions/bash-concepts.md) and [60 scenario and tricky questions](interview-questions/bash-scenarios-and-tricky.md) share one priority index.
+- Added 24 debugging cases to the [Bash cheatsheet](cheatsheets/bash.md) and five labs to the [practice section](interview-questions/bash-scenarios-and-tricky.md#labs).
+- Checked output from the new isolated examples, expanded the source record and updated the [queue](PROGRESS.md#expansion-queue). Networking is next.
+
 ## 2026-12-29 · Folder cleanup
 
 Consolidated 35 top-level folders into five. All 442 question texts, source destinations and practice content were checked against the [pre-move tree](https://github.com/Ronithkumar/interview-prep/tree/6b2cd67886cff1173d521ed57862aba3753ad330). Older bookmarks to the numbered folders need updating. No subject was dropped.
