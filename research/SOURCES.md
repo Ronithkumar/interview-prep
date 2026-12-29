@@ -2,11 +2,11 @@
 
 [Home](../README.md)
 
-Reviewed 2026-12-29. Follow a question’s reference ID directly to its technical source. Each expanded reference index gives a search term in the cited document. Each focused round ends with its own reading list. No public report is treated as authoritative product documentation.
+Reviewed 2026-12-29. Follow a question’s reference ID directly to its technical source. Linux uses named links beside answers and a combined index. Earlier reference indexes include search terms. Each focused round ends with its own reading list. No public report is treated as authoritative product documentation.
 
 - [Interview evidence and access status](INTERVIEW-EXPERIENCES.md)
 - [Research method](RESEARCH-LOG.md)
-- [Linux manuals, systemd and the kernel](../02-linux/REFERENCES.md)
+- [Linux manuals, systemd and the kernel](../interview-questions/linux-concepts.md#references)
 - [Bash, POSIX tools and ShellCheck](../03-bash/REFERENCES.md)
 - [RFCs, AWS networking, curl and TLS tools](../04-networking/REFERENCES.md)
 - [Git manuals and GitHub guidance](../05-git/REFERENCES.md)

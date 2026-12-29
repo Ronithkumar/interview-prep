@@ -8,7 +8,13 @@
 
 ## Start here
 
-**[Linux](02-linux/README.md)** · [Basic](02-linux/01-basic.md) · [Intermediate](02-linux/02-intermediate.md) · [Advanced](02-linux/03-advanced.md) · [Scenarios](02-linux/04-scenario-based.md) · [Tricky](02-linux/05-tricky-questions.md) · [Debug](02-linux/06-debugging-cheatsheet.md)
+### Linux · 140 questions
+
+- [Concepts](interview-questions/linux-concepts.md) · [Basic 30](interview-questions/linux-concepts.md#basic) · [Intermediate 30](interview-questions/linux-concepts.md#intermediate) · [Advanced 25](interview-questions/linux-concepts.md#advanced)
+- [Scenarios 30](interview-questions/linux-scenarios-and-tricky.md#scenarios) · [Tricky 25](interview-questions/linux-scenarios-and-tricky.md#tricky) · [Six labs](interview-questions/linux-scenarios-and-tricky.md#labs)
+- [Debugging cheatsheet](cheatsheets/linux.md) · [Rapid revision](interview-questions/linux-concepts.md#quick-revision) · [Expansion queue](PROGRESS.md#expansion-queue)
+
+### Next subjects
 
 **[Bash](03-bash/README.md)** · [Basic](03-bash/01-basic.md) · [Intermediate](03-bash/02-intermediate.md) · [Advanced](03-bash/03-advanced.md) · [Scenarios](03-bash/04-scenario-based.md) · [Tricky](03-bash/05-tricky-questions.md) · [Debug](03-bash/06-debugging-cheatsheet.md)
 
@@ -33,7 +39,7 @@
 
 ## Production cheatsheets
 
-- [Linux](02-linux/06-debugging-cheatsheet.md)
+- [Linux](cheatsheets/linux.md)
 - [Bash](03-bash/06-debugging-cheatsheet.md)
 - [Networking](04-networking/06-debugging-cheatsheet.md)
 - [Git](05-git/06-debugging-cheatsheet.md)

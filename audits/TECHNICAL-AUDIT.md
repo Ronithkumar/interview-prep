@@ -2,11 +2,25 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](../research/RESEARCH-LOG.md)
 
-## Scope
+## Linux expansion
+
+The baseline was GitHub main at `2641c75`. The former ten Linux pages are consolidated into two interview pages and one separate cheatsheet. All 34 existing question IDs and prompts were checked against the baseline. All previously cited technical URLs in those questions were retained. Use the new links in the home page if an old bookmark breaks.
+
+- Counted 30 Basic, 30 Intermediate, 25 Advanced, 30 scenarios and 25 tricky questions. All 140 have a spoken response and a follow-up. The 46 revision prompts, six labs and 30 incident cards reuse material or provide practice and are excluded from primary counts.
+- Reviewed overlaps across chapters. The Linux timer case tests an active oneshot, the Bash case tests cron execution context. The Linux socket case tests socket activation, the Networking case tests a bind conflict. The exit status question tests interpretation, while the OOM incident requires evidence and a recovery decision.
+- Checked 160 distinct technical URLs used by the Linux pages for retrieval, including the Ubuntu AppArmor redirect. Opened all nine new candidate links E13–E21. Access to AmbitionBox remained unavailable. Public accounts are evidence of themes only. Manual access does not validate every local software version.
+- The repository now has 442 primary prompts including 91 incidents. The checker found 100 Markdown pages, 2,378 internal links and 372 distinct external URLs. External retrieval in this revision focused on Linux. The offline checker verifies the category split, follow-ups, source links, incident fields and one-to-one scenario and card IDs for migrated subjects.
+- Parsed 102 Bash fences, 75 distinct, with `bash -n`. This checks syntax only. No production command was run.
+- In a temporary directory, launched an owned slow writer, matched its PID and writable descriptor using lsof, checked the device and inode through procfs and confirmed the original descriptor survived rename, path replacement and unlink. Verified a zero link count before terminating only the owned child with SIGTERM. This tested signal delivery and exit. The fixture had no application drain or supervisor.
+- A synthetic common-format access log with two 5xx responses and one 200 returned the expected client count of two. A 105 MiB sparse fixture matched the GNU find filter while consuming fewer allocated bytes than its apparent size.
+
+No live systemd boot, WSL session, storage failover, deliberate resource exhaustion, VM kernel rollout or production recovery was tested. No independent reviewer or physical phone was used.
+
+## Initial publication
 
 Author review and local validation of the first published handbook. The public repository initially showed no files or history to migrate. The default branch was initialized with a README and edits were assembled incrementally on a documentation branch. The working tree was compared with each GitHub tree before advancing its branch reference.
 
-## Documentation checks
+### Documentation checks
 
 The offline checker found 131 primary prompts across four expanded chapters and 205 across 41 focused rounds. Those counts include 27 expanded incidents and 41 shorter scenarios. Mock questions, STAR examples, linked revision prompts, repeated incident cards and secondary follow-ups are excluded.
 

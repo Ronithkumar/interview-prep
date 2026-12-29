@@ -45,7 +45,7 @@ Explain runnable versus blocked demand, match the deleted descriptor to the affe
 
 **Follow-up** — Prioritize the producer of small files. A log-reopen procedure helps only if an unlinked file actually releases the constrained resource.
 
-[Opening answer](../02-linux/02-intermediate.md#l201) · [Investigation](../02-linux/04-scenario-based.md#l403) · [Recovery](../03-bash/04-scenario-based.md#b401)
+[Opening answer](../interview-questions/linux-concepts.md#l201) · [Investigation](../interview-questions/linux-scenarios-and-tricky.md#l403) · [Recovery](../03-bash/04-scenario-based.md#b401)
 
 </details>
 
@@ -205,7 +205,7 @@ Scope the impact, compare per-process capacity and downstream wait evidence and 
 
 **Follow-up** — Stop or reverse it at the agreed threshold, record the result and reassess the next bottleneck.
 
-[Opening answer](../21-sre/incidents/README.md) · [Investigation](../02-linux/04-scenario-based.md#l407) · [Recovery](../22-databases/README.md#scenario)
+[Opening answer](../21-sre/incidents/README.md) · [Investigation](../interview-questions/linux-scenarios-and-tricky.md#l407) · [Recovery](../22-databases/README.md#scenario)
 
 </details>
 

@@ -52,6 +52,45 @@ for path, body in pages.items():
                 errors.append(f"{rel} missing {heading} question")
         if "**Rollback**" not in clean or "**Result I’d verify**" not in clean:
             errors.append(f"{rel} missing recovery boundary")
+# Each migrated subject has two study pages and one matching operational guide.
+study = root / "interview-questions"
+for concepts in study.glob("*-concepts.md"):
+    subject = concepts.name.removesuffix("-concepts.md")
+    applied = study / f"{subject}-scenarios-and-tricky.md"
+    guide = root / "cheatsheets" / f"{subject}.md"
+    if applied not in pages or guide not in pages:
+        errors.append(f"{subject} missing its applied page or guide")
+        continue
+    incidents = set()
+    for page, categories in [(concepts, "123"), (applied, "45")]:
+        seen = set()
+        sections = re.split(r"^## ", pages[page], flags=re.M)
+        for section in sections:
+            code = section.split("\n", 1)[0]
+            if not re.fullmatch(r"[A-Z]+\d{3}", code):
+                continue
+            category = code[-3]
+            seen.add(category)
+            if "**Follow-up" not in section or "](https://" not in section:
+                errors.append(f"{code} needs a follow-up and a technical source")
+            if category == "4":
+                incidents.add(code)
+                for token in ["**Situation and task**", "**Action**", "**Result to verify**",
+                              "**Rollback boundary**", f"#case-{code.lower()})"]:
+                    if token not in section:
+                        errors.append(f"{code} missing {token}")
+        if seen != set(categories):
+            errors.append(f"{page.name} unexpected question categories {sorted(seen)}")
+    cards = re.split(r"^## Case ", pages[guide], flags=re.M)[1:]
+    keys = [card.split("\n", 1)[0] for card in cards]
+    if set(keys) != incidents or len(keys) != len(incidents):
+        errors.append(f"{subject} scenario and incident IDs do not match one-to-one")
+    for key, card in zip(keys, cards):
+        for token in ["**Interpret**", "**Mitigate", "**Rollback**", "**Verify**",
+                      "**Prevent**", f"#{key.lower()})"]:
+            if token not in card:
+                errors.append(f"{guide.name} case {key} missing {token}")
+
 for source, target, anchor in links:
     if target not in pages or (anchor and anchor not in headings[target]):
         errors.append(f"{source} -> {target.name}#{anchor}")

@@ -38,7 +38,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
-- [Linux](../02-linux/06-debugging-cheatsheet.md)
+- [Linux](../cheatsheets/linux.md)
 - [Bash](../03-bash/06-debugging-cheatsheet.md)
 - [Networking](../04-networking/06-debugging-cheatsheet.md)
 - [Git](../05-git/06-debugging-cheatsheet.md)
