@@ -2,6 +2,8 @@
 
 [Home](README.md) · [Incident checklist](troubleshooting/README.md)
 
+[Four spoken STAR examples with lab evidence](mock-interviews/STAR.md)
+
 ## Pick the structure that fits the question
 
 - **Concept · 30–45 seconds.** Lead with the answer in one sentence. Explain the mechanism. Give one consequence someone operating the system would care about. Stop before the follow-up.

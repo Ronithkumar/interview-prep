@@ -56,7 +56,7 @@ No. Contention, CPU limits and serial work can dominate.
 
 **What does execute permission mean on a directory?**
 
-P0 · Documentation-based · [L7](https://man7.org/linux/man-pages/man7/path_resolution.7.html) · [L17](https://www.man7.org/linux/man-pages/man5/acl.5.html) · [L30](https://man7.org/linux/man-pages/man1/namei.1.html)
+P0 · Original on a reported topic · [E3](../research/INTERVIEW-EXPERIENCES.md#e3) · [L7](https://man7.org/linux/man-pages/man7/path_resolution.7.html) · [L17](https://www.man7.org/linux/man-pages/man5/acl.5.html) · [L30](https://man7.org/linux/man-pages/man1/namei.1.html)
 
 **Say it aloud**
 

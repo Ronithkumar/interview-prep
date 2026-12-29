@@ -6,7 +6,7 @@
 
 ## Questions
 
-- [B501 · Are the two redirection orders equivalent?](#b501)
+- [B501 · Do `>out 2>&1` and `2>&1 >out` send errors to the same place?](#b501)
 - [B502 · Why might a script stop after the first counter increment?](#b502)
 - [B503 · Can a successful early match make a pipeline look unsuccessful?](#b503)
 - [B504 · What is the difference between a missing variable and an empty one?](#b504)
@@ -14,7 +14,7 @@
 
 ## B501
 
-**Are the two redirection orders equivalent?**
+**Do `>out 2>&1` and `2>&1 >out` send errors to the same place?**
 
 P0 · Original on a reported topic · [B6](https://man7.org/linux/man-pages/man1/bash.1.html) · [E2](../research/INTERVIEW-EXPERIENCES.md#e2)
 

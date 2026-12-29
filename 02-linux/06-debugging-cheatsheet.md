@@ -33,7 +33,7 @@ Illustrative later sample with selected columns. Twelve blocked tasks and consid
 
 ## If a tool is missing
 
-On a minimal container, read permitted files in `/proc` or ask for host telemetry. On WSL, first check PID 1. Without systemd use the actual supervisor. Never install diagnostics on a failing production host without approval.
+PSI requires kernel support and visibility. If /proc/pressure is absent, compare provider metrics and available process and device samples. On a minimal container, read permitted files in `/proc` or ask for host telemetry. On WSL, first check PID 1. Without systemd use the actual supervisor. Never install diagnostics on a failing production host without approval.
 
 ## Case L401
 

@@ -54,7 +54,7 @@ Cover the cue below each P0 question. Give your answer, then follow the link for
 
   With normal splitting the counts are two and one. If the count varies by directory I’d also suspect glob expansion. Printing one redacted argument per line on fixtures helps distinguish these cases.
 
-- [B501 · Are the two redirection orders equivalent?](05-tricky-questions.md#b501)
+- [B501 · Do `>out 2>&1` and `2>&1 >out` send errors to the same place?](05-tricky-questions.md#b501)
 
   No. Bash processes redirections left to right. In `cmd >out 2>&1` both streams use the file. In `cmd 2>&1 >out` stderr keeps stdout’s original destination.
 

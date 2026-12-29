@@ -35,3 +35,17 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
     Approved change / prior state / rollback trigger
     User-visible check / metrics / remaining risk
     Prevention owner / due date / test
+
+## Open a cheatsheet
+
+- [Linux](../02-linux/06-debugging-cheatsheet.md)
+- [Bash](../03-bash/06-debugging-cheatsheet.md)
+- [Networking](../04-networking/06-debugging-cheatsheet.md)
+- [Git](../05-git/06-debugging-cheatsheet.md)
+- [Docker](../10-docker/06-debugging-cheatsheet.md)
+- [Kubernetes](../11-kubernetes/06-debugging-cheatsheet.md)
+- [Jenkins](../08-jenkins/06-debugging-cheatsheet.md)
+- [AWS](../13-aws/06-debugging-cheatsheet.md)
+- [Terraform](../14-terraform/06-debugging-cheatsheet.md)
+
+[Find an incident by symptom](INCIDENTS.md)

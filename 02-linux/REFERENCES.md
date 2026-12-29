@@ -6,6 +6,7 @@
 
 Reviewed 2026-12-29. Reference IDs point to a manual or standard and a search term. Different sections of the same manual may share a URL. Check the version on the target machine.
 
+- [E3](../research/INTERVIEW-EXPERIENCES.md#e3) · Candidate report
 - [E5](../research/INTERVIEW-EXPERIENCES.md#e5) · Candidate report
 - [E6](../research/INTERVIEW-EXPERIENCES.md#e6) · Candidate report
 - [E8](../research/INTERVIEW-EXPERIENCES.md#e8) · Candidate report

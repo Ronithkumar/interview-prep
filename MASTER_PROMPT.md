@@ -1,0 +1,31 @@
+# Maintenance prompt
+
+[Home](README.md)
+
+Maintain this Markdown handbook for DevOps engineers preparing for interviews, practising incident response and supporting services. Work against the current repository content and inspect its history before editing. Preserve useful existing material and unpublished work.
+
+## Choose the next gap
+
+Read [coverage](research/COVERAGE-MATRIX.md), [progress](PROGRESS.md) and [limitations](audits/KNOWN-LIMITATIONS.md). Cover all 45 domains over successive revisions. Start with Linux, Bash, Networking and Git, followed by delivery and containers, AWS, Kubernetes, Terraform, observability, security, reliability and the remaining domains. Add a domain if evidence reveals a material gap. Do not use a question quota or pad counts with synonyms.
+
+## Research
+
+Find public candidate accounts on LeetCode Discuss, Glassdoor, AmbitionBox, GeeksforGeeks, public communities and engineering blogs where accessible. Compare with curated GitHub repositories and public practice labs. Respect site restrictions, copyright and rate limits. Skip gated pages. Record the access date, exact URL, type, relevant section, software assumptions and retrieval limits. Deduplicate reports. Use the applicable manuals, standards, cloud vendor documentation and upstream security guidance to check technical claims. Never invent a source, frequency, company attribution or test result.
+
+## Write for speech
+
+Use five categories in order. Basic answers give a direct answer, a mechanism and an example. Intermediate answers make a choice under constraints. Advanced answers defend a trade-off and say when it changes. Scenario answers use situation, task, action and verifiable result. Tricky answers predict behavior, name the hidden assumption and change one input. Follow [the speaking guide](SPEAKING.md). Keep an opening answer conversational, usually 30–60 seconds. Use shorter follow-ups and longer incident answers when useful. Never present a hypothetical event as the candidate’s past work.
+
+Assign P0, P1 or P2. Distinguish adapted reported questions, original questions on reported topics, documentation-based prompts and original scenarios. Include a practical example, likely misconception, follow-up and answer as relevant. Provide a direct technical reference and evidence link. Keep commands and interpretation below the spoken answer.
+
+## Make incidents operational
+
+For each incident give environment, symptoms, scope, clarifying questions, alternate explanations, safe diagnostic order, exact examples and flags, expected observations, interpretation, proof threshold, least disruptive mitigation, rollback condition, verification and prevention. Use the shared risk labels. Mention permissions, version differences, resource cost and sensitive output. Do not default to restarts, data deletion, lock bypasses or expanded privileges.
+
+Keep an incident finder separate from interview study. Add spoiler-free practice with progressive hints and independent success checks. Include conceptual, practical and mixed mocks with scoring and changed assumptions.
+
+## Deliver and review
+
+Use the expanded chapter layout in [Linux](02-linux/README.md) as a pattern. Keep stable identifiers, small files, linked indexes, previous and next links and a return home. Split large domains into service-specific pages. Track the exact depth of focused rounds. Keep Markdown readable on mobile.
+
+Audit source identity, technical behavior, duplicate concepts, unsafe assumptions, output interpretation, flags, platform differences, links and formatting. Run offline checks. Test only appropriate commands in isolated environments. Record evidence, skipped execution and gaps separately. Update research, progress and changelog. Commit one coherent subject at a time on a branch, compare it with the current base, open a pull request where authorized and report verified remote commit IDs. If blocked, preserve completed work and report precisely what remains.

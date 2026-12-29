@@ -19,7 +19,7 @@ Use the first matching symptom. Read the [safety guide](../troubleshooting/READM
 **R** Inspect recent evidence first. **P** Perform only approved, bounded probes. The names ending in .test and addresses in 192.0.2.0/24 stand in for an authorized lab. A login attempt can produce security events. Never repeat authentication failures in a loop.
 
 1. **Name** — `getent ahosts` follows the host’s configured name service. `dig` queries DNS. Read the status, TTL, resolver and answer type. `+tcp` changes DNS transport. `+time=2 +tries=1` limits waiting per query attempt.
-2. **Route** — `ip route get` reports the kernel decision. `ip neigh show` reveals local neighbor state. A FAILED next hop points to a local link problem. Neither proves remote application health.
+2. **Route** — `ip route get` reports the kernel decision. `ip neigh show` reveals local neighbor state. A FAILED next hop points to a local link problem. Neither proves remote application health. A netlink permission error means visibility is limited. Use an authorized host view instead of changing privileges.
 3. **Socket** — `ss -lntp` selects listening TCP sockets with numeric ports and process information where visible. `-u` selects UDP. `ss -tan` includes all TCP states. Examine the correct network namespace.
 4. **TLS** — Set the SNI name and verify the hostname and chain. OpenSSL diagnostics may otherwise report an error and keep going. Check the client’s trust store.
 5. **HTTP** — `-sS` suppresses progress and retains errors, `-o /dev/null` discards the body, `-w` prints selected metadata. `--connect-timeout` limits connection setup. `--max-time` bounds the transfer. Check the process exit code as well as the HTTP result.
