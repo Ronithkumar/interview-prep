@@ -5,13 +5,25 @@
 Reviewed 2026-12-29.
 
 - [x] Initial remote inspection. GitHub showed an empty repository. The first commit created a README on main.
-- [x] Four expanded chapters. Linux has 34 primary prompts, Bash 31, Networking 34 and Git 32. Their 131 prompts include 27 incidents.
+- [x] Four expanded chapters. Linux has 140 primary prompts, Bash 31, Networking 34 and Git 32. Their 237 prompts include 50 incidents.
 - [x] Forty-one focused rounds with five prompts each. These add 205 prompts including 41 incidents.
-- [x] Nine production cheatsheets, a symptom index, three original SadServers-style drills, twelve core lab exercises and twelve mock rounds.
+- [x] Nine production cheatsheets, a symptom index, three original SadServers-style drills, fifteen core lab exercises and twelve mock rounds.
 - [x] Technical source review, local documentation validation and selected isolated tests.
 - [ ] Promote focused rounds to full chapters with dedicated labs, expanded questions and independent review.
 - [ ] Exercise cloud, orchestrator, service-manager and deployment procedures in authorized disposable environments.
 
-**Counting rule.** The 336 primary prompts include 68 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
+## Expansion queue
+
+Expand and migrate **one subject at a time**. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. Older chapters stay at their existing paths until their turn. This is a work queue, not an automatic schedule.
+
+1. [x] **Linux** · [85 concepts](interview-questions/linux-concepts.md) · [30 scenarios and 25 tricky questions](interview-questions/linux-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/linux.md). All 34 prior IDs retained.
+2. [ ] **Bash** · start from [31 prompts](03-bash/README.md). Expand quoting, streams, pipelines, traps, safe file processing, concurrency and CI failures. Compare Linux scheduling cases before writing.
+3. [ ] **Networking** · start from [34 prompts](04-networking/README.md). Expand DNS, routing, TCP, TLS, HTTP, load balancers and cloud path diagnosis.
+4. [ ] **Git and GitHub** · start from [32 prompts](05-git/README.md). Expand history, safe recovery, collaboration, review, remote access and CI.
+5. [ ] Continue through the [remaining 41 rounds](research/COVERAGE-MATRIX.md) individually, starting with delivery and containers. Track both coverage and folder migration.
+
+For each subject retain IDs, audit overlap, verify technical citations, exercise safe examples and publish a reviewed revision before advancing.
+
+**Counting rule.** The 442 primary prompts include 91 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
 
 [Coverage and gaps](research/COVERAGE-MATRIX.md) · [Audit](audits/TECHNICAL-AUDIT.md)

@@ -6,7 +6,7 @@ Start with the expanded P0 sets. For the focused rounds, answer the opening ques
 
 ## Core
 
-- [Linux · 17 P0 prompts](../02-linux/07-quick-revision.md)
+- [Linux · 46 P0 prompts](../interview-questions/linux-concepts.md#quick-revision)
 - [Bash · 14 P0 prompts](../03-bash/07-quick-revision.md)
 - [Networking · 18 P0 prompts](../04-networking/07-quick-revision.md)
 - [Git and GitHub · 14 P0 prompts](../05-git/07-quick-revision.md)

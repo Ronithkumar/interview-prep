@@ -22,7 +22,7 @@ Compare permission denied with no space left. Check the parent path, mount flags
 
 <details><summary>Reasoning and pass condition</summary>
 
-For EACCES prove directory search and write rights, ACL and policy. For ENOSPC identify the exhausted storage dimension. For a read-only mount investigate why it changed before restoring writes. Pass when the service identity can create a test file and unintended users remain restricted. [Linux guide](../02-linux/06-debugging-cheatsheet.md)
+For EACCES prove directory search and write rights, ACL and policy. For ENOSPC identify the exhausted storage dimension. For a read-only mount investigate why it changed before restoring writes. Pass when the service identity can create a test file and unintended users remain restricted. [Linux guide](../cheatsheets/linux.md)
 
 </details>
 

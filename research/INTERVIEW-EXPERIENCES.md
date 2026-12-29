@@ -76,6 +76,60 @@ Method for isolating faults, examining evidence and testing hypotheses. Technica
 
 Interview practice around HTTP failures. Search excerpt only, excluded from direct attributions.
 
+## E13
+
+[LeetCode · Meta E5](https://leetcode.com/discuss/post/6763822/)
+
+Linux internals, virtual filesystems, process and memory behavior and planning a kernel deployment.
+
+## E14
+
+[LeetCode · Production engineering and SRE interviews in London](https://leetcode.com/discuss/post/707265/facebook-apple-amazon-production-engineer-ee-sre-sysde-london-may-2020-offer/)
+
+Identifying an unfamiliar host, process states, tracing, limits, scheduling and NFS.
+
+## E15
+
+[LeetCode · Meta production engineering phone screen](https://leetcode.com/discuss/post/2043600/meta-recruiter-phone-call-production-engineer-questions/)
+
+PID 1, tracing system calls, storage and transferring data between servers.
+
+## E16
+
+[GeeksforGeeks · Cohesity systems reliability](https://www.geeksforgeeks.org/interview-experiences/cohesity-interview-experience-for-systems-reliability-engineer/)
+
+CPU information and explaining ownership, permissions and inodes in command output.
+
+## E17
+
+[GeeksforGeeks · Nutanix systems reliability](https://www.geeksforgeeks.org/interview-experiences/nutanix-interview-experience-systems-reliability-engineer-2025/)
+
+Boot sequence, partitions and diagnosing a system failure.
+
+## E18
+
+[GeeksforGeeks · Persistent Systems](https://www.geeksforgeeks.org/interview-experiences/persistent-systems-interview-experience-for-software-engineer-on-campus-2024/)
+
+File write permissions and selecting a named process to stop.
+
+## E19
+
+[Glassdoor India · Globant](https://image4.glassdoor.co.in/Interview/Troubleshooting-scenario-where-root-access-and-sufficient-disk-space-are-available-but-files-or-folders-still-cannot-be-cr-QTN_8828844.htm)
+
+File creation failure despite apparent free space and elevated privilege. Several independent explanations are possible.
+
+## E20
+
+[Glassdoor India · Mastercard](https://www.glassdoor.co.in/Interview/1-Some-Linux-basic-question-such-as-soft-link-hard-link-permission-dev-null-redirection-some-basic-command-of-Linux-QTN_5630930.htm)
+
+Links, permissions and discarded output.
+
+## E21
+
+[LeetCode · Google SRE-SE, Bengaluru](https://leetcode.com/discuss/post/6006265/)
+
+Inodes and choosing Linux performance diagnostics.
+
 ## Access limits
 
-AmbitionBox blocked automated access through robots.txt. No questions were attributed to it. Glassdoor coverage is limited to the accessible public report. The two Reddit excerpts provide context only. Duplicate URLs and syndicated versions are counted once. No login-only posts, private interview material or scraped question banks are included.
+AmbitionBox blocked automated access through robots.txt. No questions were attributed to it. Glassdoor coverage is limited to three accessible public pages, E8, E19 and E20. The two Reddit excerpts provide context only. Duplicate URLs and syndicated versions are counted once. No login-only posts, private interview material or scraped question banks are included.

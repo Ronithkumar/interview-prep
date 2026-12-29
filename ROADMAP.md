@@ -16,4 +16,4 @@ Rotate between a chapter, a lab and a spoken mock. Repeat missed questions after
 
 ## Expansion order
 
-Deepen Docker and delivery first, then AWS, Kubernetes and Terraform. Add controlled monitoring, security and recovery labs after the core services are reproducible. Consult the [matrix](research/COVERAGE-MATRIX.md) to see which topics have shorter rounds.
+The [expansion queue](PROGRESS.md#expansion-queue) proceeds from Linux to Bash, Networking and Git, one revision at a time. Delivery, Docker, AWS, Kubernetes and Terraform follow. Add controlled monitoring, security and recovery labs after the core services are reproducible. Consult the [matrix](research/COVERAGE-MATRIX.md) to see which topics have shorter rounds.

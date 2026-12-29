@@ -14,7 +14,7 @@ These are model answers based on reproducible lab observations. Practise the lab
 
 **If challenged** — The lab demonstrated inode lifetime. It did not measure production disk recovery or prove every df and du difference has this cause.
 
-[Reproduce the lab](../02-linux/08-hands-on-labs.md) · [Apply it to an incident](../02-linux/04-scenario-based.md#l403)
+[Reproduce the lab](../interview-questions/linux-scenarios-and-tricky.md#labs) · [Apply it to an incident](../interview-questions/linux-scenarios-and-tricky.md#l403)
 
 ## Bash · How did a failure look successful?
 

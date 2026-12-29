@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Progress](../PROGRESS.md) · [Evidence](INTERVIEW-EXPERIENCES.md)
 
-**Expanded** chapters have separate difficulty files, tricky questions, incident cards, P0 revision, labs and references. **Focused** rounds each contain an opening answer, two deeper follow-ups, an incident, a misconception and a debugging check. Focused rounds need further case variety, dedicated labs and subject-level review before they reach expanded depth.
+**Expanded** chapters cover all three difficulty levels, tricky questions, incident cards, P0 revision, labs and references. **Focused** rounds each contain an opening answer, two deeper follow-ups, an incident, a misconception and a debugging check. Focused rounds need further case variety, dedicated labs and subject-level review before they reach expanded depth.
 
 [Core](#core) · [Delivery](#delivery) · [AWS](#aws) · [Infrastructure](#infrastructure) · [Operations](#operations)
 
@@ -14,11 +14,36 @@ Focused round · [Opening question](../01-devops-fundamentals/README.md#basic) �
 
 Releases are faster but more incidents occur. What would you do?
 
-### 2. [Linux](../02-linux/README.md)
+### 2. [Linux](../interview-questions/linux-concepts.md)
 
-Expanded · 34 primary questions · 7 incident walkthroughs · [Lab](../02-linux/08-hands-on-labs.md) · [Cheatsheet](../02-linux/06-debugging-cheatsheet.md)
+Expanded · **140 primary questions** including 30 scenarios. Two interview files and [one debugging cheatsheet](../cheatsheets/linux.md). [Six labs](../interview-questions/linux-scenarios-and-tricky.md#labs) · [P0 revision](../interview-questions/linux-concepts.md#quick-revision).
 
-Processes, boot, files, permissions, storage, resource pressure, cgroups and systemd. Next depth areas include distribution-specific security policies and live storage recovery.
+| Study area | Questions |
+| --- | --- |
+| [Basic](../interview-questions/linux-concepts.md#basic) | 30 |
+| [Intermediate](../interview-questions/linux-concepts.md#intermediate) | 30 |
+| [Advanced](../interview-questions/linux-concepts.md#advanced) | 25 |
+| [Scenarios](../interview-questions/linux-scenarios-and-tricky.md#scenarios) | 30 |
+| [Tricky](../interview-questions/linux-scenarios-and-tricky.md#tricky) | 25 |
+
+#### Linux coverage by skill
+
+| Skill | Explain | Investigate |
+| --- | --- | --- |
+| Processes and signals | [PID 1](../interview-questions/linux-concepts.md#l209) | [Respawns](../interview-questions/linux-scenarios-and-tricky.md#l409) |
+| Accounts and access | [ACLs](../interview-questions/linux-concepts.md#l210) | [SSH denial](../interview-questions/linux-scenarios-and-tricky.md#l412) |
+| Boot and units | [Ordering](../interview-questions/linux-concepts.md#l222) | [fstab](../interview-questions/linux-scenarios-and-tricky.md#l413) |
+| Logs and files | [Rotation](../interview-questions/linux-concepts.md#l217) | [Writer](../interview-questions/linux-scenarios-and-tricky.md#l408) |
+| Storage | [LVM and RAID](../interview-questions/linux-concepts.md#l219) | [Read-only](../interview-questions/linux-scenarios-and-tricky.md#l414) |
+| CPU | [Quotas](../interview-questions/linux-concepts.md#l314) | [Steal](../interview-questions/linux-scenarios-and-tricky.md#l424) |
+| Memory | [PSS](../interview-questions/linux-concepts.md#l310) | [RSS growth](../interview-questions/linux-scenarios-and-tricky.md#l423) |
+| cgroups and namespaces | [Hierarchy](../interview-questions/linux-concepts.md#l313) | [Mounts](../interview-questions/linux-scenarios-and-tricky.md#l422) |
+| Schedulers | [Timers](../interview-questions/linux-concepts.md#l125) | [Missed jobs](../interview-questions/linux-scenarios-and-tricky.md#l411) |
+| Networking on a host | [Listeners](../interview-questions/linux-concepts.md#l130) | [Activation](../interview-questions/linux-scenarios-and-tricky.md#l418) |
+| Deployment | [Patching](../interview-questions/linux-concepts.md#l109) | [ELF loader](../interview-questions/linux-scenarios-and-tricky.md#l427) |
+| Recovery | [Core files](../interview-questions/linux-concepts.md#l323) | [Reboot](../interview-questions/linux-scenarios-and-tricky.md#l430) |
+
+Remaining Linux validation includes controlled boot and storage recovery, enforcement under real distribution policies and tracing on an isolated full VM. The [audit](../audits/TECHNICAL-AUDIT.md) separates examples from exercised procedures.
 
 ### 3. [Bash](../03-bash/README.md)
 
