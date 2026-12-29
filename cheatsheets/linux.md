@@ -1,10 +1,10 @@
 # Linux · Production debugging cheatsheet
 
-[Home](../README.md) · [Concepts](../interview-questions/linux-concepts.md) · [Scenarios and tricky](../interview-questions/linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
+[Home](../README.md) · [Concepts](../interview-questions/linux-concepts.md) · [Scenarios and tricky](../interview-questions/linux-scenarios-and-tricky.md) · [Debug](linux.md)
 
 [Find a symptom](#symptoms) · [First checks](#first-checks) · [Command flags](#command-flags) · [Worked evidence](#worked-evidence) · [Missing tools](#if-a-tool-is-missing)
 
-**R** inspects state. **P** can cost resources or probe a target. **C** changes production state and requires approval, an owner, a rollback plan and an abort threshold. **X** risks data loss and needs a reviewed recovery procedure. [Full safety guide](../troubleshooting/README.md#risk-labels)
+**R** inspects state. **P** can cost resources or probe a target. **C** changes production state and requires approval, an owner, a rollback plan and an abort threshold. **X** risks data loss and needs a reviewed recovery procedure. [Full safety guide](README.md#risk-labels)
 
 **Before using a command**, replace every example path, service, user, cgroup, descriptor and PID with a verified target. Examples assume GNU/Linux, procfs and, where shown, systemd or cgroup v2. Use the correct host, boot and namespace. Redact credentials, process details, customer data and logs. Read one line at a time. A blank result can reflect access limits.
 
@@ -997,4 +997,4 @@ cat /proc/uptime
 
 [Symptoms ↑](#symptoms)
 
-[Home](../README.md) · [Concepts](../interview-questions/linux-concepts.md) · [Scenarios and tricky](../interview-questions/linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
+[Home](../README.md) · [Concepts](../interview-questions/linux-concepts.md) · [Scenarios and tricky](../interview-questions/linux-scenarios-and-tricky.md) · [Debug](linux.md)

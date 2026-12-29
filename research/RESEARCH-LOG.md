@@ -23,10 +23,10 @@ Reviewed Linux manual pages, procfs, cgroup v2 and memory documentation, systemd
 
 ## Trace examples
 
-- [E5](INTERVIEW-EXPERIENCES.md#e5) motivated [background jobs](../03-bash/01-basic.md#b106), [subnet reasoning](../04-networking/01-basic.md#n104) and [large-log aggregation](../03-bash/03-advanced.md#b304).
+- [E5](INTERVIEW-EXPERIENCES.md#e5) motivated [background jobs](../interview-questions/bash-concepts.md#b106), [subnet reasoning](../interview-questions/networking-concepts.md#n104) and [large-log aggregation](../interview-questions/bash-concepts.md#b304).
 - [E8](INTERVIEW-EXPERIENCES.md#e8) informed [service health](../interview-questions/linux-concepts.md#l106) and [filesystem capacity](../interview-questions/linux-concepts.md#l105).
-- [E1](INTERVIEW-EXPERIENCES.md#e1) describes Git topics. [Merge versus rebase](../05-git/02-intermediate.md#g201) is an independently composed follow-up.
-- [E2](INTERVIEW-EXPERIENCES.md#e2) describes Bash output reasoning. The [false green build](../03-bash/04-scenario-based.md#b402) is a new practice scenario.
+- [E1](INTERVIEW-EXPERIENCES.md#e1) describes Git topics. [Merge versus rebase](../interview-questions/git-concepts.md#g201) is an independently composed follow-up.
+- [E2](INTERVIEW-EXPERIENCES.md#e2) describes Bash output reasoning. The [false green build](../interview-questions/bash-scenarios-and-tricky.md#b402) is a new practice scenario.
 
 ## Research limits
 

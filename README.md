@@ -1,10 +1,14 @@
 # DevOps interview prep and troubleshooting
 
-[STAR answers](mock-interviews/STAR.md) · [Rapid revision](quick-revision/README.md) · [Incident finder](troubleshooting/INCIDENTS.md) · [Mock interviews](mock-interviews/README.md) · [SadServers](sadservers/README.md)
+[STAR answers](practice/star.md) · [Rapid revision](practice/quick-revision.md) · [Incident finder](cheatsheets/INCIDENTS.md) · [Mock interviews](practice/mock-interviews.md) · [SadServers](practice/sadservers.md)
 
 **Preparing for an interview?** Read [How to answer](SPEAKING.md), then pick a subject. Say the answer before opening the explanation. For a scenario, name the impact, explain what would change your mind and describe how you would verify recovery.
 
-**On call?** Start with [the first five minutes](troubleshooting/README.md). Check your target, permissions and rollback path before acting. The examples use fictional identifiers and include probes that can produce traffic or reveal data.
+**On call?** Start with [the first five minutes](cheatsheets/README.md). Check your target, permissions and rollback path before acting. The examples use fictional identifiers and include probes that can produce traffic or reveal data.
+
+## Browse on mobile
+
+[Question index](interview-questions/README.md) · [All debugging guides](cheatsheets/README.md) · [Practice](practice/quick-revision.md) · [Coverage and gaps](research/COVERAGE-MATRIX.md)
 
 ## Start here
 
@@ -16,38 +20,38 @@
 
 ### Next subjects
 
-**[Bash](03-bash/README.md)** · [Basic](03-bash/01-basic.md) · [Intermediate](03-bash/02-intermediate.md) · [Advanced](03-bash/03-advanced.md) · [Scenarios](03-bash/04-scenario-based.md) · [Tricky](03-bash/05-tricky-questions.md) · [Debug](03-bash/06-debugging-cheatsheet.md)
+**[Bash](interview-questions/bash-concepts.md)** · [Basic](interview-questions/bash-concepts.md#basic) · [Intermediate](interview-questions/bash-concepts.md#intermediate) · [Advanced](interview-questions/bash-concepts.md#advanced) · [Scenarios](interview-questions/bash-scenarios-and-tricky.md#scenarios) · [Tricky](interview-questions/bash-scenarios-and-tricky.md#tricky) · [Debug](cheatsheets/bash.md)
 
-**[Networking](04-networking/README.md)** · [Basic](04-networking/01-basic.md) · [Intermediate](04-networking/02-intermediate.md) · [Advanced](04-networking/03-advanced.md) · [Scenarios](04-networking/04-scenario-based.md) · [Tricky](04-networking/05-tricky-questions.md) · [Debug](04-networking/06-debugging-cheatsheet.md)
+**[Networking](interview-questions/networking-concepts.md)** · [Basic](interview-questions/networking-concepts.md#basic) · [Intermediate](interview-questions/networking-concepts.md#intermediate) · [Advanced](interview-questions/networking-concepts.md#advanced) · [Scenarios](interview-questions/networking-scenarios-and-tricky.md#scenarios) · [Tricky](interview-questions/networking-scenarios-and-tricky.md#tricky) · [Debug](cheatsheets/networking.md)
 
-**[Git](05-git/README.md)** · [Basic](05-git/01-basic.md) · [Intermediate](05-git/02-intermediate.md) · [Advanced](05-git/03-advanced.md) · [Scenarios](05-git/04-scenario-based.md) · [Tricky](05-git/05-tricky-questions.md) · [Debug](05-git/06-debugging-cheatsheet.md)
+**[Git](interview-questions/git-concepts.md)** · [Basic](interview-questions/git-concepts.md#basic) · [Intermediate](interview-questions/git-concepts.md#intermediate) · [Advanced](interview-questions/git-concepts.md#advanced) · [Scenarios](interview-questions/git-scenarios-and-tricky.md#scenarios) · [Tricky](interview-questions/git-scenarios-and-tricky.md#tricky) · [Debug](cheatsheets/git.md)
 
 ## Delivery and cloud
 
-- [DevOps and SDLC](01-devops-fundamentals/README.md) · [Maven and artifacts](06-build-tools/README.md) · [YAML and JSON](06-build-tools/configuration/README.md)
-- [CI/CD](07-cicd/README.md) · [Jenkins](08-jenkins/README.md) · [GitHub Actions](09-github-actions/README.md)
-- [Docker](10-docker/README.md) · [Internals](10-docker/internals/README.md) · [Kubernetes](11-kubernetes/README.md) · [Helm](12-helm/README.md)
-- [AWS · 11 service rounds](13-aws/README.md) · [Terraform](14-terraform/README.md) · [Ansible](15-ansible/README.md) · [Argo CD](16-gitops/README.md)
+- [DevOps and SDLC](interview-questions/devops-fundamentals.md) · [Maven and artifacts](interview-questions/build-tools.md) · [YAML and JSON](interview-questions/build-tools-configuration.md)
+- [CI/CD](interview-questions/cicd.md) · [Jenkins](interview-questions/jenkins.md) · [GitHub Actions](interview-questions/github-actions.md)
+- [Docker](interview-questions/docker.md) · [Internals](interview-questions/docker-internals.md) · [Kubernetes](interview-questions/kubernetes.md) · [Helm](interview-questions/helm.md)
+- [AWS · 11 service rounds](interview-questions/aws.md) · [Terraform](interview-questions/terraform.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
 
 ## Operations and design
 
-- [Prometheus and Grafana](17-monitoring/README.md) · [Logging](18-logging/README.md) · [OpenTelemetry](19-observability/README.md)
-- [DevSecOps](20-devsecops/README.md) · [Secrets and certificates](20-devsecops/secrets/README.md)
-- [SRE](21-sre/README.md) · [Incidents and RCA](21-sre/incidents/README.md) · [Recovery](21-sre/recovery/README.md) · [Availability](21-sre/availability/README.md)
-- [Databases](22-databases/README.md) · [Nginx](23-nginx/README.md) · [FinOps](cloud-cost/README.md) · [Python](24-python/README.md)
-- [System design](25-system-design/README.md) · [Deployments](25-system-design/deployments/README.md) · [Platforms](26-platform-engineering/README.md)
+- [Prometheus and Grafana](interview-questions/monitoring.md) · [Logging](interview-questions/logging.md) · [OpenTelemetry](interview-questions/observability.md)
+- [DevSecOps](interview-questions/devsecops.md) · [Secrets and certificates](interview-questions/devsecops-secrets.md)
+- [SRE](interview-questions/sre.md) · [Incidents and RCA](interview-questions/sre-incidents.md) · [Recovery](interview-questions/sre-recovery.md) · [Availability](interview-questions/sre-availability.md)
+- [Databases](interview-questions/databases.md) · [Nginx](interview-questions/nginx.md) · [FinOps](interview-questions/cloud-cost.md) · [Python](interview-questions/python.md)
+- [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
 - [Linux](cheatsheets/linux.md)
-- [Bash](03-bash/06-debugging-cheatsheet.md)
-- [Networking](04-networking/06-debugging-cheatsheet.md)
-- [Git](05-git/06-debugging-cheatsheet.md)
-- [Docker](10-docker/06-debugging-cheatsheet.md)
-- [Kubernetes](11-kubernetes/06-debugging-cheatsheet.md)
-- [Jenkins](08-jenkins/06-debugging-cheatsheet.md)
-- [AWS](13-aws/06-debugging-cheatsheet.md)
-- [Terraform](14-terraform/06-debugging-cheatsheet.md)
+- [Bash](cheatsheets/bash.md)
+- [Networking](cheatsheets/networking.md)
+- [Git](cheatsheets/git.md)
+- [Docker](cheatsheets/docker.md)
+- [Kubernetes](cheatsheets/kubernetes.md)
+- [Jenkins](cheatsheets/jenkins.md)
+- [AWS](cheatsheets/aws.md)
+- [Terraform](cheatsheets/terraform.md)
 
 ## How to read the labels
 
@@ -55,4 +59,4 @@ P0 covers essentials, P1 practical depth and P2 specialised trade-offs. Prioriti
 
 ## Handbook maintenance
 
-[Study order](ROADMAP.md) · [Coverage](research/COVERAGE-MATRIX.md) · [Progress](PROGRESS.md) · [Interview evidence](research/INTERVIEW-EXPERIENCES.md) · [Sources](research/SOURCES.md) · [Research log](research/RESEARCH-LOG.md) · [Technical audit](audits/TECHNICAL-AUDIT.md) · [Limits](audits/KNOWN-LIMITATIONS.md) · [Contributing](CONTRIBUTING.md) · [Master prompt](MASTER_PROMPT.md) · [Changes](CHANGELOG.md)
+[Study order](ROADMAP.md) · [Coverage](research/COVERAGE-MATRIX.md) · [Progress](PROGRESS.md) · [Interview evidence](research/INTERVIEW-EXPERIENCES.md) · [Sources](research/SOURCES.md) · [Research log](research/RESEARCH-LOG.md) · [Technical audit](research/TECHNICAL-AUDIT.md) · [Limits](research/KNOWN-LIMITATIONS.md) · [Contributing](CONTRIBUTING.md) · [Master prompt](MASTER_PROMPT.md) · [Changes](CHANGELOG.md)

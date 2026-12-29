@@ -2,6 +2,15 @@
 
 [Home](README.md)
 
+## 2026-12-29 · Folder cleanup
+
+Consolidated 35 top-level folders into five. All 442 question texts, source destinations and practice content were checked against the [pre-move tree](https://github.com/Ronithkumar/interview-prep/tree/6b2cd67886cff1173d521ed57862aba3753ad330). Older bookmarks to the numbered folders need updating. No subject was dropped.
+
+- [Interview questions](interview-questions/README.md) contains the four expanded subjects and 41 focused rounds. Expanded subjects have two study files each.
+- [Cheatsheets](cheatsheets/README.md) holds the incident finder, nine guides and the safety procedure.
+- [Practice](practice/quick-revision.md) holds rapid review, STAR, mock interviews and SadServers exercises.
+- [Research](research/COVERAGE-MATRIX.md) includes audits and limitations. `tools/` retains the offline checker.
+
 ## 2026-12-29 · Linux expansion
 
 - Expanded 34 questions to 140, retaining the previous identifiers. Added 23 incident walkthroughs and three labs.
@@ -16,4 +25,4 @@
 - Added focused service, delivery and operations rounds, plus production checks for Docker, Jenkins, AWS, Kubernetes and Terraform.
 - Added linked revision paths, incident navigation, mock scoring, lab hints and an offline documentation checker.
 
-Use Git history for exact revisions. [Known limitations](audits/KNOWN-LIMITATIONS.md) are tracked separately.
+Use Git history for exact revisions. [Known limitations](research/KNOWN-LIMITATIONS.md) are tracked separately.

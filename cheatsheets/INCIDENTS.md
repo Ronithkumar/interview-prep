@@ -1,0 +1,162 @@
+# Incident finder
+
+[Home](../README.md) · [Read the triage and safety rules](README.md)
+
+[Linux](#linux) · [Bash](#bash) · [Network](#networking) · [Git](#git-and-github) · [Delivery](#delivery-and-containers) · [AWS](#aws) · [Infrastructure](#infrastructure) · [Monitoring](#observability-and-security) · [Reliability](#reliability) · [Data](#data-and-platform)
+
+## Linux
+
+- [Slow API and high load](linux.md#case-l401)
+- [Exit 137 and OOM evidence](linux.md#case-l402)
+- [Missing space after log removal](linux.md#case-l403)
+- [Free space but creation fails](linux.md#case-l404)
+- [Release permission denied](linux.md#case-l405)
+- [Host hangs and D state](linux.md#case-l406)
+- [Too many open files](linux.md#case-l407)
+- [Identify a log writer](linux.md#case-l408)
+- [Stop a respawning worker](linux.md#case-l409)
+- [Startup fails with 203/EXEC](linux.md#case-l410)
+- [Timer triggers but backup runs once](linux.md#case-l411)
+- [SSH key rejected](linux.md#case-l412)
+- [Emergency mode after fstab edit](linux.md#case-l413)
+- [Read-only database path](linux.md#case-l414)
+- [Busy mount](linux.md#case-l415)
+- [Cannot fork](linux.md#case-l416)
+- [Watch creation returns ENOSPC](linux.md#case-l417)
+- [Socket listens after service stop](linux.md#case-l418)
+- [Log gap](linux.md#case-l419)
+- [One tenant cannot upload](linux.md#case-l420)
+- [Administrator cannot replace file](linux.md#case-l421)
+- [Stale mount in a service](linux.md#case-l422)
+- [RSS grows but heap is flat](linux.md#case-l423)
+- [High VM steal time](linux.md#case-l424)
+- [Repeated native crashes](linux.md#case-l425)
+- [Duplicate scheduled jobs](linux.md#case-l426)
+- [Missing executable interpreter](linux.md#case-l427)
+- [Slow API during exports](linux.md#case-l428)
+- [Throughput falls with more workers](linux.md#case-l429)
+- [Unexplained reboot](linux.md#case-l430)
+
+## Bash
+
+- [A backup works manually and fails under cron. Where do you start?](bash.md#case-b401)
+- [A failed build still promotes an artifact. How would you investigate?](bash.md#case-b402)
+- [A script processes the wrong number of files only in CI. What would you check?](bash.md#case-b403)
+- [Two scheduled exports wrote overlapping data. How would you respond?](bash.md#case-b404)
+- [A checked-out script exists but the runner says bad interpreter. Why?](bash.md#case-b405)
+- [A CI trace prints a secret. What do you do first?](bash.md#case-b406)
+
+## Networking
+
+- [An API works on localhost but another host cannot reach it. What next?](networking.md#case-n401)
+- [The service works by IP but fails by hostname. How do you isolate DNS?](networking.md#case-n402)
+- [SSH to an EC2 VM times out. How would you avoid locking everyone out?](networking.md#case-n403)
+- [TLS breaks on one hostname after certificate rotation. What do you check?](networking.md#case-n404)
+- [A gateway returns 502 or 504 after a release. Where do you look?](networking.md#case-n405)
+- [Only one client sees 429 while others see 200. Is the service down?](networking.md#case-n406)
+- [A rollout fails with address already in use. Should you stop the existing process?](networking.md#case-n407)
+
+## Git and GitHub
+
+- [Two branches conflict in deployment configuration. How do you resolve it?](git.md#case-g401)
+- [Your push was rejected. How do you avoid losing someone else’s work?](git.md#case-g402)
+- [You switched away from a detached commit. Is the work gone?](git.md#case-g403)
+- [A merged release broke production. How do you undo it?](git.md#case-g404)
+- [A credential was committed and pushed. Is deleting the file enough?](git.md#case-g405)
+- [A change from Windows marks every line modified. What would you do?](git.md#case-g406)
+- [CI builds the wrong version from a tag. What evidence do you collect?](git.md#case-g407)
+
+## Delivery and containers
+
+[Release process](../interview-questions/devops-fundamentals.md#scenario)
+
+
+- [The build is green but no integration tests ran. What next?](../interview-questions/build-tools.md#scenario)
+
+- [A feature flag changes after a parser upgrade. What do you check?](../interview-questions/build-tools-configuration.md#scenario)
+
+- [Staging passed but production failed. Where do you start?](../interview-questions/cicd.md#scenario)
+
+- [Jenkins times out before running Maven. What do you do?](../interview-questions/jenkins.md#scenario)
+
+- [A deployment job is waiting indefinitely. What next?](../interview-questions/github-actions.md#scenario)
+
+- [The final image exits but the builder works. What do you check?](../interview-questions/docker.md#scenario)
+
+- [Latency spikes every time workers scale. What next?](../interview-questions/docker-internals.md#scenario)
+
+- [Pods are Running but a Service has no usable endpoints. What do you do?](../interview-questions/kubernetes.md#scenario)
+
+- [An upgrade times out. Where do you start?](../interview-questions/helm.md#scenario)
+
+## AWS
+
+- [A resource suddenly looks missing. What next?](../interview-questions/aws-foundations.md#scenario)
+
+- [A Jenkins deployment gets AccessDenied. What next?](../interview-questions/aws-iam.md#scenario)
+
+- [An instance is unreachable after a kernel update. What next?](../interview-questions/aws-ec2.md#scenario)
+
+- [Private builds cannot download dependencies. What next?](../interview-questions/aws-vpc.md#scenario)
+
+- [Only one prefix returns 403. What next?](../interview-questions/aws-s3.md#scenario)
+
+- [A new rollout leaves no healthy targets. What next?](../interview-questions/aws-load-balancing.md#scenario)
+
+- [A new release serves old JavaScript. What next?](../interview-questions/aws-dns-cdn.md#scenario)
+
+- [Connections time out after a failover. What next?](../interview-questions/aws-rds.md#scenario)
+
+- [An ECS deployment reports CannotPullContainerError. What next?](../interview-questions/aws-containers.md#scenario)
+
+- [An outage produced no alarm. What next?](../interview-questions/aws-observability.md#scenario)
+
+- [The build succeeds but deployment fails. What next?](../interview-questions/aws-delivery.md#scenario)
+
+## Infrastructure
+
+- [A deployment stops on a state lock. What next?](../interview-questions/terraform.md#scenario)
+
+- [A role restarts a service on every run. What next?](../interview-questions/ansible.md#scenario)
+
+- [A hotfix keeps disappearing. What next?](../interview-questions/gitops.md#scenario)
+
+## Observability and security
+
+- [An alert is firing but nobody was notified. What next?](../interview-questions/prometheus.md#scenario)
+
+- [The graph becomes flat after an edit. What next?](../interview-questions/grafana.md#scenario)
+
+- [Logs vanish after a collector update. What next?](../interview-questions/logging.md#scenario)
+
+- [The Collector runs but traces disappear. What next?](../interview-questions/observability.md#scenario)
+
+- [A dependency gate blocks an urgent fix. What next?](../interview-questions/devsecops.md#scenario)
+
+- [A renewal succeeds but clients report expiry. What next?](../interview-questions/devsecops-secrets.md#scenario)
+
+## Reliability
+
+- [The service meets availability but users complain. What next?](../interview-questions/sre.md#scenario)
+
+- [Several engineers want to change production at once. What do you do?](../interview-questions/sre-incidents.md#scenario)
+
+- [The backup succeeded but a restore fails. What next?](../interview-questions/sre-recovery.md#scenario)
+
+- [Traffic spikes while scaling is delayed. What next?](../interview-questions/sre-availability.md#scenario)
+
+## Data and platform
+
+- [Requests time out waiting for a connection. What next?](../interview-questions/databases.md#scenario)
+
+- [Nginx starts returning 504. What next?](../interview-questions/nginx.md#scenario)
+
+- [Data transfer cost doubles after a release. What next?](../interview-questions/cloud-cost.md#scenario)
+
+- [A helper command hangs in CI. What next?](../interview-questions/python.md#scenario)
+
+- [Backlog grows while worker CPU stays low. What next?](../interview-questions/system-design.md#scenario)
+
+- [A canary doubles failures only for one route. What next?](../interview-questions/system-design-deployments.md#scenario)
+
+- [A template update breaks new services. What next?](../interview-questions/platform-engineering.md#scenario)

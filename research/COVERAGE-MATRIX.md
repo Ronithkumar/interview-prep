@@ -8,9 +8,9 @@
 
 ## Core
 
-### 1. [DevOps and SDLC](../01-devops-fundamentals/README.md)
+### 1. [DevOps and SDLC](../interview-questions/devops-fundamentals.md)
 
-Focused round · [Opening question](../01-devops-fundamentals/README.md#basic) · [Incident](../01-devops-fundamentals/README.md#scenario)
+Focused round · [Opening question](../interview-questions/devops-fundamentals.md#basic) · [Incident](../interview-questions/devops-fundamentals.md#scenario)
 
 Releases are faster but more incidents occur. What would you do?
 
@@ -43,270 +43,270 @@ Expanded · **140 primary questions** including 30 scenarios. Two interview file
 | Deployment | [Patching](../interview-questions/linux-concepts.md#l109) | [ELF loader](../interview-questions/linux-scenarios-and-tricky.md#l427) |
 | Recovery | [Core files](../interview-questions/linux-concepts.md#l323) | [Reboot](../interview-questions/linux-scenarios-and-tricky.md#l430) |
 
-Remaining Linux validation includes controlled boot and storage recovery, enforcement under real distribution policies and tracing on an isolated full VM. The [audit](../audits/TECHNICAL-AUDIT.md) separates examples from exercised procedures.
+Remaining Linux validation includes controlled boot and storage recovery, enforcement under real distribution policies and tracing on an isolated full VM. The [audit](TECHNICAL-AUDIT.md) separates examples from exercised procedures.
 
-### 3. [Bash](../03-bash/README.md)
+### 3. [Bash](../interview-questions/bash-concepts.md)
 
-Expanded · 31 primary questions · 6 incident walkthroughs · [Lab](../03-bash/08-hands-on-labs.md) · [Cheatsheet](../03-bash/06-debugging-cheatsheet.md)
+Expanded · 31 primary questions · 6 incident walkthroughs · [Lab](../interview-questions/bash-scenarios-and-tricky.md#labs) · [Cheatsheet](../cheatsheets/bash.md)
 
 Shell execution, arguments, pipelines, control flow, scheduling and safe failure. Further work includes job control, test frameworks and parser portability.
 
-### 4. [Networking](../04-networking/README.md)
+### 4. [Networking](../interview-questions/networking-concepts.md)
 
-Expanded · 34 primary questions · 7 incident walkthroughs · [Lab](../04-networking/08-hands-on-labs.md) · [Cheatsheet](../04-networking/06-debugging-cheatsheet.md)
+Expanded · 34 primary questions · 7 incident walkthroughs · [Lab](../interview-questions/networking-scenarios-and-tricky.md#labs) · [Cheatsheet](../cheatsheets/networking.md)
 
 Addressing, resolution, routing, TCP, TLS, HTTP, AWS policy and service diagnosis. More depth is needed on BGP, VPNs and captures in controlled labs.
 
-### 5. [Git and GitHub](../05-git/README.md)
+### 5. [Git and GitHub](../interview-questions/git-concepts.md)
 
-Expanded · 32 primary questions · 7 incident walkthroughs · [Lab](../05-git/08-hands-on-labs.md) · [Cheatsheet](../05-git/06-debugging-cheatsheet.md)
+Expanded · 32 primary questions · 7 incident walkthroughs · [Lab](../interview-questions/git-scenarios-and-tricky.md#labs) · [Cheatsheet](../cheatsheets/git.md)
 
 Snapshots, refs, integration, conflicts, release recovery and GitHub controls. Further work includes signing policy, large repositories and submodule recovery.
 
 ## Delivery
 
-### 6. [Builds and artifacts](../06-build-tools/README.md)
+### 6. [Builds and artifacts](../interview-questions/build-tools.md)
 
-Focused round · [Opening question](../06-build-tools/README.md#basic) · [Incident](../06-build-tools/README.md#scenario)
+Focused round · [Opening question](../interview-questions/build-tools.md#basic) · [Incident](../interview-questions/build-tools.md#scenario)
 
 The build is green but no integration tests ran. What next?
 
-### 7. [YAML and JSON](../06-build-tools/configuration/README.md)
+### 7. [YAML and JSON](../interview-questions/build-tools-configuration.md)
 
-Focused round · [Opening question](../06-build-tools/configuration/README.md#basic) · [Incident](../06-build-tools/configuration/README.md#scenario)
+Focused round · [Opening question](../interview-questions/build-tools-configuration.md#basic) · [Incident](../interview-questions/build-tools-configuration.md#scenario)
 
 A feature flag changes after a parser upgrade. What do you check?
 
-### 8. [CI/CD](../07-cicd/README.md)
+### 8. [CI/CD](../interview-questions/cicd.md)
 
-Focused round · [Opening question](../07-cicd/README.md#basic) · [Incident](../07-cicd/README.md#scenario)
+Focused round · [Opening question](../interview-questions/cicd.md#basic) · [Incident](../interview-questions/cicd.md#scenario)
 
 Staging passed but production failed. Where do you start?
 
-### 9. [Jenkins](../08-jenkins/README.md)
+### 9. [Jenkins](../interview-questions/jenkins.md)
 
-Focused round · [Opening question](../08-jenkins/README.md#basic) · [Incident](../08-jenkins/README.md#scenario)
+Focused round · [Opening question](../interview-questions/jenkins.md#basic) · [Incident](../interview-questions/jenkins.md#scenario)
 
 Jenkins times out before running Maven. What do you do?
 
-### 10. [GitHub Actions](../09-github-actions/README.md)
+### 10. [GitHub Actions](../interview-questions/github-actions.md)
 
-Focused round · [Opening question](../09-github-actions/README.md#basic) · [Incident](../09-github-actions/README.md#scenario)
+Focused round · [Opening question](../interview-questions/github-actions.md#basic) · [Incident](../interview-questions/github-actions.md#scenario)
 
 A deployment job is waiting indefinitely. What next?
 
-### 11. [Docker](../10-docker/README.md)
+### 11. [Docker](../interview-questions/docker.md)
 
-Focused round · [Opening question](../10-docker/README.md#basic) · [Incident](../10-docker/README.md#scenario)
+Focused round · [Opening question](../interview-questions/docker.md#basic) · [Incident](../interview-questions/docker.md#scenario)
 
 The final image exits but the builder works. What do you check?
 
-### 12. [Container internals](../10-docker/internals/README.md)
+### 12. [Container internals](../interview-questions/docker-internals.md)
 
-Focused round · [Opening question](../10-docker/internals/README.md#basic) · [Incident](../10-docker/internals/README.md#scenario)
+Focused round · [Opening question](../interview-questions/docker-internals.md#basic) · [Incident](../interview-questions/docker-internals.md#scenario)
 
 Latency spikes every time workers scale. What next?
 
-### 13. [Kubernetes](../11-kubernetes/README.md)
+### 13. [Kubernetes](../interview-questions/kubernetes.md)
 
-Focused round · [Opening question](../11-kubernetes/README.md#basic) · [Incident](../11-kubernetes/README.md#scenario)
+Focused round · [Opening question](../interview-questions/kubernetes.md#basic) · [Incident](../interview-questions/kubernetes.md#scenario)
 
 Pods are Running but a Service has no usable endpoints. What do you do?
 
-### 14. [Helm](../12-helm/README.md)
+### 14. [Helm](../interview-questions/helm.md)
 
-Focused round · [Opening question](../12-helm/README.md#basic) · [Incident](../12-helm/README.md#scenario)
+Focused round · [Opening question](../interview-questions/helm.md#basic) · [Incident](../interview-questions/helm.md#scenario)
 
 An upgrade times out. Where do you start?
 
 ## AWS
 
-### 15. [AWS foundations](../13-aws/foundations/README.md)
+### 15. [AWS foundations](../interview-questions/aws-foundations.md)
 
-Focused round · [Opening question](../13-aws/foundations/README.md#basic) · [Incident](../13-aws/foundations/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-foundations.md#basic) · [Incident](../interview-questions/aws-foundations.md#scenario)
 
 A resource suddenly looks missing. What next?
 
-### 16. [IAM](../13-aws/iam/README.md)
+### 16. [IAM](../interview-questions/aws-iam.md)
 
-Focused round · [Opening question](../13-aws/iam/README.md#basic) · [Incident](../13-aws/iam/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-iam.md#basic) · [Incident](../interview-questions/aws-iam.md#scenario)
 
 A Jenkins deployment gets AccessDenied. What next?
 
-### 17. [EC2, EBS and AMIs](../13-aws/ec2/README.md)
+### 17. [EC2, EBS and AMIs](../interview-questions/aws-ec2.md)
 
-Focused round · [Opening question](../13-aws/ec2/README.md#basic) · [Incident](../13-aws/ec2/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-ec2.md#basic) · [Incident](../interview-questions/aws-ec2.md#scenario)
 
 An instance is unreachable after a kernel update. What next?
 
-### 18. [VPC](../13-aws/vpc/README.md)
+### 18. [VPC](../interview-questions/aws-vpc.md)
 
-Focused round · [Opening question](../13-aws/vpc/README.md#basic) · [Incident](../13-aws/vpc/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-vpc.md#basic) · [Incident](../interview-questions/aws-vpc.md#scenario)
 
 Private builds cannot download dependencies. What next?
 
-### 19. [S3](../13-aws/s3/README.md)
+### 19. [S3](../interview-questions/aws-s3.md)
 
-Focused round · [Opening question](../13-aws/s3/README.md#basic) · [Incident](../13-aws/s3/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-s3.md#basic) · [Incident](../interview-questions/aws-s3.md#scenario)
 
 Only one prefix returns 403. What next?
 
-### 20. [Load balancing and Auto Scaling](../13-aws/load-balancing/README.md)
+### 20. [Load balancing and Auto Scaling](../interview-questions/aws-load-balancing.md)
 
-Focused round · [Opening question](../13-aws/load-balancing/README.md#basic) · [Incident](../13-aws/load-balancing/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-load-balancing.md#basic) · [Incident](../interview-questions/aws-load-balancing.md#scenario)
 
 A new rollout leaves no healthy targets. What next?
 
-### 21. [Route 53 and CloudFront](../13-aws/dns-cdn/README.md)
+### 21. [Route 53 and CloudFront](../interview-questions/aws-dns-cdn.md)
 
-Focused round · [Opening question](../13-aws/dns-cdn/README.md#basic) · [Incident](../13-aws/dns-cdn/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-dns-cdn.md#basic) · [Incident](../interview-questions/aws-dns-cdn.md#scenario)
 
 A new release serves old JavaScript. What next?
 
-### 22. [RDS](../13-aws/rds/README.md)
+### 22. [RDS](../interview-questions/aws-rds.md)
 
-Focused round · [Opening question](../13-aws/rds/README.md#basic) · [Incident](../13-aws/rds/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-rds.md#basic) · [Incident](../interview-questions/aws-rds.md#scenario)
 
 Connections time out after a failover. What next?
 
-### 23. [ECR, ECS and EKS](../13-aws/containers/README.md)
+### 23. [ECR, ECS and EKS](../interview-questions/aws-containers.md)
 
-Focused round · [Opening question](../13-aws/containers/README.md#basic) · [Incident](../13-aws/containers/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-containers.md#basic) · [Incident](../interview-questions/aws-containers.md#scenario)
 
 An ECS deployment reports CannotPullContainerError. What next?
 
-### 24. [CloudWatch and CloudTrail](../13-aws/observability/README.md)
+### 24. [CloudWatch and CloudTrail](../interview-questions/aws-observability.md)
 
-Focused round · [Opening question](../13-aws/observability/README.md#basic) · [Incident](../13-aws/observability/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-observability.md#basic) · [Incident](../interview-questions/aws-observability.md#scenario)
 
 An outage produced no alarm. What next?
 
-### 25. [AWS delivery services](../13-aws/delivery/README.md)
+### 25. [AWS delivery services](../interview-questions/aws-delivery.md)
 
-Focused round · [Opening question](../13-aws/delivery/README.md#basic) · [Incident](../13-aws/delivery/README.md#scenario)
+Focused round · [Opening question](../interview-questions/aws-delivery.md#basic) · [Incident](../interview-questions/aws-delivery.md#scenario)
 
 The build succeeds but deployment fails. What next?
 
 ## Infrastructure
 
-### 26. [Terraform](../14-terraform/README.md)
+### 26. [Terraform](../interview-questions/terraform.md)
 
-Focused round · [Opening question](../14-terraform/README.md#basic) · [Incident](../14-terraform/README.md#scenario)
+Focused round · [Opening question](../interview-questions/terraform.md#basic) · [Incident](../interview-questions/terraform.md#scenario)
 
 A deployment stops on a state lock. What next?
 
-### 27. [Ansible](../15-ansible/README.md)
+### 27. [Ansible](../interview-questions/ansible.md)
 
-Focused round · [Opening question](../15-ansible/README.md#basic) · [Incident](../15-ansible/README.md#scenario)
+Focused round · [Opening question](../interview-questions/ansible.md#basic) · [Incident](../interview-questions/ansible.md#scenario)
 
 A role restarts a service on every run. What next?
 
-### 28. [GitOps and Argo CD](../16-gitops/README.md)
+### 28. [GitOps and Argo CD](../interview-questions/gitops.md)
 
-Focused round · [Opening question](../16-gitops/README.md#basic) · [Incident](../16-gitops/README.md#scenario)
+Focused round · [Opening question](../interview-questions/gitops.md#basic) · [Incident](../interview-questions/gitops.md#scenario)
 
 A hotfix keeps disappearing. What next?
 
 ## Operations
 
-### 29. [Prometheus](../17-monitoring/prometheus/README.md)
+### 29. [Prometheus](../interview-questions/prometheus.md)
 
-Focused round · [Opening question](../17-monitoring/prometheus/README.md#basic) · [Incident](../17-monitoring/prometheus/README.md#scenario)
+Focused round · [Opening question](../interview-questions/prometheus.md#basic) · [Incident](../interview-questions/prometheus.md#scenario)
 
 An alert is firing but nobody was notified. What next?
 
-### 30. [Grafana](../17-monitoring/grafana/README.md)
+### 30. [Grafana](../interview-questions/grafana.md)
 
-Focused round · [Opening question](../17-monitoring/grafana/README.md#basic) · [Incident](../17-monitoring/grafana/README.md#scenario)
+Focused round · [Opening question](../interview-questions/grafana.md#basic) · [Incident](../interview-questions/grafana.md#scenario)
 
 The graph becomes flat after an edit. What next?
 
-### 31. [Log aggregation](../18-logging/README.md)
+### 31. [Log aggregation](../interview-questions/logging.md)
 
-Focused round · [Opening question](../18-logging/README.md#basic) · [Incident](../18-logging/README.md#scenario)
+Focused round · [Opening question](../interview-questions/logging.md#basic) · [Incident](../interview-questions/logging.md#scenario)
 
 Logs vanish after a collector update. What next?
 
-### 32. [OpenTelemetry](../19-observability/README.md)
+### 32. [OpenTelemetry](../interview-questions/observability.md)
 
-Focused round · [Opening question](../19-observability/README.md#basic) · [Incident](../19-observability/README.md#scenario)
+Focused round · [Opening question](../interview-questions/observability.md#basic) · [Incident](../interview-questions/observability.md#scenario)
 
 The Collector runs but traces disappear. What next?
 
-### 33. [DevSecOps](../20-devsecops/README.md)
+### 33. [DevSecOps](../interview-questions/devsecops.md)
 
-Focused round · [Opening question](../20-devsecops/README.md#basic) · [Incident](../20-devsecops/README.md#scenario)
+Focused round · [Opening question](../interview-questions/devsecops.md#basic) · [Incident](../interview-questions/devsecops.md#scenario)
 
 A dependency gate blocks an urgent fix. What next?
 
-### 34. [Secrets and certificates](../20-devsecops/secrets/README.md)
+### 34. [Secrets and certificates](../interview-questions/devsecops-secrets.md)
 
-Focused round · [Opening question](../20-devsecops/secrets/README.md#basic) · [Incident](../20-devsecops/secrets/README.md#scenario)
+Focused round · [Opening question](../interview-questions/devsecops-secrets.md#basic) · [Incident](../interview-questions/devsecops-secrets.md#scenario)
 
 A renewal succeeds but clients report expiry. What next?
 
-### 35. [SRE](../21-sre/README.md)
+### 35. [SRE](../interview-questions/sre.md)
 
-Focused round · [Opening question](../21-sre/README.md#basic) · [Incident](../21-sre/README.md#scenario)
+Focused round · [Opening question](../interview-questions/sre.md#basic) · [Incident](../interview-questions/sre.md#scenario)
 
 The service meets availability but users complain. What next?
 
-### 36. [Incident management and RCA](../21-sre/incidents/README.md)
+### 36. [Incident management and RCA](../interview-questions/sre-incidents.md)
 
-Focused round · [Opening question](../21-sre/incidents/README.md#basic) · [Incident](../21-sre/incidents/README.md#scenario)
+Focused round · [Opening question](../interview-questions/sre-incidents.md#basic) · [Incident](../interview-questions/sre-incidents.md#scenario)
 
 Several engineers want to change production at once. What do you do?
 
-### 37. [Backups and disaster recovery](../21-sre/recovery/README.md)
+### 37. [Backups and disaster recovery](../interview-questions/sre-recovery.md)
 
-Focused round · [Opening question](../21-sre/recovery/README.md#basic) · [Incident](../21-sre/recovery/README.md#scenario)
+Focused round · [Opening question](../interview-questions/sre-recovery.md#basic) · [Incident](../interview-questions/sre-recovery.md#scenario)
 
 The backup succeeded but a restore fails. What next?
 
-### 38. [Availability and scalability](../21-sre/availability/README.md)
+### 38. [Availability and scalability](../interview-questions/sre-availability.md)
 
-Focused round · [Opening question](../21-sre/availability/README.md#basic) · [Incident](../21-sre/availability/README.md#scenario)
+Focused round · [Opening question](../interview-questions/sre-availability.md#basic) · [Incident](../interview-questions/sre-availability.md#scenario)
 
 Traffic spikes while scaling is delayed. What next?
 
-### 39. [Databases](../22-databases/README.md)
+### 39. [Databases](../interview-questions/databases.md)
 
-Focused round · [Opening question](../22-databases/README.md#basic) · [Incident](../22-databases/README.md#scenario)
+Focused round · [Opening question](../interview-questions/databases.md#basic) · [Incident](../interview-questions/databases.md#scenario)
 
 Requests time out waiting for a connection. What next?
 
-### 40. [Nginx and reverse proxies](../23-nginx/README.md)
+### 40. [Nginx and reverse proxies](../interview-questions/nginx.md)
 
-Focused round · [Opening question](../23-nginx/README.md#basic) · [Incident](../23-nginx/README.md#scenario)
+Focused round · [Opening question](../interview-questions/nginx.md#basic) · [Incident](../interview-questions/nginx.md#scenario)
 
 Nginx starts returning 504. What next?
 
-### 41. [FinOps](../cloud-cost/README.md)
+### 41. [FinOps](../interview-questions/cloud-cost.md)
 
-Focused round · [Opening question](../cloud-cost/README.md#basic) · [Incident](../cloud-cost/README.md#scenario)
+Focused round · [Opening question](../interview-questions/cloud-cost.md#basic) · [Incident](../interview-questions/cloud-cost.md#scenario)
 
 Data transfer cost doubles after a release. What next?
 
-### 42. [Python automation](../24-python/README.md)
+### 42. [Python automation](../interview-questions/python.md)
 
-Focused round · [Opening question](../24-python/README.md#basic) · [Incident](../24-python/README.md#scenario)
+Focused round · [Opening question](../interview-questions/python.md#basic) · [Incident](../interview-questions/python.md#scenario)
 
 A helper command hangs in CI. What next?
 
-### 43. [System design](../25-system-design/README.md)
+### 43. [System design](../interview-questions/system-design.md)
 
-Focused round · [Opening question](../25-system-design/README.md#basic) · [Incident](../25-system-design/README.md#scenario)
+Focused round · [Opening question](../interview-questions/system-design.md#basic) · [Incident](../interview-questions/system-design.md#scenario)
 
 Backlog grows while worker CPU stays low. What next?
 
-### 44. [Deployment strategies](../25-system-design/deployments/README.md)
+### 44. [Deployment strategies](../interview-questions/system-design-deployments.md)
 
-Focused round · [Opening question](../25-system-design/deployments/README.md#basic) · [Incident](../25-system-design/deployments/README.md#scenario)
+Focused round · [Opening question](../interview-questions/system-design-deployments.md#basic) · [Incident](../interview-questions/system-design-deployments.md#scenario)
 
 A canary doubles failures only for one route. What next?
 
-### 45. [Platform engineering](../26-platform-engineering/README.md)
+### 45. [Platform engineering](../interview-questions/platform-engineering.md)
 
-Focused round · [Opening question](../26-platform-engineering/README.md#basic) · [Incident](../26-platform-engineering/README.md#scenario)
+Focused round · [Opening question](../interview-questions/platform-engineering.md#basic) · [Incident](../interview-questions/platform-engineering.md#scenario)
 
 A template update breaks new services. What next?
