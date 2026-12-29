@@ -1,6 +1,6 @@
 # Linux · 85 interview questions
 
-[Home](../README.md) · [Concepts](../interview-questions/linux-concepts.md) · [Scenarios and tricky](../interview-questions/linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
+[Home](../README.md) · [Concepts](linux-concepts.md) · [Scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
 
 [Basic · 30](#basic) · [Intermediate · 30](#intermediate) · [Advanced · 25](#advanced) · [Quick revision](#quick-revision) · [References](#references)
 
@@ -8,7 +8,7 @@ Start with process state, permissions and storage. Then diagnose one failure usi
 
 **Rehearse first.** Pick a prompt from the level index. Give a direct answer, explain why it works, then use one example from a lab or project. Open the answer to check your reasoning and try the follow-up with one assumption changed. [Speaking guide](../SPEAKING.md)
 
-**P0** essentials · **P1** practical depth · **P2** specialist trade-offs. E links identify public interview themes. The linked manuals support the mechanisms. Use commands only in an authorized environment and [check the risk labels](../troubleshooting/README.md#risk-labels).
+**P0** essentials · **P1** practical depth · **P2** specialist trade-offs. E links identify public interview themes. The linked manuals support the mechanisms. Use commands only in an authorized environment and [check the risk labels](../cheatsheets/README.md#risk-labels).
 
 ## Basic
 
@@ -1790,79 +1790,79 @@ Cover the cues and answer these 46 P0 questions aloud. Return to the linked ques
 
   Wants pulls in another unit with a weaker dependency.
 
-- [L401 · The API is slow and load has doubled. Is CPU the cause?](../interview-questions/linux-scenarios-and-tricky.md#l401)
+- [L401 · The API is slow and load has doubled. Is CPU the cause?](linux-scenarios-and-tricky.md#l401)
 
   I’d read the later vmstat rows. A sustained run queue above capacity with little idle CPU points toward compute pressure. Many blocked tasks with idle CPU send me to storage or other waits. I’d confirm a hot process with fresh samples.
 
-- [L402 · A worker exits with 137 while the host has free RAM. How do you prove an OOM kill?](../interview-questions/linux-scenarios-and-tricky.md#l402)
+- [L402 · A worker exits with 137 while the host has free RAM. How do you prove an OOM kill?](linux-scenarios-and-tricky.md#l402)
 
   I’d correlate kernel messages with a rise in oom_kill for the affected cgroup and check local and ancestor limits. Exit 137 alone is inconclusive. A replacement process may belong to a new group.
 
-- [L403 · Writes fail after a large log was removed. Why is space still missing?](../interview-questions/linux-scenarios-and-tricky.md#l403)
+- [L403 · Writes fail after a large log was removed. Why is space still missing?](linux-scenarios-and-tricky.md#l403)
 
   If blocks are full but visible files are small, I’d match an unlinked descriptor’s device and size to the affected filesystem. Without that evidence I’d check inaccessible trees, snapshots and reserved space.
 
-- [L404 · There are free gigabytes but no new files can be created. What next?](../interview-questions/linux-scenarios-and-tricky.md#l404)
+- [L404 · There are free gigabytes but no new files can be created. What next?](linux-scenarios-and-tricky.md#l404)
 
   If IFree is zero on the target mount, I’d narrow the scan to the suspected producer. If inodes remain, I’d check quotas and whether the application writes through a different mount.
 
-- [L405 · A service fails with permission denied after deployment. How do you isolate it?](../interview-questions/linux-scenarios-and-tricky.md#l405)
+- [L405 · A service fails with permission denied after deployment. How do you isolate it?](linux-scenarios-and-tricky.md#l405)
 
   I’d check parent search permissions, group membership and ACL masks. If those allow access, I’d inspect the unit sandbox, mount flags and security-policy denials. A successful root test would hide the problem.
 
-- [L408 · A log grows by 2 GB every hour. Which process is writing it?](../interview-questions/linux-scenarios-and-tricky.md#l408)
+- [L408 · A log grows by 2 GB every hour. Which process is writing it?](linux-scenarios-and-tricky.md#l408)
 
   I’d match the device and inode and look for an FD such as 3w or 3u. That identifies a possible writer. I’d compare growth across samples and check the logging route. Process I/O counters cover all files. A logging daemon may be writing on another service’s behalf.
 
-- [L409 · You stop a noisy worker and it immediately comes back. How do you stop it safely?](../interview-questions/linux-scenarios-and-tricky.md#l409)
+- [L409 · You stop a noisy worker and it immediately comes back. How do you stop it safely?](linux-scenarios-and-tricky.md#l409)
 
   A different PID or start time suggests replacement. I’d check the service, timer, socket or orchestrator. The same PID in D suggests an outstanding wait. A zombie has already exited.
 
-- [L410 · The new release fails with systemd status 203/EXEC. Where do you start?](../interview-questions/linux-scenarios-and-tricky.md#l410)
+- [L410 · The new release fails with systemd status 203/EXEC. Where do you start?](linux-scenarios-and-tricky.md#l410)
 
   203/EXEC points to failure executing the configured program. I’d check the effective command, path traversal, executable mode, interpreter and noexec options. A missing loader can produce a confusing missing-file error.
 
-- [L411 · The backup timer keeps elapsing but the service ran only once. Why?](../interview-questions/linux-scenarios-and-tricky.md#l411)
+- [L411 · The backup timer keeps elapsing but the service ran only once. Why?](linux-scenarios-and-tricky.md#l411)
 
   A timer doesn’t restart a unit that is already active. A successful oneshot with RemainAfterExit=yes can stay active after its command ends. An actually running backup could also be taking longer than its interval.
 
-- [L412 · One deployment user gets SSH publickey denied while teammates can log in. What next?](../interview-questions/linux-scenarios-and-tricky.md#l412)
+- [L412 · One deployment user gets SSH publickey denied while teammates can log in. What next?](linux-scenarios-and-tricky.md#l412)
 
   An authentication refusal means I reached an SSH server. I’d correlate the client’s offered public key fingerprint with the server reason and the actual authorized key source. Some systems log under sshd or use a central identity service.
 
-- [L413 · After an fstab edit the VM boots into emergency mode. How do you recover?](../interview-questions/linux-scenarios-and-tricky.md#l413)
+- [L413 · After an fstab edit the VM boots into emergency mode. How do you recover?](linux-scenarios-and-tricky.md#l413)
 
   I’d compare the failing mount unit and configured UUID with the attached filesystem. A typo, late device and damaged volume require different fixes. I’d avoid starting any writer on an empty mount point.
 
-- [L420 · One tenant cannot upload files while everyone else can. Blocks and inodes are available. What next?](../interview-questions/linux-scenarios-and-tricky.md#l420)
+- [L420 · One tenant cannot upload files while everyone else can. Blocks and inodes are available. What next?](linux-scenarios-and-tricky.md#l420)
 
   EDQUOT points toward a quota. I’d check user, group and project quotas where supported and compare the application’s own tenant limit. An ordinary access error would send me back to permissions.
 
-- [L501 · Can a process really use more than 100 percent CPU?](../interview-questions/linux-scenarios-and-tricky.md#l501)
+- [L501 · Can a process really use more than 100 percent CPU?](linux-scenarios-and-tricky.md#l501)
 
   Yes. In a per-core display a multithreaded process can consume more than one CPU.
 
-- [L502 · Does an active systemd unit prove the API is available?](../interview-questions/linux-scenarios-and-tricky.md#l502)
+- [L502 · Does an active systemd unit prove the API is available?](linux-scenarios-and-tricky.md#l502)
 
   No. Active describes a unit state.
 
-- [L506 · Can you remove a file you cannot write to?](../interview-questions/linux-scenarios-and-tricky.md#l506)
+- [L506 · Can you remove a file you cannot write to?](linux-scenarios-and-tricky.md#l506)
 
   Yes, if I’m allowed to remove the directory entry.
 
-- [L507 · A file’s ctime changed but its checksum didn’t. Was the file recreated?](../interview-questions/linux-scenarios-and-tricky.md#l507)
+- [L507 · A file’s ctime changed but its checksum didn’t. Was the file recreated?](linux-scenarios-and-tricky.md#l507)
 
   I can’t infer that. ctime records a change to inode status, such as a mode or owner change.
 
-- [L508 · Why does ls show a 100 GB file while du reports only a few megabytes?](../interview-questions/linux-scenarios-and-tricky.md#l508)
+- [L508 · Why does ls show a 100 GB file while du reports only a few megabytes?](linux-scenarios-and-tricky.md#l508)
 
   A sparse file has a logical length that can include holes without allocated blocks.
 
-- [L512 · A unit is masked but still shows active. Is systemd contradicting itself?](../interview-questions/linux-scenarios-and-tricky.md#l512)
+- [L512 · A unit is masked but still shows active. Is systemd contradicting itself?](linux-scenarios-and-tricky.md#l512)
 
   No. Masking blocks future activation, while a unit that was already running can continue until it is stopped.
 
-- [L514 · Does a successful kill -0 mean the service is healthy?](../interview-questions/linux-scenarios-and-tricky.md#l514)
+- [L514 · Does a successful kill -0 mean the service is healthy?](linux-scenarios-and-tricky.md#l514)
 
   No signal is delivered. The call checks whether a target exists and whether the caller could signal it.
 
@@ -2045,4 +2045,4 @@ Reviewed 2026-12-29. Links inside each answer go directly to the applicable manu
 - [L200 · GNU readelf](https://sourceware.org/binutils/docs/binutils/readelf.html)
 - [L201 · elf(5)](https://man7.org/linux/man-pages/man5/elf.5.html)
 
-[Home](../README.md) · [Concepts](../interview-questions/linux-concepts.md) · [Scenarios and tricky](../interview-questions/linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
+[Home](../README.md) · [Concepts](linux-concepts.md) · [Scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)

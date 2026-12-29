@@ -1,0 +1,65 @@
+# Technical audit · 2026-12-29
+
+[Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
+
+## Linux expansion
+
+The baseline was GitHub main at `2641c75`. The former ten Linux pages are consolidated into two interview pages and one separate cheatsheet. All 34 existing question IDs and prompts were checked against the baseline. All previously cited technical URLs in those questions were retained. Use the new links in the home page if an old bookmark breaks.
+
+- Counted 30 Basic, 30 Intermediate, 25 Advanced, 30 scenarios and 25 tricky questions. All 140 have a spoken response and a follow-up. The 46 revision prompts, six labs and 30 incident cards reuse material or provide practice and are excluded from primary counts.
+- Reviewed overlaps across chapters. The Linux timer case tests an active oneshot, the Bash case tests cron execution context. The Linux socket case tests socket activation, the Networking case tests a bind conflict. The exit status question tests interpretation, while the OOM incident requires evidence and a recovery decision.
+- Checked 160 distinct technical URLs used by the Linux pages for retrieval, including the Ubuntu AppArmor redirect. Opened all nine new candidate links E13–E21. Access to AmbitionBox remained unavailable. Public accounts are evidence of themes only. Manual access does not validate every local software version.
+- The repository now has 442 primary prompts including 91 incidents. The checker found 100 Markdown pages, 2,378 internal links and 372 distinct external URLs. External retrieval in this revision focused on Linux. The offline checker verifies the category split, follow-ups, source links, incident fields and one-to-one scenario and card IDs for migrated subjects.
+- Parsed 102 Bash fences, 75 distinct, with `bash -n`. This checks syntax only. No production command was run.
+- In a temporary directory, launched an owned slow writer, matched its PID and writable descriptor using lsof, checked the device and inode through procfs and confirmed the original descriptor survived rename, path replacement and unlink. Verified a zero link count before terminating only the owned child with SIGTERM. This tested signal delivery and exit. The fixture had no application drain or supervisor.
+- A synthetic common-format access log with two 5xx responses and one 200 returned the expected client count of two. A 105 MiB sparse fixture matched the GNU find filter while consuming fewer allocated bytes than its apparent size.
+
+No live systemd boot, WSL session, storage failover, deliberate resource exhaustion, VM kernel rollout or production recovery was tested. No independent reviewer or physical phone was used.
+
+## Initial publication
+
+Author review and local validation of the first published handbook. The public repository initially showed no files or history to migrate. The default branch was initialized with a README and edits were assembled incrementally on a documentation branch. The working tree was compared with each GitHub tree before advancing its branch reference.
+
+### Documentation checks
+
+The offline checker found 131 primary prompts across four expanded chapters and 205 across 41 focused rounds. Those counts include 27 expanded incidents and 41 shorter scenarios. Mock questions, STAR examples, linked revision prompts, repeated incident cards and secondary follow-ups are excluded.
+
+- Checked relative Markdown destinations and simple heading anchors, closed code fences and details elements, question identifiers, exact prompt duplicates and required focused-round sections.
+- Parsed all 85 Bash fences, representing 48 distinct blocks, with Bash in syntax-only mode. No syntax errors. This checks parsing, not availability, permissions or operational outcomes.
+- Matched technical reference URLs to retrieved documentation or community material. Candidate sources and the two search-only Reddit excerpts are distinguished in the evidence log. Repeated references to sections of one manual share a URL.
+- Reviewed common traps including cumulative curl milestones, directory search permission, live versus historic CPU, the limits of status 137, Git rebase conflict sides, caller identity, state locks and ALB behavior when all registered targets fail health checks.
+- The offline checker can be rerun from the root with `python3 tools/check_docs.py`. It never runs example commands. It does not test future availability of external pages, judge semantic accuracy or simulate GitHub’s entire Markdown renderer.
+
+## Observed local results
+
+Environment used Linux 6.18.64, GNU Bash 5.2.37, Git 2.56.1, curl 8.14.1 and Python 3.12.16. The checks used temporary files, an isolated Git history and a loopback HTTP fixture.
+
+### Linux
+
+Two temporary names shared a device and inode with link count two. After unlinking both names the open reader reported zero links and returned the original content. This demonstrates lifetime, without claiming a measurable change in disk usage.
+
+Selected invocations of df, du, free, vmstat, ps, top, uptime, findmnt and namei succeeded against local fixtures or process views. The I/O pressure file was unavailable. PID 1 was not systemd. No service, host configuration or workload was changed.
+
+### Bash
+
+- Default failed-producer pipeline returned 0. With pipefail it returned 1.
+- Unquoted two-word expansion produced two arguments. Quoting produced one.
+- An empty variable gave the default expansion pair `/B` in the lab.
+- Post-increment from zero returned status 1 with counter value 1.
+- A loop in a default pipeline left the outer counter at 0. A quoted two-word argument and an empty argument retained a count of 2.
+
+### Networking
+
+- Checked the /23 example independently. It spans 172.16.22.0 through 172.16.23.255 and contains 512 addresses.
+- Local HTTP 200 and 503 both completed with curl exit status zero under default error handling.
+- The socket listing showed the temporary loopback listener but reported a netlink restriction. Route lookup was denied. OpenSSL help confirmed the hostname and verification-error options. No external login or TLS failure was simulated.
+
+### Git
+
+A disposable repository had one commit unique to each branch. Merging produced UU and three index stages. Stage 2 contained red and stage 3 green. Merge abort restored the initial red file. A detached draft survived through a recovery branch. A normal revert restored the prior blue content and retained the original history.
+
+## Limits and release checks
+
+Cloud and production examples received documentation review only. No production incident, provider outage, network-policy change, credential rotation, service restart or live disaster recovery was performed. The source set is selective. Human peer review and mobile device testing remain open.
+
+Before publishing another revision, compare the reviewed branch and base, check the file list for unrelated changes, inspect the generated differences and re-run the local checker. Record any version-specific differences and expand the focused rounds with real lab evidence.

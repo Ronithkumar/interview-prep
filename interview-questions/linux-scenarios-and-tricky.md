@@ -1,10 +1,10 @@
 # Linux · 55 scenario and tricky questions
 
-[Home](../README.md) · [Concepts](../interview-questions/linux-concepts.md) · [Scenarios and tricky](../interview-questions/linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
+[Home](../README.md) · [Concepts](linux-concepts.md) · [Scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
 
-[Scenarios · 30](#scenarios) · [Tricky · 25](#tricky) · [Practice labs](#labs) · [Quick revision](../interview-questions/linux-concepts.md#quick-revision)
+[Scenarios · 30](#scenarios) · [Tricky · 25](#tricky) · [Practice labs](#labs) · [Quick revision](linux-concepts.md#quick-revision)
 
-**Answer in your own voice.** For an unfamiliar incident use “I would”. Give the situation and your immediate task, pick evidence that separates two causes, choose a reversible action, then name the result you would check. For a real story, replace the hypothetical steps and results with what actually happened. [STAR examples](../mock-interviews/STAR.md)
+**Answer in your own voice.** For an unfamiliar incident use “I would”. Give the situation and your immediate task, pick evidence that separates two causes, choose a reversible action, then name the result you would check. For a real story, replace the hypothetical steps and results with what actually happened. [STAR examples](../practice/star.md)
 
 **For a tricky question**, make a prediction before opening the answer. State the condition that could reverse it. P0 covers essentials, P1 practical situations and P2 specialist trade-offs. Technical sources are inside each answer. E links point to candidate themes. All cases are original exercises.
 
@@ -1791,4 +1791,4 @@ Pick [the backup timer incident](#l411). Give a 60-second hypothetical answer. N
 
 **Pass** if you distinguish job exit from data recovery, protect the last good copy and can name the exact evidence you’d need before claiming a result.
 
-[Home](../README.md) · [Concepts](../interview-questions/linux-concepts.md) · [Scenarios and tricky](../interview-questions/linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
+[Home](../README.md) · [Concepts](linux-concepts.md) · [Scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)

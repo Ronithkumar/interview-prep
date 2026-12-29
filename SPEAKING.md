@@ -1,8 +1,8 @@
 # How to give an answer an interviewer can follow
 
-[Home](README.md) · [Incident checklist](troubleshooting/README.md)
+[Home](README.md) · [Incident checklist](cheatsheets/README.md)
 
-[Four spoken STAR examples with lab evidence](mock-interviews/STAR.md)
+[Four spoken STAR examples with lab evidence](practice/star.md)
 
 ## Pick the structure that fits the question
 

@@ -6,7 +6,7 @@ Maintain this Markdown handbook for DevOps engineers preparing for interviews, p
 
 ## Choose the next gap
 
-Read [coverage](research/COVERAGE-MATRIX.md), [progress](PROGRESS.md) and [limitations](audits/KNOWN-LIMITATIONS.md). Cover all 45 domains over successive revisions. Start with Linux, Bash, Networking and Git, followed by delivery and containers, AWS, Kubernetes, Terraform, observability, security, reliability and the remaining domains. Add a domain if evidence reveals a material gap. Do not use a question quota or pad counts with synonyms.
+Read [coverage](research/COVERAGE-MATRIX.md), [progress](PROGRESS.md) and [limitations](research/KNOWN-LIMITATIONS.md). Cover all 45 domains over successive revisions. Start with Linux, Bash, Networking and Git, followed by delivery and containers, AWS, Kubernetes, Terraform, observability, security, reliability and the remaining domains. Add a domain if evidence reveals a material gap. Do not use a question quota or pad counts with synonyms.
 
 ## Research
 

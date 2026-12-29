@@ -14,16 +14,16 @@ Reviewed 2026-12-29.
 
 ## Expansion queue
 
-Expand and migrate **one subject at a time**. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. Older chapters stay at their existing paths until their turn. This is a work queue, not an automatic schedule.
+Expand and migrate **one subject at a time**. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The four expanded chapters use this layout. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
 
 1. [x] **Linux** · [85 concepts](interview-questions/linux-concepts.md) · [30 scenarios and 25 tricky questions](interview-questions/linux-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/linux.md). All 34 prior IDs retained.
-2. [ ] **Bash** · start from [31 prompts](03-bash/README.md). Expand quoting, streams, pipelines, traps, safe file processing, concurrency and CI failures. Compare Linux scheduling cases before writing.
-3. [ ] **Networking** · start from [34 prompts](04-networking/README.md). Expand DNS, routing, TCP, TLS, HTTP, load balancers and cloud path diagnosis.
-4. [ ] **Git and GitHub** · start from [32 prompts](05-git/README.md). Expand history, safe recovery, collaboration, review, remote access and CI.
-5. [ ] Continue through the [remaining 41 rounds](research/COVERAGE-MATRIX.md) individually, starting with delivery and containers. Track both coverage and folder migration.
+2. [ ] **Bash** · start from [31 prompts](interview-questions/bash-concepts.md). Expand quoting, streams, pipelines, traps, safe file processing, concurrency and CI failures. Compare Linux scheduling cases before writing.
+3. [ ] **Networking** · start from [34 prompts](interview-questions/networking-concepts.md). Expand DNS, routing, TCP, TLS, HTTP, load balancers and cloud path diagnosis.
+4. [ ] **Git and GitHub** · start from [32 prompts](interview-questions/git-concepts.md). Expand history, safe recovery, collaboration, review, remote access and CI.
+5. [ ] Continue through the [remaining 41 rounds](research/COVERAGE-MATRIX.md) individually, starting with delivery and containers. Track remaining coverage and lab validation.
 
 For each subject retain IDs, audit overlap, verify technical citations, exercise safe examples and publish a reviewed revision before advancing.
 
 **Counting rule.** The 442 primary prompts include 91 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
 
-[Coverage and gaps](research/COVERAGE-MATRIX.md) · [Audit](audits/TECHNICAL-AUDIT.md)
+[Coverage and gaps](research/COVERAGE-MATRIX.md) · [Audit](research/TECHNICAL-AUDIT.md)
