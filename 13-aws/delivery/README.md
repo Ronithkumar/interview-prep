@@ -67,4 +67,4 @@ Original interview round. Technical reading checked 2026-12-29. Any E links desc
 
 ---
 
-[CloudWatch and CloudTrail](../../13-aws/observability/README.md)
+[CloudWatch and CloudTrail](../../13-aws/observability/README.md) · [Terraform](../../14-terraform/README.md)
