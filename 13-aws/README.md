@@ -1,5 +1,7 @@
 # AWS interview rounds
 
+[Open the production cheatsheet](06-debugging-cheatsheet.md)
+
 [Home](../README.md) · [Incident method](../troubleshooting/README.md)
 
 - [AWS foundations](foundations/README.md) — A resource suddenly looks missing. What next?

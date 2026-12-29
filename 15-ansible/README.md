@@ -58,9 +58,10 @@ No. That can hide real changes and prevent required handlers from running.
 
 Original interview round. Technical reading checked 2026-12-29. Any E links describe reported themes.
 
-[X27](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_checkmode.html)
+[X27](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_checkmode.html) · [Z20](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_handlers.html)
 
 - [Validating tasks: check mode and diff mode — Ansible Community Documentation](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_checkmode.html)
+- [Handlers: running operations on change — Ansible Community Documentation](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_handlers.html)
 
 
 ---

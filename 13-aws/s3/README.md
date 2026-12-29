@@ -58,10 +58,11 @@ No. A missing key can also yield 403 if the requester lacks appropriate list per
 
 Original interview round. Technical reading checked 2026-12-29. Any E links describe reported themes.
 
-[X19](https://docs.aws.amazon.com/AmazonS3/latest/userguide/troubleshoot-403-errors.html) · [Y18](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) · [X16](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
+[X19](https://docs.aws.amazon.com/AmazonS3/latest/userguide/troubleshoot-403-errors.html) · [Y18](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) · [Z22](https://docs.aws.amazon.com/AmazonS3/latest/API/API_GetObject.html) · [X16](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
 
 - [Troubleshoot access denied (403 Forbidden) errors in Amazon S3 - Amazon Simple Storage Service](https://docs.aws.amazon.com/AmazonS3/latest/userguide/troubleshoot-403-errors.html)
 - [Retaining multiple versions of objects with S3 Versioning - Amazon Simple Storage Service](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html)
+- [GetObject - Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/API/API_GetObject.html)
 - [Policy evaluation logic - AWS Identity and Access Management](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
 
 

@@ -1,5 +1,7 @@
 # Terraform
 
+[Open the production cheatsheet](06-debugging-cheatsheet.md)
+
 [Home](../README.md) · [Answer strategy](../SPEAKING.md) · [Safety](../troubleshooting/README.md#risk-labels)
 
 [Basic](#basic) · [Intermediate](#intermediate) · [Advanced](#advanced) · [Scenario](#scenario) · [Tricky](#tricky) · [Debugging](#debugging)
@@ -58,9 +60,10 @@ No. Validation checks configuration consistency. Provider permissions, remote da
 
 Original interview round. Technical reading checked 2026-12-29. Any E links describe reported themes.
 
-[X26](https://developer.hashicorp.com/terraform/language/state/locking) · [X48](https://developer.hashicorp.com/terraform/cli/commands/plan) · [X60](https://developer.hashicorp.com/terraform/cli/commands/validate) · [Y10](https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on) · [Y11](https://developer.hashicorp.com/terraform/language/state) · [Y12](https://developer.hashicorp.com/terraform/cli/commands/force-unlock) · [E2](../research/INTERVIEW-EXPERIENCES.md#e2)
+[X26](https://developer.hashicorp.com/terraform/language/state/locking) · [Z23](https://developer.hashicorp.com/terraform/language/state/sensitive-data) · [X48](https://developer.hashicorp.com/terraform/cli/commands/plan) · [X60](https://developer.hashicorp.com/terraform/cli/commands/validate) · [Y10](https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on) · [Y11](https://developer.hashicorp.com/terraform/language/state) · [Y12](https://developer.hashicorp.com/terraform/cli/commands/force-unlock) · [E2](../research/INTERVIEW-EXPERIENCES.md#e2)
 
 - [State: Locking | Terraform | HashiCorp Developer](https://developer.hashicorp.com/terraform/language/state/locking)
+- [Manage sensitive data in your configuration | Terraform | HashiCorp Developer](https://developer.hashicorp.com/terraform/language/state/sensitive-data)
 - [terraform plan command reference | Terraform | HashiCorp Developer](https://developer.hashicorp.com/terraform/cli/commands/plan)
 - [terraform validate command reference | Terraform | HashiCorp Developer](https://developer.hashicorp.com/terraform/cli/commands/validate)
 - [depends_on meta-argument reference | Terraform | HashiCorp Developer](https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on)

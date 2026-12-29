@@ -1,5 +1,7 @@
 # Jenkins
 
+[Open the production cheatsheet](06-debugging-cheatsheet.md)
+
 [Home](../README.md) · [Answer strategy](../SPEAKING.md) · [Safety](../troubleshooting/README.md#risk-labels)
 
 [Basic](#basic) · [Intermediate](#intermediate) · [Advanced](#advanced) · [Scenario](#scenario) · [Tricky](#tricky) · [Debugging](#debugging)

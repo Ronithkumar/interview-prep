@@ -58,10 +58,12 @@ No. Admission, scheduling, permission and runtime dependencies still apply.
 
 Original interview round. Technical reading checked 2026-12-29. Any E links describe reported themes.
 
-[X14](https://helm.sh/docs/helm/helm_upgrade/) · [X44](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) · [E2](../research/INTERVIEW-EXPERIENCES.md#e2)
+[X14](https://helm.sh/docs/helm/helm_upgrade/) · [X44](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) · [Z18](https://helm.sh/docs/helm/helm_history/) · [Z19](https://helm.sh/docs/helm/helm_status/) · [E2](../research/INTERVIEW-EXPERIENCES.md#e2)
 
 - [helm upgrade | Helm](https://helm.sh/docs/helm/helm_upgrade/)
 - [Deployments | Kubernetes](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
+- [helm history | Helm](https://helm.sh/docs/helm/helm_history/)
+- [helm status | Helm](https://helm.sh/docs/helm/helm_status/)
 
 
 ---

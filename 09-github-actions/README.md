@@ -58,11 +58,12 @@ No. Tokens, job permissions and environment policy still apply.
 
 Original interview round. Technical reading checked 2026-12-29. Any E links describe reported themes.
 
-[X10](https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions) · [X58](https://docs.github.com/en/actions/concepts/workflows-and-actions/deployment-environments) · [Y25](https://docs.github.com/en/actions/reference/security/secure-use)
+[X10](https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions) · [X58](https://docs.github.com/en/actions/concepts/workflows-and-actions/deployment-environments) · [Y25](https://docs.github.com/en/actions/reference/security/secure-use) · [Z17](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows)
 
 - [Workflow syntax for GitHub Actions - GitHub Docs](https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions)
 - [Deployment environments - GitHub Docs](https://docs.github.com/en/actions/concepts/workflows-and-actions/deployment-environments)
 - [Secure use reference - GitHub Docs](https://docs.github.com/en/actions/reference/security/secure-use)
+- [Workflows - GitHub Docs](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows)
 
 
 ---

@@ -58,10 +58,13 @@ No. Credential and configuration precedence matter. I’d verify the resolved ca
 
 Original interview round. Technical reading checked 2026-12-29. Any E links describe reported themes.
 
-[X15](https://docs.aws.amazon.com/wellarchitected/latest/framework/definitions.html) · [X59](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html)
+[X15](https://docs.aws.amazon.com/wellarchitected/latest/framework/definitions.html) · [X59](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html) · [Z16](https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/availability-zones.html) · [Z24](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_fault_isolation_multiaz_region_system.html) · [Z15](https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html)
 
 - [Definitions - AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/definitions.html)
 - [get-caller-identity — AWS CLI 2.44.4 Command Reference](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html)
+- [Availability Zones - AWS Fault Isolation Boundaries](https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/availability-zones.html)
+- [REL10-BP01 Deploy the workload to multiple locations - Reliability Pillar](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_fault_isolation_multiaz_region_system.html)
+- [Subnets for your VPC - Amazon Virtual Private Cloud](https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html)
 
 
 ---

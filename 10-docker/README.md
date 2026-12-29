@@ -1,5 +1,7 @@
 # Docker
 
+[Open the production cheatsheet](06-debugging-cheatsheet.md)
+
 [Home](../README.md) · [Answer strategy](../SPEAKING.md) · [Safety](../troubleshooting/README.md#risk-labels)
 
 [Basic](#basic) · [Intermediate](#intermediate) · [Advanced](#advanced) · [Scenario](#scenario) · [Tricky](#tricky) · [Debugging](#debugging)
@@ -58,9 +60,10 @@ No. It documents the intended port. Reachability depends on the runtime networki
 
 Original interview round. Technical reading checked 2026-12-29. Any E links describe reported themes.
 
-[X11](https://docs.docker.com/build/building/multi-stage/) · [X46](https://docs.docker.com/reference/cli/docker/container/logs/) · [X61](https://docs.docker.com/reference/cli/docker/container/inspect/) · [Y1](https://docs.docker.com/engine/network/) · [Y2](https://docs.docker.com/engine/storage/volumes/) · [E8](../research/INTERVIEW-EXPERIENCES.md#e8)
+[X11](https://docs.docker.com/build/building/multi-stage/) · [Z21](https://docs.docker.com/reference/dockerfile/) · [X46](https://docs.docker.com/reference/cli/docker/container/logs/) · [X61](https://docs.docker.com/reference/cli/docker/container/inspect/) · [Y1](https://docs.docker.com/engine/network/) · [Y2](https://docs.docker.com/engine/storage/volumes/) · [E8](../research/INTERVIEW-EXPERIENCES.md#e8)
 
 - [Multi-stage builds | Docker Docs](https://docs.docker.com/build/building/multi-stage/)
+- [Dockerfile reference | Docker Docs](https://docs.docker.com/reference/dockerfile/)
 - [docker container logs | Docker Docs](https://docs.docker.com/reference/cli/docker/container/logs/)
 - [docker container inspect | Docker Docs](https://docs.docker.com/reference/cli/docker/container/inspect/)
 - [Networking overview | Docker Docs](https://docs.docker.com/engine/network/)
