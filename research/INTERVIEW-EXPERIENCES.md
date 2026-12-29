@@ -32,7 +32,7 @@ Packet paths, subnets, SSH, DNS, ping and traceroute. Explain which hop is being
 
 [GeeksforGeeks · Directi campus DevOps](https://www.geeksforgeeks.org/interview-experiences/directi-interview-experience-set-21-campus-full-time-devops/)
 
-A /23 boundary, the last background job, thread resources, browser requests and aggregating a very large log. Examples here use different inputs.
+A /23 boundary, the last background job, thread resources, browser requests and aggregating a very large log. The subnet drill reuses the reported address and gives a worked range calculation.
 
 ## E6
 
