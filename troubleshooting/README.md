@@ -1,0 +1,37 @@
+# First five minutes
+
+[Home](../README.md) · [Method](../research/INTERVIEW-EXPERIENCES.md#e11)
+
+**During an outage** use your incident procedure, alert the owner and establish a timeline. Confirm the account, cluster, host and namespace before any action. If data loss or compromise is plausible, preserve evidence and involve the responsible team immediately.
+
+## Risk labels
+
+- **R · Read-only** inspects state. Queries can expose secrets, trigger audit logs or use significant resources. Restrict time and scope.
+- **P · Low-risk probe** sends traffic, runs a bounded diagnostic or writes local scratch data. Check permission and capacity first.
+- **C · Disruptive change** can interrupt work or affect access. Record prior state, approval, owner, canary and abort threshold before proceeding.
+- **X · Destructive** can lose data or history. Stop for a reviewed recovery procedure and tested backup. No routine step here requires this class.
+
+Risk depends on context. Treat an uncertain action as higher risk. Command examples use fictional paths, documentation addresses, sample PIDs and service names. Substitute confirmed values. Read one line at a time. A probe must target an approved endpoint with safe semantics.
+
+## Decision path
+
+1. **One user or everyone?** Compare a known-good client with a failing one using the same operation. Check region, version and account.
+2. **No response?** Separate DNS, route, TCP and TLS. If the request has an HTTP status, identify the component that produced it.
+3. **Only one host?** Compare queue, pressure, memory limits, space, service status and logs against a healthy peer.
+4. **Only scheduled runs?** Check effective identity, working directory, interpreter, input and exit codes. Preserve the first error.
+5. **Only the new release?** Match build SHA and deployed artifact, configuration, migration state and rollout time. A rollback can be unsafe after a schema change.
+
+## Before changing anything
+
+Record UTC time, impact, evidence and a falsifiable hypothesis. Prefer an approved reversible mitigation when delay causes harm. Avoid concurrent speculative fixes. Compare a canary against an unaffected control. Abort on a new error, worsening latency, integrity risk or exhausted capacity.
+
+## Close the incident
+
+Repeat the failing transaction from the affected path. Verify error rate, p95 latency, saturation, backlog and data integrity for a representative window. Record mitigation separately from proven cause.
+
+    Impact / start and end UTC
+    Observed evidence / missing evidence
+    Hypothesis / observation that disproved it
+    Approved change / prior state / rollback trigger
+    User-visible check / metrics / remaining risk
+    Prevention owner / due date / test
