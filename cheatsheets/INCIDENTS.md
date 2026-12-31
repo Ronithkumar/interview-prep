@@ -566,7 +566,15 @@
 - [New deployment causes hundreds of near-identical pages. What do you do?](prometheus.md#case-pm408)
 - [A recording rule stops producing a series after a query change. What next?](prometheus.md#case-pm409)
 
-- [The graph becomes flat after an edit. What next?](../interview-questions/grafana.md#scenario)
+### Grafana incidents
+
+- [The graph becomes flat after an edit. What next?](grafana.md#case-gr401)
+- [A dashboard panel is empty only for one environment. What next?](grafana.md#case-gr402)
+- [An error panel says 0% while logs show customer errors. How do you investigate?](grafana.md#case-gr403)
+- [A dashboard edit disappears after Grafana restarts. What would you do?](grafana.md#case-gr404)
+- [A Grafana-managed alert shows Error state instead of Firing. What next?](grafana.md#case-gr405)
+- [A dashboard suddenly loads slowly after adding new panels. What next?](grafana.md#case-gr406)
+- [A critical alert reaches the wrong on-call team. What do you investigate?](grafana.md#case-gr407)
 
 - [Logs vanish after a collector update. What next?](../interview-questions/logging.md#scenario)
 

@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Grafana](grafana.md)
 - [AWS CloudWatch and CloudTrail](aws-observability.md)
 - [Prometheus](prometheus.md)
 - [GitOps and Argo CD](gitops.md)
@@ -72,6 +73,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Grafana](grafana.md)
 - [AWS CloudWatch and CloudTrail](aws-observability.md)
 - [Prometheus](prometheus.md)
 - [GitOps and Argo CD](gitops.md)

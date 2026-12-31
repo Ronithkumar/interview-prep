@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Grafana expansion
+
+- Expanded five focused prompts to 31 primary questions: [19 concepts](interview-questions/grafana.md) and [7 scenarios plus 5 tricky questions](interview-questions/grafana-scenarios-and-tricky.md).
+- Added [7 incident cards](cheatsheets/grafana.md) and 2 labs. Retained the earlier prompts and legacy links.
+- Reviewed 19 official technical reference destinations; eight local synthetic assertions passed. No live Grafana dashboard, datasource or alert delivery tested.
+- Total: 2170 primary prompts; 16 focused rounds remain.
+
 ## 2026-12-31 · AWS CloudWatch and CloudTrail expansion
 
 - Expanded five focused prompts to 66 primary questions: [35 concepts](interview-questions/aws-observability.md) and [17 scenarios plus 14 tricky questions](interview-questions/aws-observability-scenarios-and-tricky.md).

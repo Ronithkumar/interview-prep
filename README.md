@@ -180,6 +180,12 @@
 
 4 learning topics · 3 incident areas · [4 labs](interview-questions/aws-observability-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-observability.md#quick-revision).
 
+### 29. Grafana · 31 questions
+
+[Read concepts](interview-questions/grafana.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/grafana-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/grafana.md)
+
+3 learning topics · 2 incident areas · [2 labs](interview-questions/grafana-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/grafana.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -196,6 +202,7 @@
 
 ## Production cheatsheets
 
+- [Grafana](cheatsheets/grafana.md)
 - [AWS CloudWatch and CloudTrail](cheatsheets/aws-observability.md)
 - [Prometheus](cheatsheets/prometheus.md)
 - [GitOps and Argo CD](cheatsheets/gitops.md)
