@@ -613,7 +613,20 @@
 
 ## Reliability
 
-- [The service meets availability but users complain. What next?](../interview-questions/sre.md#scenario)
+### SRE incidents
+
+- [The service meets availability but users complain. What next?](sre.md#case-sr401)
+- [The budget is consumed early this month. What do you do?](sre.md#case-sr402)
+- [The error rate suddenly reaches 2% on a 99.9% SLO. How urgent is it?](sre.md#case-sr403)
+- [One region is failing but the global SLO remains green. What next?](sre.md#case-sr404)
+- [An SLO dashboard says 100% success but traffic has disappeared. What next?](sre.md#case-sr405)
+- [A downstream API fails often. How do you protect the user-facing service?](sre.md#case-sr406)
+- [The on-call gets many duplicate alerts. What should change?](sre.md#case-sr407)
+- [A customer-facing canary has high latency but overall service is healthy. What now?](sre.md#case-sr408)
+- [The team spends three hours daily on a manual report. What would you do?](sre.md#case-sr409)
+- [Peak demand is approaching and current utilization seems low. What do you check?](sre.md#case-sr410)
+- [A teammate suggests excluding failed requests from the denominator. What would you say?](sre.md#case-sr411)
+- [The same alert keeps firing after an incident is marked resolved. What next?](sre.md#case-sr412)
 
 - [Several engineers want to change production at once. What do you do?](../interview-questions/sre-incidents.md#scenario)
 

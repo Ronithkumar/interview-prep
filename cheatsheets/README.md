@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [SRE](sre.md)
 - [Log aggregation](logging.md)
 - [AWS delivery services](aws-delivery.md)
 - [Grafana](grafana.md)
@@ -75,6 +76,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [SRE](sre.md)
 - [Log aggregation](logging.md)
 - [AWS delivery services](aws-delivery.md)
 - [Grafana](grafana.md)

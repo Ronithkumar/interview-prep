@@ -495,3 +495,25 @@ Pavan Reddy Cheedeti — self-reported candidate discussion of AWS CI/CD and dep
 Source: https://www.linkedin.com/posts/pavan-reddy-cheedeti-918237281_aws-devops-terraform-activity-7422651901051129857-gZua (accessed 2026-12-31). Questions and spoken answers here are independently written; original post wording is not reproduced.
 
 #
+
+## E88
+Sudheer Medaramettla: self-reported SRE interview discussing duties, alerting, dashboards, error budgets, objectives and automation.
+[Public candidate account](https://www.linkedin.com/posts/sudheer94_kubernetes-docker-observability-activity-7387144000069279744-QxJq) · accessed 2026-12-31.
+
+## E89
+Praveen Singampalli: self-reported senior SRE interview discussing service objectives, monitoring and troubleshooting.
+[Public candidate account](https://www.linkedin.com/posts/praveen-singampalli_my-adobe-senior-devopssre-interview-experience-activity-7121692343765798912-tajR) · accessed 2026-12-31.
+
+## E90
+Dinesh Jadhav: self-reported SRE interview discussing service objectives, prioritization and alert configuration.
+[Public candidate account](https://www.linkedin.com/posts/dinesh-jadhav-6b142037a_sre-sitereliabilityengineering-zeta-activity-7433715411340165120-6ZZw) · accessed 2026-12-31.
+
+## E91
+Anonymous r/sre candidate: self-reported dependency-failure interview exercise; comments provide discussion, not authoritative answers.
+[Public candidate account](https://www.reddit.com/r/sre/comments/15sophe) · accessed 2026-12-31.
+
+## E92
+Pooja Bhat: self-reported DevOps/SRE interview on release validation, error rate, objectives and rollback.
+[Public candidate account](https://www.linkedin.com/posts/pooja-bhat-46b319192_sre-sitereliabilityengineering-devops-activity-7486812041207255041-fzUe) · accessed 2026-12-31.
+
+Reported themes are not frequency data or employer-verified questions. Prompts and answers in this guide are independently written.

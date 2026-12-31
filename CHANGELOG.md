@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · SRE expansion
+
+- Expanded five focused prompts to 56 primary questions: [32 concepts](interview-questions/sre.md) and [12 scenarios plus 12 tricky questions](interview-questions/sre-scenarios-and-tricky.md).
+- Added [12 incident cards](cheatsheets/sre.md) and 4 labs. Retained the earlier prompts and legacy links.
+- Additive SRE fundamentals expansion: preserve original five question prompts and references plus related rounds. Avoid duplicating detailed incident response, recovery and availability & scalability chapters.
+- Total: 2313 primary prompts; 13 focused rounds remain.
+
 ## 2026-12-31 · Log aggregation expansion
 
 - Expanded five focused prompts to 37 primary questions: [23 concepts](interview-questions/logging.md) and [8 scenarios plus 6 tricky questions](interview-questions/logging-scenarios-and-tricky.md).
