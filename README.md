@@ -138,10 +138,16 @@
 
 3 learning topics · 2 incident areas · [2 labs](interview-questions/docker-internals-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/docker-internals.md#quick-revision).
 
+### 22. Helm · 65 questions
+
+[Read concepts](interview-questions/helm.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/helm-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/helm.md)
+
+4 learning topics · 3 incident areas · [1 labs](interview-questions/helm-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/helm.md#quick-revision).
+
 ## Delivery and cloud
 
 
-- [Helm](interview-questions/helm.md)
+
 - [AWS · 11 service rounds](interview-questions/aws.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
 
 ## Operations and design
@@ -154,6 +160,7 @@
 
 ## Production cheatsheets
 
+- [Helm](cheatsheets/helm.md)
 - [Container internals](cheatsheets/docker-internals.md)
 - [AWS Route 53 and CloudFront](cheatsheets/aws-dns-cdn.md)
 - [AWS load balancing and Auto Scaling](cheatsheets/aws-load-balancing.md)

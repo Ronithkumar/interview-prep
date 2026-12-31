@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Helm expansion · 2026-12-31
+
+Official Helm 4, version-pinned Helm 3 command docs, Kubernetes docs, and official Argo CD/Flux guidance directly opened 2026-12-31. Original links X14/X44/Z18/Z19 and E2 preserved. Existing Helm round's five exact prompts, scenario action/rollback/verify and legacy anchor compatibility retained. Helm 4 defaults server-side apply for new releases and latches existing apply method; --atomic renamed/deprecated in favor of --rollback-on-failure for upgrade; version-specific wait strategy and post-renderer plugin changes documented. Explicitly distinguish install/upgrade from render, test hooks and controller-driven GitOps. Existing Kubernetes production cheatsheet is retained; Helm-specific cards may be added separately. Every CLI example requiring cluster operations must use authorized RBAC and protect release data, manifests and logs. Neither Helm nor kubectl binaries detected; no cluster calls, no downloads, no mutation or live Helm rendering. Candidate E2 explicitly reports Helm install vs upgrade --install and how Helm works; E1 reports Helm chart topic. All questions/answers are original paraphrased study material except original repository prompts preserved. There are 49 distinct official technical reference URLs.
+
+[References](../interview-questions/helm.md#references).
+
 ## Container internals expansion · 2026-12-31
 
 All 20 official or authoritative upstream Linux kernel, Docker, Linux manual page and OCI runtime references retrieved directly. Original X12/L14/L19 sources retained in the reference set. No specific candidate report for a cgroup internals question was verified; prompts are independently authored technical practice. Runtime and kernel versions affect available counters and features.

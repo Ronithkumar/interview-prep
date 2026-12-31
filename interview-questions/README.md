@@ -48,6 +48,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Container internals · 37** · [Read concepts](docker-internals.md) · [Practice scenarios and tricky](docker-internals-scenarios-and-tricky.md) · [Debug](../cheatsheets/docker-internals.md)
 
+**Helm · 65** · [Read concepts](helm.md) · [Practice scenarios and tricky](helm-scenarios-and-tricky.md) · [Debug](../cheatsheets/helm.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -63,7 +65,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [DevSecOps](devsecops.md)
 - [GitOps and Argo CD](gitops.md)
 - [Grafana](grafana.md)
-- [Helm](helm.md)
 - [Log aggregation](logging.md)
 - [Nginx and reverse proxies](nginx.md)
 - [OpenTelemetry](observability.md)

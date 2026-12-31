@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Helm](helm.md)
 - [Container internals](docker-internals.md)
 - [AWS Route 53 and CloudFront](aws-dns-cdn.md)
 - [AWS load balancing and Auto Scaling](aws-load-balancing.md)
@@ -65,6 +66,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Helm](helm.md)
 - [Container internals](docker-internals.md)
 - [AWS Route 53 and CloudFront](aws-dns-cdn.md)
 - [AWS load balancing and Auto Scaling](aws-load-balancing.md)
