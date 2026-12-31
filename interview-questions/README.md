@@ -22,6 +22,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **CI/CD · 49** · [Read concepts](cicd.md) · [Practice scenarios and tricky](cicd-scenarios-and-tricky.md) · [Debug](../cheatsheets/cicd.md)
 
+**Jenkins · 93** · [Read concepts](jenkins.md) · [Practice scenarios and tricky](jenkins-scenarios-and-tricky.md) · [Debug](../cheatsheets/jenkins.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -48,7 +50,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [GitOps and Argo CD](gitops.md)
 - [Grafana](grafana.md)
 - [Helm](helm.md)
-- [Jenkins](jenkins.md)
 - [Kubernetes](kubernetes.md)
 - [Log aggregation](logging.md)
 - [Nginx and reverse proxies](nginx.md)

@@ -60,9 +60,15 @@
 
 3 learning topics · 3 incident areas · [Four labs](interview-questions/cicd-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/cicd.md#quick-revision).
 
+### 9. Jenkins · 93 questions
+
+[Read concepts](interview-questions/jenkins.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/jenkins-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/jenkins.md)
+
+5 learning topics · 4 incident areas · [3 labs](interview-questions/jenkins-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/jenkins.md#quick-revision).
+
 ## Delivery and cloud
 
-- [Jenkins](interview-questions/jenkins.md) · [GitHub Actions](interview-questions/github-actions.md)
+- [GitHub Actions](interview-questions/github-actions.md)
 - [Docker](interview-questions/docker.md) · [Internals](interview-questions/docker-internals.md) · [Kubernetes](interview-questions/kubernetes.md) · [Helm](interview-questions/helm.md)
 - [AWS · 11 service rounds](interview-questions/aws.md) · [Terraform](interview-questions/terraform.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
 

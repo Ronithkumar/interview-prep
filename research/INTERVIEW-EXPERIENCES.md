@@ -295,3 +295,15 @@ First-person report updated July 2021 describes a technical round with Maven lif
 [Glassdoor · Softobiz Technologies DevOps engineer interview](https://www.glassdoor.co.in/Interview/ow-would-you-design-a-CI-CD-pipeline-that-supports-blue-green-deployment-in-a-microservices-architecture-and-how-would-you-QTN_8076185.htm)
 
 Public anonymous candidate question/answer dated March 2025 discusses delivery design, blue-green traffic routing and rollback. The chapter's deployment trade-off questions and answers are independently written and do not assume rollback is always seamless.
+
+## E49
+
+[Reddit · DevOps candidate discussion](https://www.reddit.com/r/devops/comments/t40kdr/how_i_failed_my_first_devops_interview/)
+
+Author describes a DevOps interview question about avoiding duplicate Jenkins CI/CD pipeline code; motivates the shared-library theme in JK208. Original wording and answers independently composed. 2026-12-31, opened full public post.
+
+## E50
+
+[Reddit · DevOps candidate discussion](https://www.reddit.com/r/devops/comments/189u4nf/what_type_of_issues_you_get_to_debug_in_jenkins/)
+
+Author reports interviewers asked about debugging Jenkins pipeline issues. Supports the breadth of the original incident questions, not any exact scenario. 2026-12-31, opened full public post.

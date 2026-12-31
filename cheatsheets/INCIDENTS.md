@@ -192,7 +192,30 @@
 - [A migration completes but the new application fails. Is rollback safe?](cicd.md#case-cd411)
 - [There is an urgent production fix but the normal approval service is down. What do you do?](cicd.md#case-cd412)
 
-- [Jenkins times out before running Maven. What do you do?](../interview-questions/jenkins.md#scenario)
+### Jenkins incidents
+
+- [Jenkins times out before running Maven. What do you do?](jenkins.md#case-jk401)
+- [A push succeeds, but Jenkins never starts a build. What would you check?](jenkins.md#case-jk402)
+- [A pipeline suddenly builds the wrong Git commit. How do you isolate it?](jenkins.md#case-jk403)
+- [An agent is offline but the server itself looks up. What next?](jenkins.md#case-jk404)
+- [Several jobs wait for next available executor while active builds finish slowly. How do you respond?](jenkins.md#case-jk405)
+- [A queued Kubernetes pod agent never becomes ready. Where do you look?](jenkins.md#case-jk406)
+- [A Jenkins build fails during dependency downloads. What is your investigation?](jenkins.md#case-jk407)
+- [Build and test appear green, but no test results are archived. What should you do?](jenkins.md#case-jk408)
+- [A build fails with an unexpected Java or Maven version. What next?](jenkins.md#case-jk409)
+- [An artifact is present in Build but missing in Deploy running on another agent. How do you fix it?](jenkins.md#case-jk410)
+- [A deployment runs successfully but production still serves the old version. What do you inspect?](jenkins.md#case-jk411)
+- [Two jobs try to deploy to the same environment. What do you do?](jenkins.md#case-jk412)
+- [The pipeline leaked a credential in logs. How do you respond?](jenkins.md#case-jk413)
+- [A GitHub PR job unexpectedly gets access to release credentials. How do you contain it?](jenkins.md#case-jk414)
+- [After a plugin update, several Jenkins jobs stop parsing their Jenkinsfiles. How do you recover?](jenkins.md#case-jk415)
+- [The Jenkins controller is slow and builds remain queued. How do you separate causes?](jenkins.md#case-jk416)
+- [A controller restarts halfway through a deployment, and the pipeline resumes. Is rerunning safe?](jenkins.md#case-jk417)
+- [A build gets stuck waiting for manual approval and uses an executor. How do you improve it?](jenkins.md#case-jk418)
+- [A long-running Pipeline was aborted, but the remote deployment is still active. What do you do?](jenkins.md#case-jk419)
+- [The controller storage fills up and jobs begin failing. How do you recover safely?](jenkins.md#case-jk420)
+- [JCasC reload rejects a controller configuration change. What do you check?](jenkins.md#case-jk421)
+- [A Shared Library update breaks several teams' pipelines. How do you limit impact?](jenkins.md#case-jk422)
 
 - [A deployment job is waiting indefinitely. What next?](../interview-questions/github-actions.md#scenario)
 
