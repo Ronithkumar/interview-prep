@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [GitHub Actions](github-actions.md)
 - [CI/CD](cicd.md)
 - [YAML and JSON](build-tools-configuration.md)
 - [Builds and artifacts](build-tools.md)
@@ -56,6 +57,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [GitHub Actions](github-actions.md)
 - [CI/CD](cicd.md)
 - [YAML and JSON](build-tools-configuration.md)
 - [Builds and artifacts](build-tools.md)

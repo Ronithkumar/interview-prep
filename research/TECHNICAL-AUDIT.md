@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## GitHub Actions expansion
+
+Reviewed 2026-12-31 from main 2f71dd6fa51be0ceb22e79bdbf59b4d350734f8b. Preserved five prior prompts and legacy entry links. Added 37 primary prompts: 8 Basic, 10 Intermediate, 7 Advanced, 10 scenarios and 7 tricky.
+
+The synthetic local PyYAML BaseLoader fixture examined event mapping, permissions, job dependency and environment fields; custom graph checks rejected unknown and cyclic dependencies. A fixed shell program received a contributor-controlled synthetic string through an environment value and returned it literally. This is a limited local structural and data-handling check, not a full Actions schema, scheduler, expression interpreter, GitHub-hosted runner or authorization validation. Third lab not executed. No workflow run, deployment, token exchange, real secret or external credential operation occurred.
+
 ## Jenkins expansion
 
 Reviewed 2026-12-31 from main 0bdd1c8dfb9c0493fa64c358339063a6f0f6f98b. Preserved five prior prompts and legacy entry links. Added 88 primary prompts: 21 Basic, 19 Intermediate, 12 Advanced, 22 scenarios and 19 tricky.

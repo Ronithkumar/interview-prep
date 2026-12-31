@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · GitHub Actions expansion
+
+- Expanded five focused prompts to 42 primary questions: [25 concepts](interview-questions/github-actions.md) and [10 scenarios plus 7 tricky questions](interview-questions/github-actions-scenarios-and-tricky.md).
+- Added [10 incident cards](cheatsheets/github-actions.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Retrieved 22 official GitHub references and reused one documented candidate theme. Local synthetic structure, dependency graph and quoted-data fixture passed; actual GitHub Actions execution and permissions testing remain open.
+- Total: 1046 primary prompts; 35 focused rounds remain.
+
 ## 2026-12-31 · Jenkins expansion
 
 - Expanded five focused prompts to 93 primary questions: [52 concepts](interview-questions/jenkins.md) and [22 scenarios plus 19 tricky questions](interview-questions/jenkins-scenarios-and-tricky.md).

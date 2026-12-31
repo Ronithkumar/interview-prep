@@ -244,9 +244,23 @@ Expanded · **93 primary questions** including 22 scenarios. [Operational runboo
 
 ### 10. [GitHub Actions](../interview-questions/github-actions.md)
 
-Focused round · [Opening question](../interview-questions/github-actions.md#basic) · [Incident](../interview-questions/github-actions.md#scenario)
+Expanded · **42 primary questions** including 10 scenarios. [Operational runbooks](../cheatsheets/github-actions.md) · [3 labs](../interview-questions/github-actions-scenarios-and-tricky.md#labs).
 
-A deployment job is waiting indefinitely. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 10 |
+| Advanced | 7 |
+| Scenarios | 10 |
+| Tricky | 7 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Workflow structure and execution | [Study](../interview-questions/github-actions.md#ga101) |
+| Reusable automation and data flow | [Study](../interview-questions/github-actions.md#ga201) |
+| Security, privileged events and publishing | [Study](../interview-questions/github-actions.md#ga210) |
+
+[Technical audit](TECHNICAL-AUDIT.md#github-actions-expansion).
 
 ### 11. [Docker](../interview-questions/docker.md)
 

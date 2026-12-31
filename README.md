@@ -66,9 +66,15 @@
 
 5 learning topics · 4 incident areas · [3 labs](interview-questions/jenkins-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/jenkins.md#quick-revision).
 
+### 10. GitHub Actions · 42 questions
+
+[Read concepts](interview-questions/github-actions.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/github-actions-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/github-actions.md)
+
+3 learning topics · 3 incident areas · [3 labs](interview-questions/github-actions-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/github-actions.md#quick-revision).
+
 ## Delivery and cloud
 
-- [GitHub Actions](interview-questions/github-actions.md)
+
 - [Docker](interview-questions/docker.md) · [Internals](interview-questions/docker-internals.md) · [Kubernetes](interview-questions/kubernetes.md) · [Helm](interview-questions/helm.md)
 - [AWS · 11 service rounds](interview-questions/aws.md) · [Terraform](interview-questions/terraform.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
 
@@ -82,6 +88,7 @@
 
 ## Production cheatsheets
 
+- [GitHub Actions](cheatsheets/github-actions.md)
 - [CI/CD](cheatsheets/cicd.md)
 - [YAML and JSON](cheatsheets/build-tools-configuration.md)
 - [Builds and artifacts](cheatsheets/build-tools.md)

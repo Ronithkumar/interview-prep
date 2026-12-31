@@ -217,7 +217,18 @@
 - [JCasC reload rejects a controller configuration change. What do you check?](jenkins.md#case-jk421)
 - [A Shared Library update breaks several teams' pipelines. How do you limit impact?](jenkins.md#case-jk422)
 
-- [A deployment job is waiting indefinitely. What next?](../interview-questions/github-actions.md#scenario)
+### GitHub Actions incidents
+
+- [A deployment job is waiting indefinitely. What next?](github-actions.md#case-ga401)
+- [A pull request workflow does not trigger for a changed file. How do you investigate?](github-actions.md#case-ga402)
+- [A GitHub Actions job cannot find a self-hosted runner. What do you do?](github-actions.md#case-ga403)
+- [A dependent job gets an empty output even though the build passed. What next?](github-actions.md#case-ga404)
+- [A workflow fails with Resource not accessible by integration. What do you check?](github-actions.md#case-ga405)
+- [Two PR matrix jobs upload artifacts with the same name and one fails. How do you fix it?](github-actions.md#case-ga406)
+- [A release workflow is unexpectedly cancelled by another workflow. What next?](github-actions.md#case-ga407)
+- [OIDC login to AWS fails after moving to a production environment. What do you do?](github-actions.md#case-ga408)
+- [A workflow logs a credential even though masking was expected. What next?](github-actions.md#case-ga409)
+- [A workflow_run job downloads artifacts from an untrusted PR. What should happen?](github-actions.md#case-ga410)
 
 - [The final image exits but the builder works. What do you check?](../interview-questions/docker.md#scenario)
 
