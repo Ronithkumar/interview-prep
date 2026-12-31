@@ -90,6 +90,12 @@
 
 4 learning topics · 3 incident areas · [2 labs](interview-questions/aws-iam-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-iam.md#quick-revision).
 
+### 14. AWS VPC · 66 questions
+
+[Read concepts](interview-questions/aws-vpc.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-vpc-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-vpc.md)
+
+6 learning topics · 5 incident areas · [3 labs](interview-questions/aws-vpc-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-vpc.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -106,6 +112,7 @@
 
 ## Production cheatsheets
 
+- [AWS VPC](cheatsheets/aws-vpc.md)
 - [AWS IAM](cheatsheets/aws-iam.md)
 - [GitHub Actions](cheatsheets/github-actions.md)
 - [CI/CD](cheatsheets/cicd.md)
