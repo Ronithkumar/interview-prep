@@ -8,52 +8,76 @@
 
 ## By subject
 
-- [Platform engineering](platform-engineering.md)
-- [Deployment strategies](system-design-deployments.md)
-- [System design](system-design.md)
-- [Nginx and reverse proxies](nginx.md)
-- [Python for DevOps](python.md)
-- [FinOps and cloud cost](cloud-cost.md)
-- [Databases](databases.md)
-- [Backups and disaster recovery](sre-recovery.md)
-- [Availability and scalability](sre-availability.md)
-- [Incident management and RCA](sre-incidents.md)
-- [Secrets and certificates](devsecops-secrets.md)
-- [OpenTelemetry](observability.md)
-- [DevSecOps](devsecops.md)
-- [SRE](sre.md)
-- [Log aggregation](logging.md)
-- [AWS delivery services](aws-delivery.md)
-- [Grafana](grafana.md)
-- [AWS CloudWatch and CloudTrail](aws-observability.md)
-- [Prometheus](prometheus.md)
-- [GitOps and Argo CD](gitops.md)
-- [Ansible](ansible.md)
+### Foundations
+
+- [DevOps and SDLC](devops-fundamentals.md)
+- [Linux](linux.md)
+- [Bash](bash.md)
+- [Networking](networking.md)
+- [Git and GitHub](git.md)
+- [Builds and artifacts](build-tools.md)
+- [YAML and JSON](build-tools-configuration.md)
+
+### CI/CD
+
+- [CI/CD](cicd.md)
+- [Jenkins](jenkins.md)
+- [GitHub Actions](github-actions.md)
+
+### Containers
+
+- [Docker](docker.md)
+- [Container internals](docker-internals.md)
+- [Kubernetes](kubernetes.md)
+- [Helm](helm.md)
+
+### AWS
+
+- [AWS foundations](aws-foundations.md)
+- [AWS IAM](aws-iam.md)
+- [AWS VPC](aws-vpc.md)
+- [AWS EC2, EBS and AMIs](aws-ec2.md)
+- [AWS S3](aws-s3.md)
+- [AWS load balancing and Auto Scaling](aws-load-balancing.md)
+- [AWS Route 53 and CloudFront](aws-dns-cdn.md)
 - [AWS RDS and Aurora](aws-rds.md)
 - [AWS ECR, ECS and EKS](aws-containers.md)
-- [Helm](helm.md)
-- [Container internals](docker-internals.md)
-- [AWS Route 53 and CloudFront](aws-dns-cdn.md)
-- [AWS load balancing and Auto Scaling](aws-load-balancing.md)
-- [AWS S3](aws-s3.md)
-- [AWS foundations](aws-foundations.md)
-- [AWS EC2, EBS and AMIs](aws-ec2.md)
-- [AWS VPC](aws-vpc.md)
-- [AWS IAM](aws-iam.md)
-- [GitHub Actions](github-actions.md)
-- [CI/CD](cicd.md)
-- [YAML and JSON](build-tools-configuration.md)
-- [Builds and artifacts](build-tools.md)
-- [DevOps and SDLC](devops-fundamentals.md)
-- [AWS](aws.md)
-- [Bash](bash.md)
-- [Docker](docker.md)
-- [Git and GitHub](git.md)
-- [Jenkins](jenkins.md)
-- [Kubernetes](kubernetes.md)
-- [Linux](linux.md)
-- [Networking](networking.md)
+- [AWS CloudWatch and CloudTrail](aws-observability.md)
+- [AWS delivery services](aws-delivery.md)
+
+- [Shared AWS guide](aws.md)
+
+### Infrastructure automation
+
 - [Terraform](terraform.md)
+- [Ansible](ansible.md)
+- [GitOps and Argo CD](gitops.md)
+
+### Observability
+
+- [Prometheus](prometheus.md)
+- [Grafana](grafana.md)
+- [Log aggregation](logging.md)
+- [OpenTelemetry](observability.md)
+
+### Reliability and security
+
+- [SRE](sre.md)
+- [Incident management and RCA](sre-incidents.md)
+- [Backups and disaster recovery](sre-recovery.md)
+- [Availability and scalability](sre-availability.md)
+- [DevSecOps](devsecops.md)
+- [Secrets and certificates](devsecops-secrets.md)
+
+### Supporting DevOps operations
+
+- [Database operations](databases.md)
+- [Nginx and reverse proxies](nginx.md)
+- [FinOps and cloud cost](cloud-cost.md)
+- [Python for DevOps automation](python.md)
+- [Operational system architecture](system-design.md)
+- [Deployment strategies and recovery](system-design-deployments.md)
+- [DevOps platform engineering](platform-engineering.md)
 
 ## Risk labels
 
@@ -89,51 +113,4 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
-- [Platform engineering](platform-engineering.md)
-- [Deployment strategies](system-design-deployments.md)
-- [System design](system-design.md)
-- [Nginx and reverse proxies](nginx.md)
-- [Python for DevOps](python.md)
-- [FinOps and cloud cost](cloud-cost.md)
-- [Databases](databases.md)
-- [Backups and disaster recovery](sre-recovery.md)
-- [Availability and scalability](sre-availability.md)
-- [Incident management and RCA](sre-incidents.md)
-- [Secrets and certificates](devsecops-secrets.md)
-- [OpenTelemetry](observability.md)
-- [DevSecOps](devsecops.md)
-- [SRE](sre.md)
-- [Log aggregation](logging.md)
-- [AWS delivery services](aws-delivery.md)
-- [Grafana](grafana.md)
-- [AWS CloudWatch and CloudTrail](aws-observability.md)
-- [Prometheus](prometheus.md)
-- [GitOps and Argo CD](gitops.md)
-- [Ansible](ansible.md)
-- [AWS RDS and Aurora](aws-rds.md)
-- [AWS ECR, ECS and EKS](aws-containers.md)
-- [Helm](helm.md)
-- [Container internals](docker-internals.md)
-- [AWS Route 53 and CloudFront](aws-dns-cdn.md)
-- [AWS load balancing and Auto Scaling](aws-load-balancing.md)
-- [AWS S3](aws-s3.md)
-- [AWS foundations](aws-foundations.md)
-- [AWS EC2, EBS and AMIs](aws-ec2.md)
-- [AWS VPC](aws-vpc.md)
-- [AWS IAM](aws-iam.md)
-- [GitHub Actions](github-actions.md)
-- [CI/CD](cicd.md)
-- [YAML and JSON](build-tools-configuration.md)
-- [Builds and artifacts](build-tools.md)
-- [DevOps and SDLC](devops-fundamentals.md)
-- [Linux](linux.md)
-- [Bash](bash.md)
-- [Networking](networking.md)
-- [Git](git.md)
-- [Docker](docker.md)
-- [Kubernetes](kubernetes.md)
-- [Jenkins](jenkins.md)
-- [AWS](aws.md)
-- [Terraform](terraform.md)
-
-[Find an incident by symptom](INCIDENTS.md)
+[Browse by subject](#by-subject) or [find by symptom](INCIDENTS.md).

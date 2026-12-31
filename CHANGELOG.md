@@ -2,6 +2,12 @@
 
 [Home](README.md)
 
+## 2026-12-31 · DevOps-only scope and mobile navigation
+
+- Grouped all 45 chapters by learning path and shortened the root navigation while preserving direct links and previous chapter anchors.
+- Kept database, Python, system architecture and platform engineering focused on infrastructure, delivery and operations rather than application development.
+- 2,852 primary questions, including 633 incident scenarios; all 45 chapters expanded. Independent peer review and live validation remain open.
+
 ## 2026-12-31 · Platform engineering expansion
 
 - Expanded five focused prompts to 40 primary questions: [24 concepts](interview-questions/platform-engineering.md) and [8 scenarios plus 8 tricky questions](interview-questions/platform-engineering-scenarios-and-tricky.md).
