@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Platform engineering expansion
+
+- Expanded five focused prompts to 40 primary questions: [24 concepts](interview-questions/platform-engineering.md) and [8 scenarios plus 8 tricky questions](interview-questions/platform-engineering-scenarios-and-tricky.md).
+- Added [8 incident cards](cheatsheets/platform-engineering.md) and 4 labs. Retained the earlier prompts and legacy links.
+- Additive platform engineering expansion with original five questions, three source links and deployment-strategy cross-link. Topic-first concepts and operational scenarios, clear prospective spoken answers without invented past experience. Independent synthetic exercises for safe offline practice.
+- Total: 2852 primary prompts; 0 focused rounds remain.
+
 ## 2026-12-31 · Deployment strategies expansion
 
 - Expanded five focused prompts to 46 primary questions: [26 concepts](interview-questions/system-design-deployments.md) and [10 scenarios plus 10 tricky questions](interview-questions/system-design-deployments-scenarios-and-tricky.md).

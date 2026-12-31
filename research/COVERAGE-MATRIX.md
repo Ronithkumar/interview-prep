@@ -983,6 +983,20 @@ Expanded · **46 primary questions** including 10 scenarios. [Operational runboo
 
 ### 45. [Platform engineering](../interview-questions/platform-engineering.md)
 
-Focused round · [Opening question](../interview-questions/platform-engineering.md#basic) · [Incident](../interview-questions/platform-engineering.md#scenario)
+Expanded · **40 primary questions** including 8 scenarios. [Operational runbooks](../cheatsheets/platform-engineering.md) · [4 labs](../interview-questions/platform-engineering-scenarios-and-tricky.md#labs).
 
-A template update breaks new services. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 11 |
+| Advanced | 5 |
+| Scenarios | 8 |
+| Tricky | 8 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Platform purpose, operating model and developer experience | [Study](../interview-questions/platform-engineering.md#pe101) |
+| Self-service architecture, templates and delivery contracts | [Study](../interview-questions/platform-engineering.md#pe202) |
+| Tenant isolation, guardrails and cost | [Study](../interview-questions/platform-engineering.md#pe207) |
+
+[Technical audit](TECHNICAL-AUDIT.md#platform-engineering-expansion).
