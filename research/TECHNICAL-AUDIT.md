@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Kubernetes expansion
+
+Reviewed 2026-12-31 from main f4faa9eeebe932bb2ca4b6e9fe3d14abbd7ef4d5. Preserved five prior prompts and legacy entry links. Added 96 primary prompts: 12 Basic, 31 Intermediate, 14 Advanced, 23 scenarios and 21 tricky.
+
+Offline Python 3/PyYAML fixture: 11 assertions across three synthetic labs; simple Service label/readiness and named-port selection, resource-fit exercise and diagnostic classification. No live Kubernetes cluster, kubectl, Docker or kind available. No claims of live deployment, network policy enforcement, actual scheduler behavior, real storage provisioning, HPA, rollout or etcd recovery testing. Prior Kubernetes production guide remains unchanged; new cards augment it.
+
 ## Docker expansion
 
 Reviewed 2026-12-31 from main 46cd0b09ac93b228d0fd97268bf1c9512f101e44. Preserved five prior prompts and legacy entry links. Added 87 primary prompts: 25 Basic, 19 Intermediate, 9 Advanced, 20 scenarios and 19 tricky.

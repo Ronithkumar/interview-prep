@@ -5,9 +5,9 @@
 Content baseline reviewed 2026-12-29. Reading-layout revision published and Git expansion reviewed 2026-12-31.
 
 - [x] Initial remote inspection. GitHub showed an empty repository. The first commit created a README on main.
-- [x] 11 expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165, Git 114, DevOps/SDLC 52, builds/artifacts 39, YAML/JSON 32, CI/CD 49, Jenkins 93, GitHub Actions 42 and Docker 92. Their 963 prompts include 210 incidents.
-- [x] 34 focused rounds with five prompts each. These add 170 prompts including 34 incidents.
-- [x] 14 production cheatsheets, a symptom index, three original SadServers-style drills, 53 core lab exercises and twelve mock rounds.
+- [x] 12 expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165, Git 114, DevOps/SDLC 52, builds/artifacts 39, YAML/JSON 32, CI/CD 49, Jenkins 93, GitHub Actions 42, Docker 92 and Kubernetes 101. Their 1064 prompts include 233 incidents.
+- [x] 33 focused rounds with five prompts each. These add 165 prompts including 33 incidents.
+- [x] 14 production cheatsheets, a symptom index, three original SadServers-style drills, 56 core lab exercises and twelve mock rounds.
 - [x] Technical source review, local documentation validation and selected isolated tests.
 - [x] Reorganized the existing Linux, Bash, Networking and Git pages into a topic-first reading pattern without adding or dropping questions during that layout revision. Each topic has visible answers, stable old anchors and direct difficulty links.
 - [ ] Promote focused rounds to full chapters with dedicated labs, expanded questions and independent review.
@@ -15,7 +15,7 @@ Content baseline reviewed 2026-12-29. Reading-layout revision published and Git 
 
 ## Expansion queue
 
-Expand and migrate **one subject at a time**. Use topic-first learning order with difficulty levels inside topics. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The 11 expanded chapters use this layout; former focused-round concept filenames may be retained for stable links. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
+Expand and migrate **one subject at a time**. Use topic-first learning order with difficulty levels inside topics. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The 12 expanded chapters use this layout; former focused-round concept filenames may be retained for stable links. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
 
 1. [x] **Linux** · [85 concepts](interview-questions/linux-concepts.md) · [30 scenarios and 25 tricky questions](interview-questions/linux-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/linux.md). All 34 prior IDs retained.
 2. [x] **Bash** · [85 concepts](interview-questions/bash-concepts.md) · [30 scenarios and 30 tricky questions](interview-questions/bash-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/bash.md). All 31 prior IDs retained. Eight labs and 49 new runnable examples.
@@ -28,10 +28,11 @@ Expand and migrate **one subject at a time**. Use topic-first learning order wit
 9. [x] **Jenkins** · [52 concepts](interview-questions/jenkins.md) · [22 scenarios and 19 tricky questions](interview-questions/jenkins-scenarios-and-tricky.md) · [22 incident cards](cheatsheets/jenkins.md). Five earlier prompts retained; 3 labs.
 10. [x] **GitHub Actions** · [25 concepts](interview-questions/github-actions.md) · [10 scenarios and 7 tricky questions](interview-questions/github-actions-scenarios-and-tricky.md) · [10 incident cards](cheatsheets/github-actions.md). Five earlier prompts retained; 3 labs.
 11. [x] **Docker** · [53 concepts](interview-questions/docker.md) · [20 scenarios and 19 tricky questions](interview-questions/docker-scenarios-and-tricky.md) · [20 incident cards](cheatsheets/docker.md). Five earlier prompts retained; 3 labs.
-12. [ ] Continue through the [remaining 34 rounds](research/COVERAGE-MATRIX.md) individually, prioritizing core delivery and cloud topics. Track remaining coverage and lab validation.
+12. [x] **Kubernetes** · [57 concepts](interview-questions/kubernetes.md) · [23 scenarios and 21 tricky questions](interview-questions/kubernetes-scenarios-and-tricky.md) · [23 incident cards](cheatsheets/kubernetes.md). Five earlier prompts retained; 3 labs.
+13. [ ] Continue through the [remaining 33 rounds](research/COVERAGE-MATRIX.md) individually, prioritizing core delivery and cloud topics. Track remaining coverage and lab validation.
 
 For each subject retain IDs, audit overlap, verify technical citations, exercise safe examples and publish a reviewed revision before advancing.
 
-**Counting rule.** The 1133 primary prompts include 244 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
+**Counting rule.** The 1229 primary prompts include 266 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
 
 [Coverage and gaps](research/COVERAGE-MATRIX.md) · [Audit](research/TECHNICAL-AUDIT.md)
