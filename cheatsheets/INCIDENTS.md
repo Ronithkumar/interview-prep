@@ -718,7 +718,17 @@
 
 - [Nginx starts returning 504. What next?](../interview-questions/nginx.md#scenario)
 
-- [Data transfer cost doubles after a release. What next?](../interview-questions/cloud-cost.md#scenario)
+### FinOps and cloud cost incidents
+
+- [Data transfer cost doubles after a release. What next?](cloud-cost.md#case-fc401)
+- [EC2 costs increase although traffic is unchanged. What do you investigate?](cloud-cost.md#case-fc402)
+- [A team proposes deleting many idle EBS volumes immediately. What next?](cloud-cost.md#case-fc403)
+- [A Savings Plan is underutilized. How would you respond?](cloud-cost.md#case-fc404)
+- [Kubernetes costs rise after a deployment but request volume is similar. What next?](cloud-cost.md#case-fc405)
+- [A budget alert fires during a planned traffic campaign. What next?](cloud-cost.md#case-fc406)
+- [S3 cost increases after introducing archive lifecycle rules. What do you check?](cloud-cost.md#case-fc407)
+- [An engineer wants to use only Spot for a critical service. What do you recommend?](cloud-cost.md#case-fc408)
+- [A development environment runs all weekend with no expected usage. What next?](cloud-cost.md#case-fc409)
 
 - [A helper command hangs in CI. What next?](../interview-questions/python.md#scenario)
 

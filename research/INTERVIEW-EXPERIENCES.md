@@ -575,3 +575,15 @@ A public related-post section on LinkedIn reports a Brillio DevOps interview rou
 A visible Chaitanya Kumar Reddy comment describes a Happiest Minds DevOps/application-support interview including SQL joins, database connectivity and monitoring. Used as a broad interview theme, not an exact question reproduction or independent employer verification. [Public page containing report](https://www.linkedin.com/posts/abhishek-kumar-singh-02208a153_devops-cloudcomputing-aws-activity-7379380115954257920-J-Sk) · accessed 2026-12-31.
 
 Candidate reports describe anecdotal themes and not frequency statistics; technical answers rely on official documentation.
+
+## E106
+
+[Public candidate interview excerpt](https://www.linkedin.com/posts/bhaskargonthini1998_devops-aws-kubernetes-activity-7402931307543986176-v1iw)
+
+Bhaskar G. reports MNC interview topics of EC2 rightsizing, idle resources, S3 lifecycle and cost alerts. Original FC108/110 answers adapt topic only. Public excerpt via search on 2026-12-31; not full post..
+
+## E107
+
+[Public candidate interview excerpt](https://www.linkedin.com/posts/kartheek-devops_devops-aws-kubernetes-activity-7455835912019677184-qVW0)
+
+Kartheek Lenka reports Spot/right-sizing batch workload and S3 lifecycle cost topics for cloud DevOps interview; FC206 is original answer. Public excerpt via search on 2026-12-31; not full post..

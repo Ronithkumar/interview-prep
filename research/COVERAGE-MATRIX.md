@@ -888,9 +888,23 @@ Nginx starts returning 504. What next?
 
 ### 41. [FinOps](../interview-questions/cloud-cost.md)
 
-Focused round · [Opening question](../interview-questions/cloud-cost.md#basic) · [Incident](../interview-questions/cloud-cost.md#scenario)
+Expanded · **43 primary questions** including 9 scenarios. [Operational runbooks](../cheatsheets/cloud-cost.md) · [1 labs](../interview-questions/cloud-cost-scenarios-and-tricky.md#labs).
 
-Data transfer cost doubles after a release. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 12 |
+| Intermediate | 11 |
+| Advanced | 4 |
+| Scenarios | 9 |
+| Tricky | 7 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| FinOps visibility and ownership | [Study](../interview-questions/cloud-cost.md#fc101) |
+| Compute, storage and networking optimization | [Study](../interview-questions/cloud-cost.md#fc108) |
+| Guardrails, measurement and reliability | [Study](../interview-questions/cloud-cost.md#fc301) |
+
+[Technical audit](TECHNICAL-AUDIT.md#finops-and-cloud-cost-expansion).
 
 ### 42. [Python automation](../interview-questions/python.md)
 

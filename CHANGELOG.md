@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · FinOps and cloud cost expansion
+
+- Expanded five focused prompts to 43 primary questions: [27 concepts](interview-questions/cloud-cost.md) and [9 scenarios plus 7 tricky questions](interview-questions/cloud-cost-scenarios-and-tricky.md).
+- Added [9 incident cards](cheatsheets/cloud-cost.md) and 1 labs. Retained the earlier prompts and legacy links.
+- FinOps focused round: 43 Q (27 concepts, 9 scenarios, 7 tricky) and five offline arithmetic checks; exact original five prompts retained.
+- Total: 2654 primary prompts; 5 focused rounds remain.
+
 ## 2026-12-31 · Databases expansion
 
 - Expanded five focused prompts to 50 primary questions: [28 concepts](interview-questions/databases.md) and [12 scenarios plus 10 tricky questions](interview-questions/databases-scenarios-and-tricky.md).
