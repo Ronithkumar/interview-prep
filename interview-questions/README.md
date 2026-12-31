@@ -62,6 +62,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS CloudWatch and CloudTrail · 66** · [Read concepts](aws-observability.md) · [Practice scenarios and tricky](aws-observability-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-observability.md)
 
+**Grafana · 31** · [Read concepts](grafana.md) · [Practice scenarios and tricky](grafana-scenarios-and-tricky.md) · [Debug](../cheatsheets/grafana.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -71,7 +73,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)
 - [DevSecOps](devsecops.md)
-- [Grafana](grafana.md)
 - [Log aggregation](logging.md)
 - [Nginx and reverse proxies](nginx.md)
 - [OpenTelemetry](observability.md)

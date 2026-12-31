@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Grafana expansion
+
+Reviewed 2026-12-31 from main 29aa4b9bb08e98cb341924408398fb8cac8d6030. Preserved five prior prompts and legacy entry links. Added 26 primary prompts: 8 Basic, 8 Intermediate, 3 Advanced, 7 scenarios and 5 tricky.
+
+Eight synthetic Python assertions passed distinguishing raw/missing/flat display and error ratio/percentage cases. The fixture illustrates arithmetic and diagnostic branching, not actual Grafana or Prometheus query/transform behavior. No dashboards, datasource endpoints, alerts or notifications accessed in the fixture.
+
 ## AWS CloudWatch and CloudTrail expansion
 
 Reviewed 2026-12-31 from main 1a671ad15d7b575cf4da6d90a4d8428ae867e842. Preserved five prior prompts and legacy entry links. Added 61 primary prompts: 8 Basic, 20 Intermediate, 7 Advanced, 17 scenarios and 14 tricky.

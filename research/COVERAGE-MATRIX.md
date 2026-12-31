@@ -664,9 +664,23 @@ Expanded · **41 primary questions** including 9 scenarios. [Operational runbook
 
 ### 30. [Grafana](../interview-questions/grafana.md)
 
-Focused round · [Opening question](../interview-questions/grafana.md#basic) · [Incident](../interview-questions/grafana.md#scenario)
+Expanded · **31 primary questions** including 7 scenarios. [Operational runbooks](../cheatsheets/grafana.md) · [2 labs](../interview-questions/grafana-scenarios-and-tricky.md#labs).
 
-The graph becomes flat after an edit. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 8 |
+| Advanced | 3 |
+| Scenarios | 7 |
+| Tricky | 5 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Dashboard and data source foundations | [Study](../interview-questions/grafana.md#gr101) |
+| Query interpretation and panel transformations | [Study](../interview-questions/grafana.md#gr203) |
+| Provisioning, alerts and access | [Study](../interview-questions/grafana.md#gr205) |
+
+[Technical audit](TECHNICAL-AUDIT.md#grafana-expansion).
 
 ### 31. [Log aggregation](../interview-questions/logging.md)
 
