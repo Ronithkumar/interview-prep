@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [AWS EC2, EBS and AMIs](aws-ec2.md)
 - [AWS VPC](aws-vpc.md)
 - [AWS IAM](aws-iam.md)
 - [GitHub Actions](github-actions.md)
@@ -59,6 +60,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [AWS EC2, EBS and AMIs](aws-ec2.md)
 - [AWS VPC](aws-vpc.md)
 - [AWS IAM](aws-iam.md)
 - [GitHub Actions](github-actions.md)

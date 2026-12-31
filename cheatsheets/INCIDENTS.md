@@ -308,7 +308,27 @@
 - [A security tag condition unexpectedly allows or denies requests with missing tags. How do you investigate?](aws-iam.md#case-iam417)
 - [A third-party integration reports AccessDenied after rotating its AssumeRole external ID. What do you check?](aws-iam.md#case-iam418)
 
-- [An instance is unreachable after a kernel update. What next?](../interview-questions/aws-ec2.md#scenario)
+### AWS EC2, EBS and AMIs incidents
+
+- [An instance is unreachable after a kernel update. What next?](aws-ec2.md#case-ec401)
+- [EC2 system status check fails. What would you do?](aws-ec2.md#case-ec402)
+- [EC2 has a public IP and an allowed security group rule but SSH times out. What next?](aws-ec2.md#case-ec403)
+- [SSH reaches the server but returns Permission denied (publickey). How do you isolate it?](aws-ec2.md#case-ec404)
+- [Session Manager doesn't list the private EC2 instance. What do you check?](aws-ec2.md#case-ec405)
+- [EC2 is Running and status checks pass but the API returns errors. How do you troubleshoot?](aws-ec2.md#case-ec406)
+- [CPU is sustained at 100% and latency increases on an EC2 host. How do you diagnose it?](aws-ec2.md#case-ec407)
+- [A guest volume is full and the application cannot write logs. What is the safe fix?](aws-ec2.md#case-ec408)
+- [EBS size was increased but the operating system still shows the old disk capacity. How do you resolve it?](aws-ec2.md#case-ec409)
+- [An EBS volume cannot attach to a replacement instance. Why?](aws-ec2.md#case-ec410)
+- [A restored disk is attached but appears empty or is mounted at the wrong path. What next?](aws-ec2.md#case-ec411)
+- [A workload is slow after restoring from an EBS snapshot. How do you investigate?](aws-ec2.md#case-ec412)
+- [A shared encrypted AMI is visible but the target AWS account cannot launch it. What do you check?](aws-ec2.md#case-ec413)
+- [An encrypted volume restore fails after a KMS policy change. How do you proceed?](aws-ec2.md#case-ec414)
+- [A burstable EC2 instance becomes slow during sustained demand. How do you isolate credit exhaustion?](aws-ec2.md#case-ec415)
+- [An approved AMI launch works but bootstrap configuration is missing. How do you troubleshoot?](aws-ec2.md#case-ec416)
+- [The monthly EC2 bill rises after shutting down several servers. How would you investigate?](aws-ec2.md#case-ec417)
+- [A new EC2 instance cannot read from S3 although the expected role is attached. How do you diagnose from the host?](aws-ec2.md#case-ec418)
+- [An EC2 launch fails intermittently with insufficient capacity. What is your approach?](aws-ec2.md#case-ec419)
 
 ### AWS VPC incidents
 
