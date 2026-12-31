@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Availability and scalability expansion
+
+Reviewed 2026-12-31 from main 9de51df524441f647d18b526490c160ca8ea79c6. Preserved five prior prompts and legacy entry links. Added 39 primary prompts: 11 Basic, 11 Intermediate, 5 Advanced, 9 scenarios and 8 tricky.
+
+Local Python synthetic math checks: PASS one-zone-loss capacity 400 rps; below 500 rps demand; PASS three layers with three attempts each: 27 worst-case downstream attempts; PASS ideal backlog drain 12 seconds; PASS time-based 30-day 99.9% unavailable budget 43.2 min; PASS request-based success 99% for 9900/10000. Unique IDs, complete group coverage and source references checked. No live testing, actual traffic or infrastructure modification.
+
 ## Incident management and RCA expansion
 
 Reviewed 2026-12-31 from main 26daa236c409d193afcb7a55d15d83ffa345ce3f. Preserved five prior prompts and legacy entry links. Added 50 primary prompts: 8 Basic, 17 Intermediate, 6 Advanced, 12 scenarios and 12 tricky.

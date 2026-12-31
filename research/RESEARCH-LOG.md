@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Availability and scalability expansion · 2026-12-31
+
+Verified official AWS health checks and retries/backoff, Google SRE SLO, overload, cascading failures and testing, Kubernetes topology spread, HPA, deployment and probe docs. Microsoft Architecture Center breaker/bulkhead pages opened with authorization banner but article content visible in indexed summary; Google cascading failure complements. E82 public candidate account on fault-tolerant database and variable-load design; original AV101 answer not quoted. 13 distinct primary references in the chapter. Existing [E82](INTERVIEW-EXPERIENCES.md#e82) is a broad candidate theme.
+
+[References](../interview-questions/sre-availability.md#references).
+
 ## Incident management and RCA expansion · 2026-12-31
 
 21 distinct official or primary authoritative sources checked during drafting. Original X36=INC, X35=SLO, E11=TRO (technical reading, not a candidate theme). Five public candidate accounts opened. No frequency claims.

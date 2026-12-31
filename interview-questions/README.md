@@ -78,6 +78,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Incident management and RCA · 55** · [Read concepts](sre-incidents.md) · [Practice scenarios and tricky](sre-incidents-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre-incidents.md)
 
+**Availability and scalability · 44** · [Read concepts](sre-availability.md) · [Practice scenarios and tricky](sre-availability-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre-availability.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -87,7 +89,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Nginx and reverse proxies](nginx.md)
 - [Platform engineering](platform-engineering.md)
 - [Python automation](python.md)
-- [Availability and scalability](sre-availability.md)
 - [Backups and disaster recovery](sre-recovery.md)
 - [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)

@@ -826,9 +826,23 @@ The backup succeeded but a restore fails. What next?
 
 ### 38. [Availability and scalability](../interview-questions/sre-availability.md)
 
-Focused round · [Opening question](../interview-questions/sre-availability.md#basic) · [Incident](../interview-questions/sre-availability.md#scenario)
+Expanded · **44 primary questions** including 9 scenarios. [Operational runbooks](../cheatsheets/sre-availability.md) · [1 labs](../interview-questions/sre-availability-scenarios-and-tricky.md#labs).
 
-Traffic spikes while scaling is delayed. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 11 |
+| Intermediate | 11 |
+| Advanced | 5 |
+| Scenarios | 9 |
+| Tricky | 8 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Availability foundations and failure domains | [Study](../interview-questions/sre-availability.md#av101) |
+| Capacity, scaling and deployment | [Study](../interview-questions/sre-availability.md#av109) |
+| Dependency resilience and safe testing | [Study](../interview-questions/sre-availability.md#av111) |
+
+[Technical audit](TECHNICAL-AUDIT.md#availability-and-scalability-expansion).
 
 ### 39. [Databases](../interview-questions/databases.md)
 

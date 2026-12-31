@@ -228,6 +228,12 @@
 
 3 learning topics · 2 incident areas · [4 labs](interview-questions/sre-incidents-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/sre-incidents.md#quick-revision).
 
+### 37. Availability and scalability · 44 questions
+
+[Read concepts](interview-questions/sre-availability.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/sre-availability-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/sre-availability.md)
+
+3 learning topics · 2 incident areas · [1 labs](interview-questions/sre-availability-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/sre-availability.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -238,12 +244,13 @@
 
 - [Prometheus and Grafana](interview-questions/monitoring.md)
 
-- [Recovery](interview-questions/sre-recovery.md) · [Availability](interview-questions/sre-availability.md)
+- [Recovery](interview-questions/sre-recovery.md)
 - [Databases](interview-questions/databases.md) · [Nginx](interview-questions/nginx.md) · [FinOps](interview-questions/cloud-cost.md) · [Python](interview-questions/python.md)
 - [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [Availability and scalability](cheatsheets/sre-availability.md)
 - [Incident management and RCA](cheatsheets/sre-incidents.md)
 - [Secrets and certificates](cheatsheets/devsecops-secrets.md)
 - [OpenTelemetry](cheatsheets/observability.md)
