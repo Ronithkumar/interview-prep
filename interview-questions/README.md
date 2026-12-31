@@ -38,6 +38,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS foundations · 61** · [Read concepts](aws-foundations.md) · [Practice scenarios and tricky](aws-foundations-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-foundations.md)
 
+**AWS S3 · 70** · [Read concepts](aws-s3.md) · [Practice scenarios and tricky](aws-s3-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-s3.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -49,7 +51,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Load balancing and Auto Scaling](aws-load-balancing.md)
 - [CloudWatch and CloudTrail](aws-observability.md)
 - [RDS](aws-rds.md)
-- [S3](aws-s3.md)
 - [FinOps](cloud-cost.md)
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)

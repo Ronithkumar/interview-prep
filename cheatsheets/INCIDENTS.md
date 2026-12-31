@@ -363,7 +363,26 @@
 - [A NAT spend spike occurs after adding new subnets.](aws-vpc.md#case-vpc416)
 - [Reachability Analyzer reports reachable but your service still fails.](aws-vpc.md#case-vpc417)
 
-- [Only one prefix returns 403. What next?](../interview-questions/aws-s3.md#scenario)
+### AWS S3 incidents
+
+- [Only one prefix returns 403. What next?](aws-s3.md#case-st401)
+- [An EC2 workload can list a bucket but cannot download an object.](aws-s3.md#case-st402)
+- [A recently uploaded object appears missing to the application.](aws-s3.md#case-st403)
+- [Someone accidentally overwrote a production artifact.](aws-s3.md#case-st404)
+- [A versioned object was deleted by mistake.](aws-s3.md#case-st405)
+- [SSE-KMS objects suddenly fail to download.](aws-s3.md#case-st406)
+- [A private CloudFront site returns S3 403 errors.](aws-s3.md#case-st407)
+- [CloudFront serves an old S3 file after a successful update.](aws-s3.md#case-st408)
+- [A signed upload link works on a server but fails in the browser.](aws-s3.md#case-st409)
+- [An upload via presigned URL expires earlier than expected.](aws-s3.md#case-st410)
+- [Incomplete multipart uploads are causing rising S3 bills.](aws-s3.md#case-st411)
+- [A Glacier-archived file cannot be downloaded.](aws-s3.md#case-st412)
+- [A replication destination lacks objects that exist in the source.](aws-s3.md#case-st413)
+- [A Lambda triggered by S3 repeatedly processes the same object.](aws-s3.md#case-st414)
+- [A lifecycle change could delete versions needed for recovery.](aws-s3.md#case-st415)
+- [A bucket accidentally becomes publicly readable.](aws-s3.md#case-st416)
+- [A storage cost spike follows a deployment change.](aws-s3.md#case-st417)
+- [An uploaded file has an unexpected integrity checksum.](aws-s3.md#case-st418)
 
 - [A new rollout leaves no healthy targets. What next?](../interview-questions/aws-load-balancing.md#scenario)
 

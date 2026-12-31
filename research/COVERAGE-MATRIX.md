@@ -415,9 +415,25 @@ Expanded · **66 primary questions** including 17 scenarios. [Operational runboo
 
 ### 19. [S3](../interview-questions/aws-s3.md)
 
-Focused round · [Opening question](../interview-questions/aws-s3.md#basic) · [Incident](../interview-questions/aws-s3.md#scenario)
+Expanded · **70 primary questions** including 18 scenarios. [Operational runbooks](../cheatsheets/aws-s3.md) · [3 labs](../interview-questions/aws-s3-scenarios-and-tricky.md#labs).
 
-Only one prefix returns 403. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 14 |
+| Intermediate | 15 |
+| Advanced | 8 |
+| Scenarios | 18 |
+| Tricky | 15 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| S3 fundamentals, key layout and consistency | [Study](../interview-questions/aws-s3.md#st101) |
+| Access, isolation and encryption | [Study](../interview-questions/aws-s3.md#st105) |
+| Data versions, retention and replication | [Study](../interview-questions/aws-s3.md#st110) |
+| Storage classes, cost and performance | [Study](../interview-questions/aws-s3.md#st111) |
+| Secure uploads, website delivery and events | [Study](../interview-questions/aws-s3.md#st112) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-s3-expansion).
 
 ### 20. [Load balancing and Auto Scaling](../interview-questions/aws-load-balancing.md)
 

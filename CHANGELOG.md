@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS S3 expansion
+
+- Expanded five focused prompts to 70 primary questions: [37 concepts](interview-questions/aws-s3.md) and [18 scenarios plus 15 tricky questions](interview-questions/aws-s3-scenarios-and-tricky.md).
+- Added [18 incident cards](cheatsheets/aws-s3.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Adds 37 concept questions, 18 original operational scenarios and 15 tricky questions in AWS S3 (70 primary, 65 new), 18 incident cards, one executed offline fixture and two paper labs; preserves five focused prompts and legacy anchors. Clarifies current general-purpose naming, modern multipart limit and lifecycle small-object transition defaults.
+- Total: 1568 primary prompts; 28 focused rounds remain.
+
 ## 2026-12-31 · AWS foundations expansion
 
 - Expanded five focused prompts to 61 primary questions: [35 concepts](interview-questions/aws-foundations.md) and [12 scenarios plus 14 tricky questions](interview-questions/aws-foundations-scenarios-and-tricky.md).

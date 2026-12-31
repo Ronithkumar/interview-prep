@@ -108,6 +108,12 @@
 
 5 learning topics · 3 incident areas · [1 labs](interview-questions/aws-foundations-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-foundations.md#quick-revision).
 
+### 17. AWS S3 · 70 questions
+
+[Read concepts](interview-questions/aws-s3.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-s3-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-s3.md)
+
+5 learning topics · 5 incident areas · [3 labs](interview-questions/aws-s3-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-s3.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -124,6 +130,7 @@
 
 ## Production cheatsheets
 
+- [AWS S3](cheatsheets/aws-s3.md)
 - [AWS foundations](cheatsheets/aws-foundations.md)
 - [AWS EC2, EBS and AMIs](cheatsheets/aws-ec2.md)
 - [AWS VPC](cheatsheets/aws-vpc.md)

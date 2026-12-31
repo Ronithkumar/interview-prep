@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## AWS S3 expansion · 2026-12-31
+
+Directly opened 69 official AWS and CLI technical references; redirects to canonical AWS sources observed and original X19/Y18/Z22/X16 retained. Includes current S3 multipart maximum and namespace behavior, current lifecycle transition constraints and official authorization/consistency guidance. New [E68–E70](INTERVIEW-EXPERIENCES.md#e68) are independently authored candidate topic signals, not verbatim employer questions. No AWS operations.
+
+[References](../interview-questions/aws-s3.md#references).
+
 ## AWS foundations expansion · 2026-12-31
 
 Verified official AWS documentation through direct opens and search results on 2026-12-31. Original source keys X15/X59/Z16/Z24/Z15 retained exactly. Canonical updated links chosen for quota, architecture and isolation guidance. All original five prompt texts remain, with old anchors preserved through compatibility links. Original scenario action/rollback/verification preserved. Existing AWS operational cheatsheet should remain and be cross-linked. The P-class caller identity command calls STS; check Region separately. All diagnostic cloud commands/examples require authorized diagnostic identity and appropriate data handling; no cloud resources were created or AWS commands run in this draft. Candidate accounts motivate broad topic coverage; independent original prompts do not reproduce exact candidate questions.
