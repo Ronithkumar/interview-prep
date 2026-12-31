@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Prometheus expansion
+
+- Expanded five focused prompts to 41 primary questions: [26 concepts](interview-questions/prometheus.md) and [9 scenarios plus 6 tricky questions](interview-questions/prometheus-scenarios-and-tricky.md).
+- Added [9 incident cards](cheatsheets/prometheus.md) and 2 labs. Retained the earlier prompts and legacy links.
+- Reviewed 22 official reference destinations; 11 local synthetic counter/ratio/telemetry checks passed. No live Prometheus, alert delivery or metric storage evaluated.
+- Total: 2083 primary prompts; 18 focused rounds remain.
+
 ## 2026-12-31 · GitOps and Argo CD expansion
 
 - Expanded five focused prompts to 39 primary questions: [25 concepts](interview-questions/gitops.md) and [8 scenarios plus 6 tricky questions](interview-questions/gitops-scenarios-and-tricky.md).

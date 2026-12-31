@@ -629,9 +629,23 @@ Expanded · **39 primary questions** including 8 scenarios. [Operational runbook
 
 ### 29. [Prometheus](../interview-questions/prometheus.md)
 
-Focused round · [Opening question](../interview-questions/prometheus.md#basic) · [Incident](../interview-questions/prometheus.md#scenario)
+Expanded · **41 primary questions** including 9 scenarios. [Operational runbooks](../cheatsheets/prometheus.md) · [2 labs](../interview-questions/prometheus-scenarios-and-tricky.md#labs).
 
-An alert is firing but nobody was notified. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 10 |
+| Intermediate | 10 |
+| Advanced | 6 |
+| Scenarios | 9 |
+| Tricky | 6 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Metrics, scraping and time series | [Study](../interview-questions/prometheus.md#pm102) |
+| PromQL, aggregation and data interpretation | [Study](../interview-questions/prometheus.md#pm107) |
+| Alerting, notification and storage | [Study](../interview-questions/prometheus.md#pm101) |
+
+[Technical audit](TECHNICAL-AUDIT.md#prometheus-expansion).
 
 ### 30. [Grafana](../interview-questions/grafana.md)
 

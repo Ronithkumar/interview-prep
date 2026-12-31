@@ -58,6 +58,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **GitOps and Argo CD · 39** · [Read concepts](gitops.md) · [Practice scenarios and tricky](gitops-scenarios-and-tricky.md) · [Debug](../cheatsheets/gitops.md)
 
+**Prometheus · 41** · [Read concepts](prometheus.md) · [Practice scenarios and tricky](prometheus-scenarios-and-tricky.md) · [Debug](../cheatsheets/prometheus.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -73,7 +75,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Nginx and reverse proxies](nginx.md)
 - [OpenTelemetry](observability.md)
 - [Platform engineering](platform-engineering.md)
-- [Prometheus](prometheus.md)
 - [Python automation](python.md)
 - [Availability and scalability](sre-availability.md)
 - [Incident management and RCA](sre-incidents.md)

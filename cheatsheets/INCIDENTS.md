@@ -536,7 +536,17 @@
 
 ## Observability and security
 
-- [An alert is firing but nobody was notified. What next?](../interview-questions/prometheus.md#scenario)
+### Prometheus incidents
+
+- [An alert is firing but nobody was notified. What next?](prometheus.md#case-pm401)
+- [Prometheus shows up=0 for one exporter. How do you investigate?](prometheus.md#case-pm402)
+- [An alert never progresses from pending to firing. What next?](prometheus.md#case-pm403)
+- [A dashboard shows a zero error rate but users report failures. What do you do?](prometheus.md#case-pm404)
+- [Prometheus storage and memory usage suddenly grow. What next?](prometheus.md#case-pm405)
+- [A p95 latency metric decreases unexpectedly after aggregating replicas. What do you check?](prometheus.md#case-pm406)
+- [Remote storage dashboard has stale values but local Prometheus looks current. What next?](prometheus.md#case-pm407)
+- [New deployment causes hundreds of near-identical pages. What do you do?](prometheus.md#case-pm408)
+- [A recording rule stops producing a series after a query change. What next?](prometheus.md#case-pm409)
 
 - [The graph becomes flat after an edit. What next?](../interview-questions/grafana.md#scenario)
 

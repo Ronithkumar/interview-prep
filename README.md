@@ -168,6 +168,12 @@
 
 3 learning topics · 3 incident areas · [2 labs](interview-questions/gitops-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/gitops.md#quick-revision).
 
+### 27. Prometheus · 41 questions
+
+[Read concepts](interview-questions/prometheus.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/prometheus-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/prometheus.md)
+
+3 learning topics · 2 incident areas · [2 labs](interview-questions/prometheus-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/prometheus.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -184,6 +190,7 @@
 
 ## Production cheatsheets
 
+- [Prometheus](cheatsheets/prometheus.md)
 - [GitOps and Argo CD](cheatsheets/gitops.md)
 - [Ansible](cheatsheets/ansible.md)
 - [AWS RDS and Aurora](cheatsheets/aws-rds.md)
