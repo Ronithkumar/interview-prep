@@ -517,3 +517,17 @@ Pooja Bhat: self-reported DevOps/SRE interview on release validation, error rate
 [Public candidate account](https://www.linkedin.com/posts/pooja-bhat-46b319192_sre-sitereliabilityengineering-devops-activity-7486812041207255041-fzUe) · accessed 2026-12-31.
 
 Reported themes are not frequency data or employer-verified questions. Prompts and answers in this guide are independently written.
+
+## E93
+Akash Agarwal — self-reported senior engineering interview covering telemetry signals, OTel API/SDK, Collector component roles, OTLP, large service fleets, drops and backend failures.
+[Public candidate account](https://www.linkedin.com/posts/akashagarwal-dev_java-observability-opentelemetry-activity-7507339709359132672-goS6) · accessed 2026-12-31.
+
+## E94
+Md Naseem — self-reported DevOps/observability interview covering tracing and OpenTelemetry alongside Kubernetes and monitoring. The account is not independently employer-confirmed.
+[Public candidate account](https://www.linkedin.com/posts/naseem443_devops-devopsinterview-nagarro-activity-7503859599414960128-7eov) · accessed 2026-12-31.
+
+## E95
+Arunkumar P — self-reported summary of multiple DevOps/SRE interviews, highlighting instrumentation, end-to-end trace flow, propagation and export; aggregated personal experience, not a frequency estimate.
+[Public candidate account](https://www.linkedin.com/posts/arunkumar-p-935b291aa_devops-sre-observability-activity-7402277553098399745-ov68) · accessed 2026-12-31.
+
+Original practice prompts and answers independently written; no frequency or employer claims.

@@ -605,7 +605,20 @@
 - [A credential appears in centralized logs. How do you respond?](logging.md#case-lg407)
 - [Elasticsearch rejects logs after a field's type changes. What next?](logging.md#case-lg408)
 
-- [The Collector runs but traces disappear. What next?](../interview-questions/observability.md#scenario)
+### OpenTelemetry incidents
+
+- [The Collector runs but traces disappear. What next?](observability.md#case-ot401)
+- [The application exporter receives connection refused. What next?](observability.md#case-ot402)
+- [The exporter reports HTTP 404 or gRPC UNIMPLEMENTED. What next?](observability.md#case-ot403)
+- [A downstream service begins a new trace after a queue. What next?](observability.md#case-ot404)
+- [The Collector memory rises and queues fill. What do you check?](observability.md#case-ot405)
+- [The telemetry backend is unavailable. What is your recovery plan?](observability.md#case-ot406)
+- [Tail sampling keeps incomplete traces after adding Collector replicas. What next?](observability.md#case-ot407)
+- [Telemetry cost spikes after adding a request-ID attribute to metrics. What next?](observability.md#case-ot408)
+- [Logs exist for a trace ID but the trace is missing. What next?](observability.md#case-ot409)
+- [A Collector configuration starts failing after upgrade. What next?](observability.md#case-ot410)
+- [Sensitive information appears in traces. What should you do?](observability.md#case-ot411)
+- [Traces arrive but metrics are absent. What next?](observability.md#case-ot412)
 
 ### DevSecOps incidents
 
