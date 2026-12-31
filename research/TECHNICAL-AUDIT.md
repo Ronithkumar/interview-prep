@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Prometheus expansion
+
+Reviewed 2026-12-31 from main 2c6418ffd3e4b03efa02cffbe0e678306e638bdd. Preserved five prior prompts and legacy entry links. Added 36 primary prompts: 10 Basic, 10 Intermediate, 6 Advanced, 9 scenarios and 6 tricky.
+
+Eleven synthetic Python assertions passed for simplified counter increases/reset, weighted error ratio including zero denominator and missing/failed/no-traffic telemetry cases. Fixture is not PromQL rate/extrapolation, actual query engine, Alertmanager or real receiver test. Prometheus/promtool absent; no monitoring endpoints, exporters, pages or live data contacted.
+
 ## GitOps and Argo CD expansion
 
 Reviewed 2026-12-31 from main fffca12c232e7df9fc5d8746b0bbd2f3a842048f. Preserved five prior prompts and legacy entry links. Added 34 primary prompts: 9 Basic, 10 Intermediate, 6 Advanced, 8 scenarios and 6 tricky.

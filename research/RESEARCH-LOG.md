@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Prometheus expansion · 2026-12-31
+
+Reviewed 22 primary Prometheus documentation destinations. Twenty-one direct HTTP retrievals confirmed, metric types opened via public web index when direct retrieval remained unavailable. Original X29/Y16 retained. Existing [E1](INTERVIEW-EXPERIENCES.md#e1) lists Prometheus among interview topics; individual questions and incident cases authored independently.
+
+[References](../interview-questions/prometheus.md#references).
+
 ## GitOps and Argo CD expansion · 2026-12-31
 
 All 23 official GitOps/Argo CD/Flux/Argo Rollouts reference destinations directly retrieved; OpenGitOps principles and current auto-sync, deletion, diffing, sync windows and resource tracking reviewed. Original X28 retained. No exact candidate GitOps question attributed to a specific report; all additions are technical original practice.
