@@ -760,9 +760,22 @@ Expanded · **45 primary questions** including 9 scenarios. [Operational runbook
 
 ### 34. [Secrets and certificates](../interview-questions/devsecops-secrets.md)
 
-Focused round · [Opening question](../interview-questions/devsecops-secrets.md#basic) · [Incident](../interview-questions/devsecops-secrets.md#scenario)
+Expanded · **45 primary questions** including 9 scenarios. [Operational runbooks](../cheatsheets/devsecops-secrets.md) · [1 labs](../interview-questions/devsecops-secrets-scenarios-and-tricky.md#labs).
 
-A renewal succeeds but clients report expiry. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 13 |
+| Intermediate | 12 |
+| Advanced | 4 |
+| Scenarios | 9 |
+| Tricky | 7 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Credential lifecycle and secure stores | [Study](../interview-questions/devsecops-secrets.md#sc101) |
+| TLS identity, trust and certificate lifecycle | [Study](../interview-questions/devsecops-secrets.md#sc109) |
+
+[Technical audit](TECHNICAL-AUDIT.md#secrets-and-certificates-expansion).
 
 ### 35. [SRE](../interview-questions/sre.md)
 

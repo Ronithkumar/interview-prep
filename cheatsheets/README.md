@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Secrets and certificates](devsecops-secrets.md)
 - [OpenTelemetry](observability.md)
 - [DevSecOps](devsecops.md)
 - [SRE](sre.md)
@@ -78,6 +79,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Secrets and certificates](devsecops-secrets.md)
 - [OpenTelemetry](observability.md)
 - [DevSecOps](devsecops.md)
 - [SRE](sre.md)
