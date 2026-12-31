@@ -258,6 +258,12 @@
 
 4 learning topics · 2 incident areas · [5 labs](interview-questions/python-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/python.md#quick-revision).
 
+### 42. Nginx and reverse proxies · 32 questions
+
+[Read concepts](interview-questions/nginx.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/nginx-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/nginx.md)
+
+3 learning topics · 2 incident areas · [2 labs](interview-questions/nginx-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/nginx.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -269,11 +275,12 @@
 - [Prometheus and Grafana](interview-questions/monitoring.md)
 
 
-- [Nginx](interview-questions/nginx.md)
+
 - [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [Nginx and reverse proxies](cheatsheets/nginx.md)
 - [Python for DevOps](cheatsheets/python.md)
 - [FinOps and cloud cost](cheatsheets/cloud-cost.md)
 - [Databases](cheatsheets/databases.md)

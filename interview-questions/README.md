@@ -88,11 +88,12 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Python for DevOps · 62** · [Read concepts](python.md) · [Practice scenarios and tricky](python-scenarios-and-tricky.md) · [Debug](../cheatsheets/python.md)
 
+**Nginx and reverse proxies · 32** · [Read concepts](nginx.md) · [Practice scenarios and tricky](nginx-scenarios-and-tricky.md) · [Debug](../cheatsheets/nginx.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
 
-- [Nginx and reverse proxies](nginx.md)
 - [Platform engineering](platform-engineering.md)
 - [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)
