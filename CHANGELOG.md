@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Topic-first reading layout (review draft)
+
+- Restructured the four existing chapters into coherent learning topics with difficulty progression inside each topic, visible answers and compact source footers.
+- Removed duplicated full question indexes and per-question navigation. Retained all question IDs as stable explicit anchors, original question prompts, answer paragraphs and prior references.
+- Reorganized applied questions by incident area while keeping scenario/tricky study files, labs and production cheatsheets separate.
+- Updated the offline checker for stable anchors and preserved the existing primary prompt count. Git depth expansion and the 41 focused rounds remain pending; no new interview questions were added in this formatting revision.
+
 ## 2026-12-29 · Networking expansion
 
 - Preserved all 34 earlier questions and added 131. [100 concepts](interview-questions/networking-concepts.md) and [65 applied questions](interview-questions/networking-scenarios-and-tricky.md) cover five categories.

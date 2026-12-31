@@ -26,6 +26,7 @@ for path, body in pages.items():
         errors.append(f"{rel} has no title")
     labels = re.findall(r"^#{1,6} (.+)$", clean, re.M)
     headings[path] = {re.sub(r"[^\w -]", "", x.lower()).replace(" ", "-") for x in labels}
+    headings[path].update(re.findall(r'<a name="([a-z0-9-]+)"></a>', clean))
     for link in re.findall(r"\]\(([^)\n]+)\)", clean):
         parts = urlsplit(link)
         if parts.scheme == "https":
@@ -36,7 +37,9 @@ for path, body in pages.items():
             continue
         target = (path.parent / unquote(parts.path)).resolve() if parts.path else path
         links.append((rel, target, unquote(parts.fragment)))
-    for code, question in re.findall(r"^## ([LBNG]\d{3})\n\n\*\*(.+?)\*\*", clean, re.M):
+    old_prompts = re.findall(r"^## ([LBNG]\d{3})\n\n\*\*(.+?)\*\*", clean, re.M)
+    visible_prompts = [(code.upper(), question) for code, question in re.findall(r'^<a name="([lbng]\d{3})"></a>\n### \d+\. (.+)$', clean, re.M)]
+    for code, question in old_prompts + visible_prompts:
         ids[code] += 1
         prompts[question.lower()] += 1
         if code[1] == "4":
@@ -64,11 +67,13 @@ for concepts in study.glob("*-concepts.md"):
     incidents = set()
     for page, categories in [(concepts, "123"), (applied, "45")]:
         seen = set()
-        sections = re.split(r"^## ", pages[page], flags=re.M)
-        for section in sections:
-            code = section.split("\n", 1)[0]
-            if not re.fullmatch(r"[A-Z]+\d{3}", code):
-                continue
+        content = pages[page]
+        old_sections = [(m.group(1), m.group(2)) for m in re.finditer(
+            r"^## ([LBNG]\d{3})\n([\s\S]*?)(?=^## |\Z)", content, re.M)]
+        visible_sections = [(m.group(1).upper(), m.group(2)) for m in re.finditer(
+            r'^<a name="([lbng]\d{3})"></a>\n### \d+\. [^\n]+\n([\s\S]*?)(?=^<a name="(?:[lbng]\d{3}|topic-\d+)"></a>|^## |\Z)',
+            content, re.M)]
+        for code, section in old_sections + visible_sections:
             category = code[-3]
             seen.add(category)
             if "**Follow-up" not in section or "](https://" not in section:

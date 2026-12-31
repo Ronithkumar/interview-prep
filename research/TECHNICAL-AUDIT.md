@@ -1,6 +1,15 @@
-# Technical audit · 2026-12-29
+# Technical audit · through 2026-12-31
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
+
+## Reading-layout revision · 2026-12-31 (offline review)
+
+Baseline: main commit afabbae6f9aaca43a790eeae04b7f215bfa233df. No remote commits or branches were created during this review. Reordered Linux, Bash, Networking and Git study files by cohesive topics, preserving 482 expanded questions and all 102 corresponding incident cases. All 41 focused rounds and nine production cheatsheets remain unchanged.
+
+- Verified a one-to-one mapping between every prior expanded question ID and an explicit lowercase anchor; no question prompt was removed or duplicated. All original answer paragraphs, pre-answer code examples and external source URLs were retained. Existing priority/evidence labels are compact reference footers.
+- Updated the offline checker to recognize these explicit anchors and question headings while retaining support for the previous heading convention.
+- Re-ran the repository-wide offline docs checker and whitespace checks. All 687 primary prompts, 169 Bash fences and 562 external destinations remain. Existing lab fixtures, scope and prior test results were not changed.
+- A nine-page mobile PDF rendering of the first two Linux topics was visually inspected. This is a restructure, not a new technical execution pass or new source retrieval. Existing cloud, orchestration, systemd and production-testing limitations remain. No claim of independent peer review or live validation is made.
 
 ## Networking expansion
 

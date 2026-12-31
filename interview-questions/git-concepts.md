@@ -1,31 +1,29 @@
 # Git and GitHub · Interview questions
 
-[Home](../README.md) · [Concepts](../interview-questions/git-concepts.md) · [Scenarios and tricky](../interview-questions/git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md) · [Speaking guide](../SPEAKING.md)
+[Home](../README.md) · [Scenarios and tricky](../interview-questions/git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md) · [Speaking guide](../SPEAKING.md)
 
-[Basic](#basic) · [Intermediate](#intermediate) · [Advanced](#advanced) · [Quick revision](#quick-revision) · [References](#references)
 
 Assume a trusted project with a named upstream. State whether the branch is shared, whether work is committed and which operation is in progress before suggesting a recovery. Use disposable repos for history exercises.
 
-## Basic
+## Topic guide
 
-- [G101 · How would you explain Git and GitHub to a teammate?](#g101)
-- [G102 · What happens between editing a file and committing it?](#g102)
-- [G103 · What is a branch and what does HEAD point to?](#g103)
-- [G104 · When would you fetch instead of pull?](#g104)
-- [G105 · How do you explain merging and a fast-forward?](#g105)
-- [G106 · When is a tag better than a branch?](#g106)
-- [G107 · What does gitignore actually protect you from?](#g107)
-- [G108 · What belongs in a pull request for an infrastructure change?](#g108)
+<a name="basic"></a><a name="intermediate"></a><a name="advanced"></a>
+Each topic moves from **Basic** to **Intermediate** to **Advanced**, where available. Read the visible answer first; use the follow-up for depth. [Quick revision](#quick-revision) · [References](#references)
 
-## G101
+- [1. Repository, working tree and objects](#topic-1) · 4 questions · [Basic](#g101) / [Advanced](#g301)
+- [2. Branches, tags and synchronization](#topic-2) · 5 questions · [Basic](#g103) / [Intermediate](#g206)
+- [3. Integration, history and recovery](#topic-3) · 7 questions · [Intermediate](#g201) / [Advanced](#g302)
+- [4. GitHub review, CI and collaboration safety](#topic-4) · 4 questions · [Basic](#g108) / [Advanced](#g303)
 
-**How would you explain Git and GitHub to a teammate?**
+<a name="topic-1"></a>
+## 1. Repository, working tree and objects
 
-<details><summary>Answer and follow-up</summary>
+**Basic**
 
-P0 · Documentation-based · [G1](https://git-scm.com/docs/gitglossary) · [G40](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+<a name="g101"></a>
+### 1. How would you explain Git and GitHub to a teammate?
 
-**Say it aloud**
+**Interview answer**
 
 Git records project snapshots and their history in a repository. GitHub hosts repositories and adds collaboration features such as pull requests, checks and branch protection. That distinction helps me decide whether an issue is local or remote.
 
@@ -35,19 +33,12 @@ If I can commit locally but a push is rejected, I’d check the remote, permissi
 
 Yes, for the history and objects available locally. Sharing new commits requires communication with a remote.
 
-</details>
+*References:* P0 · Documentation-based · [G1](https://git-scm.com/docs/gitglossary) · [G40](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 
-[Basic ↑](#basic)
+<a name="g102"></a>
+### 2. What happens between editing a file and committing it?
 
-## G102
-
-**What happens between editing a file and committing it?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Documentation-based · [G1](https://git-scm.com/docs/gitglossary) · [G3](https://git-scm.com/docs/git-diff) · [G4](https://git-scm.com/docs/git-add)
-
-**Say it aloud**
+**Interview answer**
 
 I think in three snapshots. HEAD usually represents the current commit, the index holds what I’m preparing to commit, and the working tree holds the files I’m editing. Git add records a file’s content at that moment. Later edits can remain unstaged.
 
@@ -57,107 +48,12 @@ Before committing I’d use `git diff --cached` to review the proposed change an
 
 Yes. Stage it and then edit it again.
 
-</details>
+*References:* P0 · Documentation-based · [G1](https://git-scm.com/docs/gitglossary) · [G3](https://git-scm.com/docs/git-diff) · [G4](https://git-scm.com/docs/git-add)
 
-[Basic ↑](#basic)
+<a name="g107"></a>
+### 3. What does gitignore actually protect you from?
 
-## G103
-
-**What is a branch and what does HEAD point to?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Original on a reported topic · [G1](https://git-scm.com/docs/gitglossary) · [G22](https://git-scm.com/docs/git-switch) · [G29](https://git-scm.com/docs/git-branch) · [E1](../research/INTERVIEW-EXPERIENCES.md#e1)
-
-**Say it aloud**
-
-A branch is a movable reference to a commit. HEAD usually points to the current branch, so a new commit advances that branch. In detached mode HEAD points directly to a commit. New work can still be committed but needs a durable name if I intend to keep it.
-
-When I inspect a release tag and discover a needed fix, I’d create a named branch before leaving that checkout.
-
-**Follow-up — Does creating a branch duplicate every file?**
-
-No. It creates a reference to an existing commit.
-
-</details>
-
-[Basic ↑](#basic)
-
-## G104
-
-**When would you fetch instead of pull?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Documentation-based · [G13](https://git-scm.com/docs/git-fetch) · [G14](https://git-scm.com/docs/git-pull) · [G39](https://git-scm.com/docs/git-remote)
-
-**Say it aloud**
-
-I fetch when I want to update my view of the remote before changing the current branch. Pull fetches and then integrates according to the selected strategy and configuration. That integration step can fast-forward, merge, rebase or refuse to proceed.
-
-On a shared release branch I’d inspect divergence first and use fast-forward-only integration when that is the agreed policy. I don’t want a surprise local merge during a release.
-
-**Follow-up — Does fetch change anything?**
-
-Yes. It downloads objects and can update remote-tracking refs and metadata.
-
-</details>
-
-[Basic ↑](#basic)
-
-## G105
-
-**How do you explain merging and a fast-forward?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Original on a reported topic · [G5](https://git-scm.com/docs/git-merge) · [G36](https://git-scm.com/docs/git-merge-base) · [E1](../research/INTERVIEW-EXPERIENCES.md#e1)
-
-**Say it aloud**
-
-A merge integrates another line of history. If my current tip is already an ancestor of the incoming tip, a fast-forward can just advance the branch reference. When histories diverge, a normal merge combines changes from the common base and records both parents.
-
-I’d use a merge commit when preserving the integration boundary matters. I’d choose fast-forward-only when divergence should stop the operation for review.
-
-**Follow-up — Can a clean merge still introduce a bug?**
-
-Yes. Text can combine cleanly while two changes disagree on behavior.
-
-</details>
-
-[Basic ↑](#basic)
-
-## G106
-
-**When is a tag better than a branch?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G17](https://git-scm.com/docs/git-tag) · [G1](https://git-scm.com/docs/gitglossary)
-
-**Say it aloud**
-
-I use a branch for ongoing work and a tag to name a particular release point. An annotated tag has its own object with metadata and can be signed. Tags are intended to remain stable, but immutability needs repository policy.
-
-For a production release I’d record the tag, resolved commit and artifact digest. Rebuilding from a movable branch name would make an incident harder to reconstruct.
-
-**Follow-up — Does a signature prove a release is safe?**
-
-No. It supports provenance when verified against a trusted key. Tests and reviews still matter.
-
-</details>
-
-[Basic ↑](#basic)
-
-## G107
-
-**What does gitignore actually protect you from?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G19](https://git-scm.com/docs/gitignore) · [G33](https://git-scm.com/docs/git-check-ignore)
-
-**Say it aloud**
+**Interview answer**
 
 Ignore rules help keep matching untracked files out of ordinary staging. They do not remove content that is already tracked or erase earlier commits. I’d use them for build output and local environment files alongside independent checks for sensitive material.
 
@@ -167,213 +63,14 @@ If an ignored file still appears in a diff, I’d check whether it was already t
 
 Yes. An ignore rule is not an access control.
 
-</details>
+*References:* P1 · Documentation-based · [G19](https://git-scm.com/docs/gitignore) · [G33](https://git-scm.com/docs/git-check-ignore)
 
-[Basic ↑](#basic)
+**Advanced**
 
-## G108
+<a name="g301"></a>
+### 4. What does Git store behind a commit?
 
-**What belongs in a pull request for an infrastructure change?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G26](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) · [G40](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
-
-**Say it aloud**
-
-I’d make the change small enough to explain its impact, include the intended behavior and show how I validated it. For infrastructure I’d add the affected account and environment, a sanitized change summary and concrete rollback conditions. Required checks and review should match the risk.
-
-For a subnet policy change, I’d include the expected forward and return traffic and a negative test for unintended access. I’d keep sensitive deployment output private.
-
-**Follow-up — Does an approval prove the latest commit was checked?**
-
-It depends on review rules and whether approvals or checks became stale.
-
-</details>
-
-[Basic ↑](#basic)
-
-## Intermediate
-
-- [G201 · When would you merge and when would you rebase?](#g201)
-- [G202 · How do you choose reset, restore or revert?](#g202)
-- [G203 · How do soft, mixed and hard reset differ?](#g203)
-- [G204 · How do you handle an urgent fix with unfinished work on your laptop?](#g204)
-- [G205 · When is cherry-pick appropriate?](#g205)
-- [G206 · What do ahead and behind actually mean?](#g206)
-- [G207 · What happens when you amend a commit?](#g207)
-
-## G201
-
-**When would you merge and when would you rebase?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Original on a reported topic · [G5](https://git-scm.com/docs/git-merge) · [G6](https://git-scm.com/docs/git-rebase) · [E1](../research/INTERVIEW-EXPERIENCES.md#e1)
-
-**Say it aloud**
-
-I’d merge when preserving a shared history matters. Rebase replays selected commits on a new base and usually creates new commit IDs, so I prefer it for unpublished work or an explicitly coordinated branch. The trade-off is preserving topology versus a linear review sequence.
-
-On a personal feature I might rebase onto current main, rerun tests and review the resulting diff. On a shared release branch I’d avoid making teammates reconcile rewritten history.
-
-**Follow-up — Can rebase raise multiple conflicts?**
-
-Yes. Each replayed commit can conflict separately.
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## G202
-
-**How do you choose reset, restore or revert?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Documentation-based · [G7](https://git-scm.com/docs/git-reset) · [G8](https://git-scm.com/docs/git-revert) · [G9](https://git-scm.com/docs/git-restore)
-
-**Say it aloud**
-
-I ask what I want to change. Restore can replace selected working or staged content. Commit-mode reset moves the current tip and may update the index and worktree. Revert records a compensating change. On a shared branch I’d normally revert because other people already depend on the existing history.
-
-If I merely staged a file too early, I’d unstage that path and keep my edits. If a deployed commit is faulty I’d review a revert and check any external side effects.
-
-**Follow-up — Why is hard reset risky?**
-
-It can discard tracked work and remove obstructing untracked paths.
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## G203
-
-**How do soft, mixed and hard reset differ?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G7](https://git-scm.com/docs/git-reset) · [G9](https://git-scm.com/docs/git-restore)
-
-**Say it aloud**
-
-For a commit-level reset, all three move the current tip. Soft leaves the index and working tree alone. Mixed also resets the index. Hard additionally resets the working tree to the target for tracked paths. I’d choose according to which local state needs to survive.
-
-If I want to reorganize my own unpublished commit and keep the staged snapshot, soft fits. If I want to restage pieces, mixed may fit. I’d first protect any work I need.
-
-**Follow-up — Does a path-only reset move the branch?**
-
-No. That form updates selected index entries.
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## G204
-
-**How do you handle an urgent fix with unfinished work on your laptop?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G12](https://git-scm.com/docs/git-stash) · [G18](https://git-scm.com/docs/git-worktree)
-
-**Say it aloud**
-
-If I need to work in parallel, I’d create a separate worktree on a named fix branch from the approved base. That keeps the current worktree and its index intact. For a short interruption I might stash locally after checking whether untracked files need inclusion.
-
-I’d restore with apply first, verify the result and retain the entry until I’m satisfied. A stash is local and should not be treated as an off-machine backup.
-
-**Follow-up — Does a default stash capture new untracked files?**
-
-No. The untracked option includes them, while ignored files require separate handling.
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## G205
-
-**When is cherry-pick appropriate?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G16](https://git-scm.com/docs/git-cherry-pick) · [G5](https://git-scm.com/docs/git-merge)
-
-**Say it aloud**
-
-I’d cherry-pick a focused change when I need its effect on another branch without integrating the whole feature. It usually records a new commit on the target. I’d inspect dependencies and the destination’s behavior because the same patch can mean something different there.
-
-For a release backport I’d review the original fix, include prerequisite changes if needed, record its source and run the regression test on the release version.
-
-**Follow-up — What if it conflicts?**
-
-Resolve in context and continue, or abort the cherry-pick if the dependency assumptions are wrong.
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## G206
-
-**What do ahead and behind actually mean?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G2](https://git-scm.com/docs/git-status) · [G29](https://git-scm.com/docs/git-branch) · [G21](https://git-scm.com/docs/git-rev-list)
-
-**Say it aloud**
-
-They describe commits reachable from one tip but not the other, usually compared with a configured upstream. My local remote-tracking ref can be stale. I’d refresh the intended remote and use a symmetric difference with left-right counts to see both directions.
-
-If `git rev-list --left-right --count HEAD...origin/main` prints 2 and 3, two commits are unique to HEAD and three to origin/main. I’d inspect both sets before integrating.
-
-**Follow-up — Can histories differ yet files match?**
-
-Yes. Different commits can produce the same tree.
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## G207
-
-**What happens when you amend a commit?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G32](https://git-scm.com/docs/git-commit) · [G1](https://git-scm.com/docs/gitglossary)
-
-**Say it aloud**
-
-Amend creates a replacement commit using the staged snapshot and selected metadata. Even a message-only change normally gives it a different ID. That matters for reviews, builds and anyone who already based work on the previous ID.
-
-I’d use it for a small correction before sharing. Once others depend on the commit, I usually prefer a follow-up commit that preserves the history they reviewed.
-
-**Follow-up — Does it automatically include every unstaged edit?**
-
-No. The ordinary amend operation uses the index.
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## Advanced
-
-- [G301 · What does Git store behind a commit?](#g301)
-- [G302 · How would you find a regression across weeks of commits?](#g302)
-- [G303 · What protection does force-with-lease provide and where can it fail?](#g303)
-- [G304 · Why can a pull request diff differ from comparing two tips?](#g304)
-- [G305 · A build works locally but lacks Git history or a dependency in CI. Why?](#g305)
-
-## G301
-
-**What does Git store behind a commit?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G37](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects) · [G1](https://git-scm.com/docs/gitglossary) · [G31](https://git-scm.com/docs/gitrevisions)
-
-**Say it aloud**
+**Interview answer**
 
 A commit refers to a tree, parent commits and metadata. A tree associates names and modes with blobs or other trees. A blob stores content independently of its filename. That lets identical content be reused across snapshots and lets a merge have multiple parents.
 
@@ -383,19 +80,191 @@ When a rollout differs from expectations, I’d inspect the tree of the exact bu
 
 No. Git can infer a rename by comparing snapshots.
 
-</details>
+*References:* P1 · Documentation-based · [G37](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects) · [G1](https://git-scm.com/docs/gitglossary) · [G31](https://git-scm.com/docs/gitrevisions)
 
-[Advanced ↑](#advanced)
+<a name="topic-2"></a>
+## 2. Branches, tags and synchronization
 
-## G302
+**Basic**
 
-**How would you find a regression across weeks of commits?**
+<a name="g103"></a>
+### 5. What is a branch and what does HEAD point to?
 
-<details><summary>Answer and follow-up</summary>
+**Interview answer**
 
-P1 · Documentation-based · [G11](https://git-scm.com/docs/git-bisect)
+A branch is a movable reference to a commit. HEAD usually points to the current branch, so a new commit advances that branch. In detached mode HEAD points directly to a commit. New work can still be committed but needs a durable name if I intend to keep it.
 
-**Say it aloud**
+When I inspect a release tag and discover a needed fix, I’d create a named branch before leaving that checkout.
+
+**Follow-up — Does creating a branch duplicate every file?**
+
+No. It creates a reference to an existing commit.
+
+*References:* P0 · Original on a reported topic · [G1](https://git-scm.com/docs/gitglossary) · [G22](https://git-scm.com/docs/git-switch) · [G29](https://git-scm.com/docs/git-branch) · [E1](../research/INTERVIEW-EXPERIENCES.md#e1)
+
+<a name="g106"></a>
+### 6. When is a tag better than a branch?
+
+**Interview answer**
+
+I use a branch for ongoing work and a tag to name a particular release point. An annotated tag has its own object with metadata and can be signed. Tags are intended to remain stable, but immutability needs repository policy.
+
+For a production release I’d record the tag, resolved commit and artifact digest. Rebuilding from a movable branch name would make an incident harder to reconstruct.
+
+**Follow-up — Does a signature prove a release is safe?**
+
+No. It supports provenance when verified against a trusted key. Tests and reviews still matter.
+
+*References:* P1 · Documentation-based · [G17](https://git-scm.com/docs/git-tag) · [G1](https://git-scm.com/docs/gitglossary)
+
+<a name="g104"></a>
+### 7. When would you fetch instead of pull?
+
+**Interview answer**
+
+I fetch when I want to update my view of the remote before changing the current branch. Pull fetches and then integrates according to the selected strategy and configuration. That integration step can fast-forward, merge, rebase or refuse to proceed.
+
+On a shared release branch I’d inspect divergence first and use fast-forward-only integration when that is the agreed policy. I don’t want a surprise local merge during a release.
+
+**Follow-up — Does fetch change anything?**
+
+Yes. It downloads objects and can update remote-tracking refs and metadata.
+
+*References:* P0 · Documentation-based · [G13](https://git-scm.com/docs/git-fetch) · [G14](https://git-scm.com/docs/git-pull) · [G39](https://git-scm.com/docs/git-remote)
+
+<a name="g105"></a>
+### 8. How do you explain merging and a fast-forward?
+
+**Interview answer**
+
+A merge integrates another line of history. If my current tip is already an ancestor of the incoming tip, a fast-forward can just advance the branch reference. When histories diverge, a normal merge combines changes from the common base and records both parents.
+
+I’d use a merge commit when preserving the integration boundary matters. I’d choose fast-forward-only when divergence should stop the operation for review.
+
+**Follow-up — Can a clean merge still introduce a bug?**
+
+Yes. Text can combine cleanly while two changes disagree on behavior.
+
+*References:* P0 · Original on a reported topic · [G5](https://git-scm.com/docs/git-merge) · [G36](https://git-scm.com/docs/git-merge-base) · [E1](../research/INTERVIEW-EXPERIENCES.md#e1)
+
+**Intermediate**
+
+<a name="g206"></a>
+### 9. What do ahead and behind actually mean?
+
+**Interview answer**
+
+They describe commits reachable from one tip but not the other, usually compared with a configured upstream. My local remote-tracking ref can be stale. I’d refresh the intended remote and use a symmetric difference with left-right counts to see both directions.
+
+If `git rev-list --left-right --count HEAD...origin/main` prints 2 and 3, two commits are unique to HEAD and three to origin/main. I’d inspect both sets before integrating.
+
+**Follow-up — Can histories differ yet files match?**
+
+Yes. Different commits can produce the same tree.
+
+*References:* P1 · Documentation-based · [G2](https://git-scm.com/docs/git-status) · [G29](https://git-scm.com/docs/git-branch) · [G21](https://git-scm.com/docs/git-rev-list)
+
+<a name="topic-3"></a>
+## 3. Integration, history and recovery
+
+**Intermediate**
+
+<a name="g201"></a>
+### 10. When would you merge and when would you rebase?
+
+**Interview answer**
+
+I’d merge when preserving a shared history matters. Rebase replays selected commits on a new base and usually creates new commit IDs, so I prefer it for unpublished work or an explicitly coordinated branch. The trade-off is preserving topology versus a linear review sequence.
+
+On a personal feature I might rebase onto current main, rerun tests and review the resulting diff. On a shared release branch I’d avoid making teammates reconcile rewritten history.
+
+**Follow-up — Can rebase raise multiple conflicts?**
+
+Yes. Each replayed commit can conflict separately.
+
+*References:* P0 · Original on a reported topic · [G5](https://git-scm.com/docs/git-merge) · [G6](https://git-scm.com/docs/git-rebase) · [E1](../research/INTERVIEW-EXPERIENCES.md#e1)
+
+<a name="g202"></a>
+### 11. How do you choose reset, restore or revert?
+
+**Interview answer**
+
+I ask what I want to change. Restore can replace selected working or staged content. Commit-mode reset moves the current tip and may update the index and worktree. Revert records a compensating change. On a shared branch I’d normally revert because other people already depend on the existing history.
+
+If I merely staged a file too early, I’d unstage that path and keep my edits. If a deployed commit is faulty I’d review a revert and check any external side effects.
+
+**Follow-up — Why is hard reset risky?**
+
+It can discard tracked work and remove obstructing untracked paths.
+
+*References:* P0 · Documentation-based · [G7](https://git-scm.com/docs/git-reset) · [G8](https://git-scm.com/docs/git-revert) · [G9](https://git-scm.com/docs/git-restore)
+
+<a name="g203"></a>
+### 12. How do soft, mixed and hard reset differ?
+
+**Interview answer**
+
+For a commit-level reset, all three move the current tip. Soft leaves the index and working tree alone. Mixed also resets the index. Hard additionally resets the working tree to the target for tracked paths. I’d choose according to which local state needs to survive.
+
+If I want to reorganize my own unpublished commit and keep the staged snapshot, soft fits. If I want to restage pieces, mixed may fit. I’d first protect any work I need.
+
+**Follow-up — Does a path-only reset move the branch?**
+
+No. That form updates selected index entries.
+
+*References:* P1 · Documentation-based · [G7](https://git-scm.com/docs/git-reset) · [G9](https://git-scm.com/docs/git-restore)
+
+<a name="g204"></a>
+### 13. How do you handle an urgent fix with unfinished work on your laptop?
+
+**Interview answer**
+
+If I need to work in parallel, I’d create a separate worktree on a named fix branch from the approved base. That keeps the current worktree and its index intact. For a short interruption I might stash locally after checking whether untracked files need inclusion.
+
+I’d restore with apply first, verify the result and retain the entry until I’m satisfied. A stash is local and should not be treated as an off-machine backup.
+
+**Follow-up — Does a default stash capture new untracked files?**
+
+No. The untracked option includes them, while ignored files require separate handling.
+
+*References:* P1 · Documentation-based · [G12](https://git-scm.com/docs/git-stash) · [G18](https://git-scm.com/docs/git-worktree)
+
+<a name="g205"></a>
+### 14. When is cherry-pick appropriate?
+
+**Interview answer**
+
+I’d cherry-pick a focused change when I need its effect on another branch without integrating the whole feature. It usually records a new commit on the target. I’d inspect dependencies and the destination’s behavior because the same patch can mean something different there.
+
+For a release backport I’d review the original fix, include prerequisite changes if needed, record its source and run the regression test on the release version.
+
+**Follow-up — What if it conflicts?**
+
+Resolve in context and continue, or abort the cherry-pick if the dependency assumptions are wrong.
+
+*References:* P1 · Documentation-based · [G16](https://git-scm.com/docs/git-cherry-pick) · [G5](https://git-scm.com/docs/git-merge)
+
+<a name="g207"></a>
+### 15. What happens when you amend a commit?
+
+**Interview answer**
+
+Amend creates a replacement commit using the staged snapshot and selected metadata. Even a message-only change normally gives it a different ID. That matters for reviews, builds and anyone who already based work on the previous ID.
+
+I’d use it for a small correction before sharing. Once others depend on the commit, I usually prefer a follow-up commit that preserves the history they reviewed.
+
+**Follow-up — Does it automatically include every unstaged edit?**
+
+No. The ordinary amend operation uses the index.
+
+*References:* P1 · Documentation-based · [G32](https://git-scm.com/docs/git-commit) · [G1](https://git-scm.com/docs/gitglossary)
+
+**Advanced**
+
+<a name="g302"></a>
+### 16. How would you find a regression across weeks of commits?
+
+**Interview answer**
 
 I’d start with a reproducible test, one known-good revision and one known-bad revision. Git bisect chooses intermediate revisions so each result narrows the suspect history. I’d use an isolated worktree because checkout changes files. I’d pin dependencies and skip genuinely untestable revisions.
 
@@ -405,19 +274,34 @@ When a suspect emerges I’d repeat the test on the commit and relevant parent. 
 
 Several adjacent untestable commits can leave multiple possible causes.
 
-</details>
+*References:* P1 · Documentation-based · [G11](https://git-scm.com/docs/git-bisect)
 
-[Advanced ↑](#advanced)
+<a name="topic-4"></a>
+## 4. GitHub review, CI and collaboration safety
 
-## G303
+**Basic**
 
-**What protection does force-with-lease provide and where can it fail?**
+<a name="g108"></a>
+### 17. What belongs in a pull request for an infrastructure change?
 
-<details><summary>Answer and follow-up</summary>
+**Interview answer**
 
-P2 · Documentation-based · [G15](https://git-scm.com/docs/git-push) · [G13](https://git-scm.com/docs/git-fetch)
+I’d make the change small enough to explain its impact, include the intended behavior and show how I validated it. For infrastructure I’d add the affected account and environment, a sanitized change summary and concrete rollback conditions. Required checks and review should match the risk.
 
-**Say it aloud**
+For a subnet policy change, I’d include the expected forward and return traffic and a negative test for unintended access. I’d keep sensitive deployment output private.
+
+**Follow-up — Does an approval prove the latest commit was checked?**
+
+It depends on review rules and whether approvals or checks became stale.
+
+*References:* P1 · Documentation-based · [G26](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) · [G40](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+
+**Advanced**
+
+<a name="g303"></a>
+### 18. What protection does force-with-lease provide and where can it fail?
+
+**Interview answer**
 
 A lease conditions a non-fast-forward update on an expected remote value. If the server has moved beyond that expectation, the update should fail. With an implicit expectation, background fetches can advance the local tracking reference without me reviewing those changes.
 
@@ -427,19 +311,12 @@ I’d avoid rewriting shared branches. For an approved rewrite of a private revi
 
 No. It checks the reference value, not semantic preservation.
 
-</details>
+*References:* P2 · Documentation-based · [G15](https://git-scm.com/docs/git-push) · [G13](https://git-scm.com/docs/git-fetch)
 
-[Advanced ↑](#advanced)
+<a name="g304"></a>
+### 19. Why can a pull request diff differ from comparing two tips?
 
-## G304
-
-**Why can a pull request diff differ from comparing two tips?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G3](https://git-scm.com/docs/git-diff) · [G21](https://git-scm.com/docs/git-rev-list) · [G36](https://git-scm.com/docs/git-merge-base)
-
-**Say it aloud**
+**Interview answer**
 
 With git diff, a three-dot comparison shows changes from the merge base to the right-hand tip. A two-tip diff compares the two final trees directly. The distinction matters when main advanced independently after the feature branched.
 
@@ -449,19 +326,12 @@ I’d use the merge-base comparison to explain what the feature introduces and a
 
 No. For revision sets they describe commits reachable from either side but not both.
 
-</details>
+*References:* P1 · Documentation-based · [G3](https://git-scm.com/docs/git-diff) · [G21](https://git-scm.com/docs/git-rev-list) · [G36](https://git-scm.com/docs/git-merge-base)
 
-[Advanced ↑](#advanced)
+<a name="g305"></a>
+### 20. A build works locally but lacks Git history or a dependency in CI. Why?
 
-## G305
-
-**A build works locally but lacks Git history or a dependency in CI. Why?**
-
-<details><summary>Answer and follow-up</summary>
-
-P2 · Documentation-based · [G23](https://git-scm.com/docs/git-clone) · [G28](https://git-scm.com/docs/git-rev-parse) · [G27](https://git-scm.com/docs/git-submodule)
-
-**Say it aloud**
+**Interview answer**
 
 I’d inspect the checkout depth, fetched refs, tags and any submodule configuration. A shallow checkout can omit ancestors required by version generation. A submodule records a particular repository commit that also has to be available. I’d identify exactly which input the build expected before expanding access.
 
@@ -471,9 +341,7 @@ If a release script needs a tag outside the shallow boundary, I’d fetch the re
 
 That changes the inputs and undermines reproducibility.
 
-</details>
-
-[Advanced ↑](#advanced)
+*References:* P2 · Documentation-based · [G23](https://git-scm.com/docs/git-clone) · [G28](https://git-scm.com/docs/git-rev-parse) · [G27](https://git-scm.com/docs/git-submodule)
 
 ## Quick revision
 

@@ -2,7 +2,7 @@
 
 [STAR answers](practice/star.md) · [Rapid revision](practice/quick-revision.md) · [Incident finder](cheatsheets/INCIDENTS.md) · [Mock interviews](practice/mock-interviews.md) · [SadServers](practice/sadservers.md)
 
-**Preparing for an interview?** Read [How to answer](SPEAKING.md), then pick a subject. Say the answer before opening the explanation. For a scenario, name the impact, explain what would change your mind and describe how you would verify recovery.
+**Preparing for an interview?** Read [How to answer](SPEAKING.md), then pick a subject. Say the answer before looking at the visible explanation. Each expanded chapter follows a topic-first reading sequence, with Basic, Intermediate and Advanced questions inside related topics. For a scenario, name the impact, explain what would change your mind and describe how you would verify recovery.
 
 **On call?** Start with [the first five minutes](cheatsheets/README.md). Check your target, permissions and rollback path before acting. The examples use fictional identifiers and include probes that can produce traffic or reveal data.
 
@@ -12,27 +12,29 @@
 
 ## Start here
 
-### Linux · 140 questions
+### 1. Linux · 140 questions
 
-- [Concepts](interview-questions/linux-concepts.md) · [Basic 30](interview-questions/linux-concepts.md#basic) · [Intermediate 30](interview-questions/linux-concepts.md#intermediate) · [Advanced 25](interview-questions/linux-concepts.md#advanced)
-- [Scenarios 30](interview-questions/linux-scenarios-and-tricky.md#scenarios) · [Tricky 25](interview-questions/linux-scenarios-and-tricky.md#tricky) · [Six labs](interview-questions/linux-scenarios-and-tricky.md#labs)
-- [Debugging cheatsheet](cheatsheets/linux.md) · [Rapid revision](interview-questions/linux-concepts.md#quick-revision) · [Expansion queue](PROGRESS.md#expansion-queue)
+[Read concepts](interview-questions/linux-concepts.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/linux-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/linux.md)
 
-### Bash · 145 questions
+10 learning topics · 5 incident areas · [Six labs](interview-questions/linux-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/linux-concepts.md#quick-revision)
 
-- [Concepts](interview-questions/bash-concepts.md) · [Basic 30](interview-questions/bash-concepts.md#basic) · [Intermediate 30](interview-questions/bash-concepts.md#intermediate) · [Advanced 25](interview-questions/bash-concepts.md#advanced)
-- [Scenarios 30](interview-questions/bash-scenarios-and-tricky.md#scenarios) · [Tricky 30](interview-questions/bash-scenarios-and-tricky.md#tricky) · [Eight labs](interview-questions/bash-scenarios-and-tricky.md#labs)
-- [Debugging cheatsheet](cheatsheets/bash.md) · [Rapid revision](interview-questions/bash-concepts.md#quick-revision) · [Predict output](interview-questions/bash-scenarios-and-tricky.md#b506)
+### 2. Bash · 145 questions
 
-### Networking · 165 questions
+[Read concepts](interview-questions/bash-concepts.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/bash-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/bash.md)
 
-- [Concepts](interview-questions/networking-concepts.md) · [Basic 35](interview-questions/networking-concepts.md#basic) · [Intermediate 35](interview-questions/networking-concepts.md#intermediate) · [Advanced 30](interview-questions/networking-concepts.md#advanced)
-- [Scenarios 35](interview-questions/networking-scenarios-and-tricky.md#scenarios) · [Tricky 30](interview-questions/networking-scenarios-and-tricky.md#tricky) · [Nine labs](interview-questions/networking-scenarios-and-tricky.md#labs)
-- [Debugging cheatsheet](cheatsheets/networking.md) · [Rapid revision](interview-questions/networking-concepts.md#quick-revision) · [Trace a request](cheatsheets/networking.md#first-five-minutes)
+9 learning topics · 6 incident areas · [Eight labs](interview-questions/bash-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/bash-concepts.md#quick-revision)
 
-### Next subject
+### 3. Networking · 165 questions
 
-**[Git](interview-questions/git-concepts.md)** · [Basic](interview-questions/git-concepts.md#basic) · [Intermediate](interview-questions/git-concepts.md#intermediate) · [Advanced](interview-questions/git-concepts.md#advanced) · [Scenarios](interview-questions/git-scenarios-and-tricky.md#scenarios) · [Tricky](interview-questions/git-scenarios-and-tricky.md#tricky) · [Debug](cheatsheets/git.md)
+[Read concepts](interview-questions/networking-concepts.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/networking-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/networking.md)
+
+11 learning topics · 7 incident areas · [Nine labs](interview-questions/networking-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/networking-concepts.md#quick-revision)
+
+### 4. Git and GitHub · 32 questions
+
+[Read concepts](interview-questions/git-concepts.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/git-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/git.md)
+
+4 learning topics · 3 incident areas · [Three labs](interview-questions/git-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/git-concepts.md#quick-revision). This is the next subject queued for depth expansion.
 
 ## Delivery and cloud
 

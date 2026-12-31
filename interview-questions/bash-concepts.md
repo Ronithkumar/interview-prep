@@ -1,53 +1,38 @@
 # Bash · 85 interview questions
 
-[Home](../README.md) · [Concepts](../interview-questions/bash-concepts.md) · [Scenarios and tricky](../interview-questions/bash-scenarios-and-tricky.md) · [Debug](../cheatsheets/bash.md) · [Speaking guide](../SPEAKING.md)
+[Home](../README.md) · [Scenarios and tricky](../interview-questions/bash-scenarios-and-tricky.md) · [Debug](../cheatsheets/bash.md) · [Speaking guide](../SPEAKING.md)
 
-[Basic · 30](#basic) · [Intermediate · 30](#intermediate) · [Advanced · 25](#advanced) · [Quick revision](#quick-revision) · [References](#references)
 
 Predict each result before looking at the explanation. Then explain the smallest test that would prove your answer. Examples target Bash 5 on GNU/Linux. Cron implementations and CI runner shells vary.
 
-**Practise aloud.** State the rule, show what it changes in a job and finish with the check you’d perform. Then open the answer and try its follow-up. For a timed technical screen, start with [passing arguments](#b103), [pipeline status](#b201), [processing filenames](#b204) and [the large-log question](#b304).
+**Practise aloud.** State the rule, show what it changes in a job and finish with the check you’d perform. Then read the answer and try its follow-up. For a timed technical screen, start with [passing arguments](#b103), [pipeline status](#b201), [processing filenames](#b204) and [the large-log question](#b304).
 
 **P0** essentials · **P1** practical depth · **P2** specialist trade-offs. E links identify candidate accounts or listings. Code is for controlled fixtures. [Read the safety notes](../cheatsheets/bash.md#probe-safety).
 
-## Basic
+## Topic guide
 
-- [P0 · B101 · Why might the same script behave differently under sh and Bash?](#b101)
-- [P0 · B102 · Why do you quote variable expansions?](#b102)
-- [P0 · B103 · How would you forward arguments without changing them?](#b103)
-- [P0 · B104 · How should a deployment script handle exit status?](#b104)
-- [P0 · B105 · How do stdout and stderr affect a CI pipeline?](#b105)
-- [P0 · B106 · What does $! tell you after starting a background job?](#b106)
-- [P1 · B107 · Why does a variable vanish when I run another script?](#b107)
-- [P1 · B108 · When would you choose grep, sed or awk?](#b108)
-- [P0 · B109 · What does a shebang actually do on a Jenkins agent?](#b109)
-- [P0 · B110 · How do single quotes, double quotes and a backslash differ?](#b110)
-- [P0 · B111 · How would you validate a script that expects an environment and a release tag?](#b111)
-- [P0 · B112 · Why choose case over a chain of if statements for a deployment target?](#b112)
-- [P0 · B113 · When do you use single brackets, double brackets or arithmetic parentheses?](#b113)
-- [P0 · B114 · How would you check a configuration file before a release?](#b114)
-- [P0 · B115 · How do you choose between for, while and until?](#b115)
-- [P1 · B116 · When would you use break or continue in a batch job?](#b116)
-- [P0 · B117 · What belongs in a Bash function, and how do you get a result back?](#b117)
-- [P0 · B118 · What’s the difference between return and exit in a shared script?](#b118)
-- [P0 · B119 · When would you source a file instead of running it?](#b119)
-- [P1 · B120 · How do you change one setting for a single command?](#b120)
-- [P0 · B121 · Why do you often use printf in automation instead of echo?](#b121)
-- [P0 · B122 · What’s the difference between overwrite, append and tee?](#b122)
-- [P0 · B123 · How do command substitution and arithmetic expansion differ?](#b123)
-- [P1 · B124 · How do you find out which command the shell will actually run?](#b124)
-- [P0 · B125 · How would you search for a literal build ID in a set of log files?](#b125)
-- [P1 · B126 · When should you use grep -F or grep -E?](#b126)
-- [P1 · B127 · How would you explain different line, character and byte counts for the same input?](#b127)
-- [P1 · B128 · When is cut enough and when would you switch to awk or a parser?](#b128)
-- [P1 · B129 · How would you use sed to inspect a configuration without editing it?](#b129)
-- [P0 · B130 · How would you protect a temporary report created by a script?](#b130)
+<a name="basic"></a><a name="intermediate"></a><a name="advanced"></a>
+Each topic moves from **Basic** to **Intermediate** to **Advanced**, where available. Read the visible answer first; use the follow-up for depth. [Quick revision](#quick-revision) · [References](#references)
 
-## B101
+- [1. Shell invocation and execution environment](#topic-1) · 10 questions · [Basic](#b101) / [Intermediate](#b225) / [Advanced](#b317)
+- [2. Quoting, expansions and argument handling](#topic-2) · 12 questions · [Basic](#b102) / [Intermediate](#b207) / [Advanced](#b308)
+- [3. Conditions, loops and functions](#topic-3) · 6 questions · [Basic](#b112)
+- [4. Exit status, streams and pipeline failure handling](#topic-4) · 10 questions · [Basic](#b104) / [Intermediate](#b201) / [Advanced](#b301)
+- [5. Text processing, input files and large datasets](#topic-5) · 18 questions · [Basic](#b108) / [Intermediate](#b203) / [Advanced](#b304)
+- [6. Filesystem safety, locking and script testing](#topic-6) · 9 questions · [Basic](#b130) / [Intermediate](#b206) / [Advanced](#b302)
+- [7. Background jobs, concurrency, deadlines and retry](#topic-7) · 9 questions · [Basic](#b106) / [Intermediate](#b220) / [Advanced](#b303)
+- [8. Health checks and release gates](#topic-8) · 4 questions · [Intermediate](#b223)
+- [9. CI integration, security and provenance](#topic-9) · 7 questions · [Advanced](#b307)
 
-**Why might the same script behave differently under sh and Bash?**
+<a name="topic-1"></a>
+## 1. Shell invocation and execution environment
 
-<details><summary>P0 · Spoken answer and follow-up</summary>
+**Basic**
+
+<a name="b101"></a>
+### 1. Why might the same script behave differently under sh and Bash?
+
+**Interview answer**
 
 I check how the script was launched. Direct execution uses its interpreter line on Linux. Running `sh job.sh` explicitly selects sh, which may be a different shell. That matters for arrays, double brackets and Bash-specific variables.
 
@@ -57,117 +42,38 @@ If a CI job works locally but rejects an array, I’d check the runner’s invoc
 
 No. The chosen interpreter already has control.
 
-Documentation-based · [Bash · BASH_ENV](https://man7.org/linux/man-pages/man1/bash.1.html) · [execve(2)](https://man7.org/linux/man-pages/man2/execve.2.html)
+*P0 · References:* Documentation-based · [Bash · BASH_ENV](https://man7.org/linux/man-pages/man1/bash.1.html) · [execve(2)](https://man7.org/linux/man-pages/man2/execve.2.html)
 
-</details>
+<a name="b109"></a>
+### 2. What does a shebang actually do on a Jenkins agent?
 
-[Basic ↑](#basic)
+**Interview answer**
 
-## B102
+If I execute a script directly on Linux, the kernel uses its first line to choose the interpreter. A shell selected by the runner can change that behavior. For a Jenkins sh step I’d put the interpreter selector at the very beginning of the script and check Bash is present. A leading blank line can make an apparently correct shebang ineffective.
 
-**Why do you quote variable expansions?**
+**Follow-up — What does /usr/bin/env bash trade off?**
 
-<details><summary>P0 · Spoken answer and follow-up</summary>
+It finds Bash on PATH. That helps across installations but makes PATH selection part of the trust boundary.
 
-I quote an expansion when I want its value to remain one argument. Otherwise Bash can split it into words and then expand filename patterns. That can silently change which files a command receives.
+*P0 · References:* Documentation-based · [Bash · invocation](https://man7.org/linux/man-pages/man1/bash.1.html) · [Bash 5.2 on Debian](https://manpages.debian.org/bookworm/bash/bash.1.en.html) · [Jenkins sh](https://www.jenkins.io/doc/pipeline/steps/workflow-durable-task-step/) · [execve(2)](https://man7.org/linux/man-pages/man2/execve.2.html)
 
-For a path like `build results/log` I’d pass `"$path"`. For several paths I’d store each as an array element. That preserves boundaries without escaping a command string manually.
+<a name="b119"></a>
+### 3. When would you source a file instead of running it?
 
-**Follow-up — Does quoting stop option interpretation?**
+**Interview answer**
 
-No. Use an option terminator where supported or an unambiguous path.
+I’d source a trusted library when I need its functions or settings in my current shell. Running a separate script gives it its own shell environment. Sourcing also allows the file to change my options, directory and traps, so I keep libraries free of top-level actions and use an explicit trusted path. I parse data files as data.
 
-Documentation-based · [Bash · word splitting](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2086](https://www.shellcheck.net/wiki/SC2086)
+**Follow-up — Can you safely source a file supplied by a build request?**
 
-</details>
+No. Sourcing executes shell code with the caller’s permissions.
 
-[Basic ↑](#basic)
+*P0 · References:* Documentation-based · [Bash · source](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-## B103
+<a name="b107"></a>
+### 4. Why does a variable vanish when I run another script?
 
-**How would you forward arguments without changing them?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-Inside a wrapper I’d use `"$@"` because each positional parameter stays a separate argument, even an empty one. Quoted `"$*"` joins them using the first character of IFS under normal settings. That distinction is visible when callers supply spaces.
-
-For example, forwarding a two-word release label and an empty optional field should still pass two arguments. I’d test the count and print each harmless fixture argument separately.
-
-**Follow-up — What happens with no arguments?**
-
-Quoted `"$@"` expands to zero arguments when used alone.
-
-Documentation-based · [Bash · positional parameters](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B104
-
-**How should a deployment script handle exit status?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-I treat an exit code as part of the command’s interface. Zero normally means success, but a nonzero value may describe an expected outcome. I test the command directly or capture its status immediately before another command overwrites it.
-
-For grep, a missing match returns one and a normal execution error returns two in GNU grep. I’d allow a missing optional marker, while a read error should fail the step.
-
-**Follow-up — What can quiet grep hide?**
-
-GNU grep with -q can return success after finding a match even if an error occurred.
-
-Documentation-based · [Bash · pipefail](https://man7.org/linux/man-pages/man1/bash.1.html) · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B105
-
-**How do stdout and stderr affect a CI pipeline?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-Standard output usually carries results, while standard error carries diagnostics. A normal pipe connects stdout to the next command’s input. If I mix diagnostics into structured data I can break the consumer even though the producer succeeded.
-
-For a script returning JSON I’d send progress messages to stderr, validate the result separately and preserve both streams with appropriate redaction in CI.
-
-**Follow-up — What does 2>&1 mean?**
-
-Duplicate the current destination of descriptor 1 onto descriptor 2 at this point in the redirections.
-
-Documentation-based · [Bash · redirections](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B106
-
-**What does $! tell you after starting a background job?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-In Bash it gives the PID associated with the most recently backgrounded job. I save it immediately because another launch can replace it. Starting successfully tells me very little about whether the work completed.
-
-For two independent package checks, I’d save each PID, wait for each explicitly and report the status for each package. That keeps a failed background check from being hidden by a successful foreground step.
-
-**Follow-up — Is $? the same value?**
-
-No. It records the most recent foreground pipeline status.
-
-Adapted report · [Bash · positional parameters](https://man7.org/linux/man-pages/man1/bash.1.html) · [E5](../research/INTERVIEW-EXPERIENCES.md#e5)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B107
-
-**Why does a variable vanish when I run another script?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 A regular shell variable stays in its shell. Exporting it includes it in the environment of programs started afterward, and a child cannot directly change its parent’s variables. I decide which values are inputs and which need to be returned.
 
@@ -177,235 +83,12 @@ For a release identifier I’d pass an explicit argument or a scoped environment
 
 Yes. It runs in the caller and can change its variables, options and working directory.
 
-Documentation-based · [Bash · BASH_ENV](https://man7.org/linux/man-pages/man1/bash.1.html)
+*P1 · References:* Documentation-based · [Bash · BASH_ENV](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-</details>
+<a name="b120"></a>
+### 5. How do you change one setting for a single command?
 
-[Basic ↑](#basic)
-
-## B108
-
-**When would you choose grep, sed or awk?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I choose by the shape of the task. Grep selects matching records, sed applies stream edits and awk handles fields and aggregation. I’d first confirm whether the input is a simple line format or structured data requiring a parser.
-
-For whitespace-separated service and status fields, I’d use awk to count failures by service. I wouldn’t split arbitrary JSON or quoted CSV on punctuation because valid values can contain it.
-
-**Follow-up — What do you test first?**
-
-A small fixture with malformed, empty and representative successful records.
-
-Original on a reported topic · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) · [sed(1)](https://man7.org/linux/man-pages/man1/sed.1.html) · [E8](../research/INTERVIEW-EXPERIENCES.md#e8)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B109
-
-**What does a shebang actually do on a Jenkins agent?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-If I execute a script directly on Linux, the kernel uses its first line to choose the interpreter. A shell selected by the runner can change that behavior. For a Jenkins sh step I’d put the interpreter selector at the very beginning of the script and check Bash is present. A leading blank line can make an apparently correct shebang ineffective.
-
-**Follow-up — What does /usr/bin/env bash trade off?**
-
-It finds Bash on PATH. That helps across installations but makes PATH selection part of the trust boundary.
-
-Documentation-based · [Bash · invocation](https://man7.org/linux/man-pages/man1/bash.1.html) · [Bash 5.2 on Debian](https://manpages.debian.org/bookworm/bash/bash.1.en.html) · [Jenkins sh](https://www.jenkins.io/doc/pipeline/steps/workflow-durable-task-step/) · [execve(2)](https://man7.org/linux/man-pages/man2/execve.2.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B110
-
-**How do single quotes, double quotes and a backslash differ?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-Single quotes keep the enclosed text literal. Double quotes let me expand variables and commands while keeping a value such as `"release $tag"` together. A backslash can protect an individual character depending on context. I’d single-quote an awk program so the shell leaves its field references alone, then pass dynamic values separately. That makes it clear which language interprets each part.
-
-**Follow-up — How do you print the literal text $HOME?**
-
-I’d use `printf '%s\n' '$HOME'` with a fixed format.
-
-Documentation-based · [Bash · quoting](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B111
-
-**How would you validate a script that expects an environment and a release tag?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-I’d check `$#` before reading `$1` and `$2`. Then I’d reject empty or unknown environments and check the tag against our release rules before any change. If I pass remaining options to another command, I’d remove the two consumed arguments with `shift 2` and forward the rest intact. A clear usage error should go to stderr and return nonzero.
-
-**Follow-up — Why validate count and values separately?**
-
-Two arguments can include an empty string. Count alone doesn’t establish a valid target.
-
-Documentation-based · [Bash · positional parameters](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B112
-
-**Why choose case over a chain of if statements for a deployment target?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-When I’m matching one value against a small set of alternatives, case gives me a clear allowlist. I’d have explicit arms for test and staging, put production behind its own approval path and reject everything else. Pattern order matters because an ordinary arm ending in two semicolons stops after the first match. A broad wildcard belongs last.
-
-**Follow-up — Could you use it for an arbitrary range of numbers?**
-
-I’d use an arithmetic comparison after validating numeric input.
-
-Documentation-based · [Bash · case](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B113
-
-**When do you use single brackets, double brackets or arithmetic parentheses?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-Single brackets invoke a test command, so each operator and operand must be a separate argument. Double brackets are a Bash conditional construct with pattern and regex support and safer handling of unquoted operands. For integer comparisons I’d use arithmetic syntax after validating the input. In a script that must run under sh, I’d stick to portable test forms.
-
-**Follow-up — Why does `[ "$x"="yes" ]` misbehave?**
-
-The middle is one nonempty string. Spaces around the comparison operator matter.
-
-Documentation-based · [Bash · test](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B114
-
-**How would you check a configuration file before a release?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-I’d check the expected path, use `[[ -f $config && -r $config ]]` for an ordinary readable file and add a nonempty check if an empty config is invalid. Those are helpful diagnostics. I’d still handle failure when the application opens it and validate the content with the actual parser. A nonempty file can hold an error page or stale data.
-
-**Follow-up — What about symlinks?**
-
-Most file tests follow the target. Use `-L` to test the link itself.
-
-Documentation-based · [Bash · conditional expressions](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B115
-
-**How do you choose between for, while and until?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-I use for when I already have a list, such as an array of approved services. I use while to consume a stream or continue while a check succeeds. Until expresses waiting for a success. For a deployment readiness check I’d give every attempt a timeout and stop at an overall deadline so a broken dependency can’t hold an executor forever.
-
-**Follow-up — What if the check fails because the credentials are invalid?**
-
-Stop and report that permanent failure instead of waiting for readiness.
-
-Documentation-based · [Bash · for name](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B116
-
-**When would you use break or continue in a batch job?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I use continue to skip a record I can account for, such as an already processed build ID. I use break when the rest of the work is unsafe, for example if the destination has changed. I’d keep a record of processed, skipped and failed items. Leaving a loop is a control decision, so I still set the final job status explicitly.
-
-**Follow-up — Does break exit the whole script?**
-
-By default it exits the innermost enclosing loop. Execution then continues after it.
-
-Documentation-based · [Bash · while](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B117
-
-**What belongs in a Bash function, and how do you get a result back?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-I’d give a function one responsibility such as validating a manifest. Its arguments are positional parameters while it runs. I use local variables for scratch state, return a status for success or failure and reserve stdout for the value a caller needs. For example a version reader should emit just the version, with any explanation on stderr.
-
-**Follow-up — Why not return a version number directly?**
-
-A shell return status is a small integer. It cannot represent arbitrary text or a full application result.
-
-Documentation-based · [Bash · shell functions](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B118
-
-**What’s the difference between return and exit in a shared script?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-Return ends the current function or a sourced file and hands a status to its caller. Exit ends the current shell environment. In a library I’d return an error so the deployment wrapper can close resources, report context and decide whether to stop. An exit inside a sourced helper could terminate the caller unexpectedly.
-
-**Follow-up — What happens in a subshell?**
-
-An exit there ends that subshell. Its parent can inspect the status and continue.
-
-Documentation-based · [Bash · return](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B119
-
-**When would you source a file instead of running it?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-I’d source a trusted library when I need its functions or settings in my current shell. Running a separate script gives it its own shell environment. Sourcing also allows the file to change my options, directory and traps, so I keep libraries free of top-level actions and use an explicit trusted path. I parse data files as data.
-
-**Follow-up — Can you safely source a file supplied by a build request?**
-
-No. Sourcing executes shell code with the caller’s permissions.
-
-Documentation-based · [Bash · source](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B120
-
-**How do you change one setting for a single command?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 For a normal external process I’d put the assignment immediately before it, for example `LC_ALL=C sort names.txt`. That lets the command see a specific environment while leaving later commands in the caller’s locale. I’d choose this when reproducibility depends on one tool’s settings. An export is more suitable when a controlled group of child processes needs the same setting.
 
@@ -413,71 +96,12 @@ For a normal external process I’d put the assignment immediately before it, fo
 
 The shell expands command arguments before applying that command’s temporary assignment.
 
-Documentation-based · [Bash · export](https://man7.org/linux/man-pages/man1/bash.1.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
+*P1 · References:* Documentation-based · [Bash · export](https://man7.org/linux/man-pages/man1/bash.1.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
 
-</details>
+<a name="b124"></a>
+### 6. How do you find out which command the shell will actually run?
 
-[Basic ↑](#basic)
-
-## B121
-
-**Why do you often use printf in automation instead of echo?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-I want the format and the data to be separate. With `printf '%s\n' "$message"` a leading dash, percent sign or backslash in the value won’t become a formatting instruction. Echo options and escape behavior vary across shells. For a report I’d use a fixed format for fields and a format-aware encoder if the destination is JSON.
-
-**Follow-up — What’s wrong with using a variable as the format?**
-
-Its percent sequences and escapes may change the output unexpectedly.
-
-Documentation-based · [Bash · printf](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B122
-
-**What’s the difference between overwrite, append and tee?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-A normal `>` opens the destination for writing and usually truncates it. `>>` appends. Tee can copy the stream to a file while also forwarding it. For a job log I might choose append with a run identifier. For an artifact I’d stage a fresh file and validate it before publication. I’d check write failures in either case.
-
-**Follow-up — Does tee automatically capture stderr?**
-
-No. By default it receives only the stream connected to its stdin.
-
-Documentation-based · [Bash · redirections](https://man7.org/linux/man-pages/man1/bash.1.html) · [tee(1)](https://man7.org/linux/man-pages/man1/tee.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B123
-
-**How do command substitution and arithmetic expansion differ?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-`$(command)` captures standard output as text, removing trailing newline characters. `$((expression))` evaluates integer arithmetic. For example I’d capture an approved tool’s version using command substitution and increment a retry count with arithmetic expansion. I’d check the command’s status and validate external numeric input before using it in a calculation.
-
-**Follow-up — Why is this distinction important for percentages?**
-
-Integer division truncates. To get fractional results I’d use a suitable numeric tool and define rounding.
-
-Documentation-based · [Bash · command substitution](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Basic ↑](#basic)
-
-## B124
-
-**How do you find out which command the shell will actually run?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 I’d inspect `type -a tool` for aliases, functions, builtins and matching executables. Then I’d compare `command -v tool` in the actual runner and my terminal. PATH order and cached lookups can explain a version mismatch. When the exact binary matters I’d select a trusted path and verify its version instead of relying on an interactive alias.
 
@@ -485,278 +109,144 @@ I’d inspect `type -a tool` for aliases, functions, builtins and matching execu
 
 An external lookup may not know the shell’s functions, aliases or builtins.
 
-Original on a reported topic · [Bash · command -v](https://man7.org/linux/man-pages/man1/bash.1.html) · [E6](../research/INTERVIEW-EXPERIENCES.md#e6)
+*P1 · References:* Original on a reported topic · [Bash · command -v](https://man7.org/linux/man-pages/man1/bash.1.html) · [E6](../research/INTERVIEW-EXPERIENCES.md#e6)
 
-</details>
+**Intermediate**
 
-[Basic ↑](#basic)
+<a name="b225"></a>
+### 7. How would you find configuration relative to a script when the caller changes directories?
 
-## B125
+**Interview answer**
 
-**How would you search for a literal build ID in a set of log files?**
+In Bash I’d start from `${BASH_SOURCE[0]}`, derive its directory, check that resolution succeeded and use explicit paths from there. I’d resolve it before changing directories and decide whether a symlink points to the release or the caller-facing location. For an installed application I might prefer a configured absolute directory with a documented override.
 
-<details><summary>P0 · Spoken answer and follow-up</summary>
+**Follow-up — Why not always use $0?**
 
-I’d restrict the directory and time window, then use a fixed-string search like `grep -F -- "$build" sample.log`. The fixed-string flag matters for IDs containing dots or brackets. For nested directories I’d select candidate files with find and pass paths as arguments. I’d distinguish a genuine no-match from an unreadable input before reporting the deployment absent.
+In a sourced library it can identify the caller instead of the library file.
 
-**Follow-up — Why quote a find pattern like '*.log'?**
+*P1 · References:* Documentation-based · [dirname(1)](https://man7.org/linux/man-pages/man1/dirname.1.html) · [Bash · BASH_SOURCE](https://man7.org/linux/man-pages/man1/bash.1.html) · [readlink(1)](https://man7.org/linux/man-pages/man1/readlink.1.html)
 
-The pattern should reach find unchanged so it is applied during traversal.
+<a name="b217"></a>
+### 8. When should commands run in braces versus parentheses?
 
-Original on a reported topic · [Bash · pathname expansion](https://man7.org/linux/man-pages/man1/bash.1.html) · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [E23](../research/INTERVIEW-EXPERIENCES.md#e23)
+**Interview answer**
 
-</details>
+Braces group commands in the current shell. Parentheses run a group in a subshell environment. I’d use braces when I want to redirect several outputs together and keep state changes. For a build in one subdirectory I’d prefer a subshell so a changed directory does not leak into the next stage. I’d still check the group’s status.
 
-[Basic ↑](#basic)
+**Follow-up — Does a subshell undo file edits?**
 
-## B126
+No. Shell state is isolated, while filesystem and external side effects remain.
 
-**When should you use grep -F or grep -E?**
+*P1 · References:* Documentation-based · [Bash · grouping](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+<a name="b218"></a>
+### 9. What is exec useful for in an operations script?
 
-I’d use fixed strings for a literal request ID. I’d use extended regular expressions when I need structure, for instance a three-digit server error in a known field. I’d test a valid match, a near miss and a malformed line. If fields matter I’d parse them explicitly because a status-like number in a URL can create a false positive.
+**Interview answer**
 
-**Follow-up — What does grep -c count?**
+With a command, exec replaces the current shell process. A simple entrypoint can hand control to the real service so signals reach it directly. With redirections alone, exec changes the current shell’s descriptors for following commands. I’d choose that only when the lifetime is intentional, because later messages may otherwise disappear into an unexpected file.
 
-It counts selected lines per input file. Multiple matches on one line still count once.
+**Follow-up — Can a successful exec run my shell cleanup afterward?**
 
-Documentation-based · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) · [Bash · regular expression](https://man7.org/linux/man-pages/man1/bash.1.html)
+No. The old shell has been replaced. Transfer cleanup responsibility first.
 
-</details>
+*P1 · References:* Documentation-based · [Bash · exec](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-[Basic ↑](#basic)
+**Advanced**
 
-## B127
+<a name="b317"></a>
+### 10. How would you isolate startup-file effects in an automated build?
 
-**How would you explain different line, character and byte counts for the same input?**
+**Interview answer**
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+I’d compare the exact invocation, login and interactive modes and the presence of startup hooks. Noninteractive Bash can read a file named by BASH_ENV. Disabling profile and rc loading alone may leave that hook active. For a clean test I’d start a trusted interpreter with an allowlisted environment in a disposable directory, then reintroduce approved settings individually.
 
-I’d clarify the unit before writing the command. GNU wc -l counts newline characters, -c counts bytes and -m counts characters under the active locale. A last record without a newline can be missed by the line count. In UTF-8 a visible letter can occupy several bytes. I’d test a non-ASCII sample and an unterminated last record.
+**Follow-up — Could a clean environment change other behavior?**
 
-**Follow-up — Can you apply this directly to a word processor document?**
+Yes. Locale, HOME, tool paths and proxy settings may change, so I’d compare deliberately.
 
-First extract actual text with an approved parser for that document format.
+*P1 · References:* Documentation-based · [Bash · BASH_ENV](https://man7.org/linux/man-pages/man1/bash.1.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
 
-Original on a reported topic · [wc(1)](https://man7.org/linux/man-pages/man1/wc.1.html) · [Bash · printf](https://man7.org/linux/man-pages/man1/bash.1.html) · [E24](../research/INTERVIEW-EXPERIENCES.md#e24)
+<a name="topic-2"></a>
+## 2. Quoting, expansions and argument handling
 
-</details>
+**Basic**
 
-[Basic ↑](#basic)
+<a name="b102"></a>
+### 11. Why do you quote variable expansions?
 
-## B128
+**Interview answer**
 
-**When is cut enough and when would you switch to awk or a parser?**
+I quote an expansion when I want its value to remain one argument. Otherwise Bash can split it into words and then expand filename patterns. That can silently change which files a command receives.
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+For a path like `build results/log` I’d pass `"$path"`. For several paths I’d store each as an array element. That preserves boundaries without escaping a command string manually.
 
-For consistently delimited plain records I’d use cut to select fields. For aligned text with changing runs of whitespace I’d use awk’s default field handling. An exported CSV containing quoted commas or embedded newlines needs a real CSV parser. I’d test a missing field and a quoted delimiter before trusting an operational report.
+**Follow-up — Does quoting stop option interpretation?**
 
-**Follow-up — What can go wrong with cut on a line with no delimiter?**
+No. Use an option terminator where supported or an unambiguous path.
 
-Without its suppression option the whole line can pass through.
+*P0 · References:* Documentation-based · [Bash · word splitting](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2086](https://www.shellcheck.net/wiki/SC2086)
 
-Documentation-based · [cut(1)](https://man7.org/linux/man-pages/man1/cut.1.html) · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html)
+<a name="b110"></a>
+### 12. How do single quotes, double quotes and a backslash differ?
 
-</details>
+**Interview answer**
 
-[Basic ↑](#basic)
+Single quotes keep the enclosed text literal. Double quotes let me expand variables and commands while keeping a value such as `"release $tag"` together. A backslash can protect an individual character depending on context. I’d single-quote an awk program so the shell leaves its field references alone, then pass dynamic values separately. That makes it clear which language interprets each part.
 
-## B129
+**Follow-up — How do you print the literal text $HOME?**
 
-**How would you use sed to inspect a configuration without editing it?**
+I’d use `printf '%s\n' '$HOME'` with a fixed format.
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+*P0 · References:* Documentation-based · [Bash · quoting](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-I’d start with a trusted sample and restrict what I print. For example `sed -n '2,5p' sample.conf` prints a known range without the default output of every line. For a proposed change I’d produce a separate candidate, review the diff privately and validate it with the application. I’d keep sensitive lines out of CI logs.
+<a name="b103"></a>
+### 13. How would you forward arguments without changing them?
 
-**Follow-up — Why might sed print a matching line twice?**
+**Interview answer**
 
-An explicit print plus the default print can both emit it.
+Inside a wrapper I’d use `"$@"` because each positional parameter stays a separate argument, even an empty one. Quoted `"$*"` joins them using the first character of IFS under normal settings. That distinction is visible when callers supply spaces.
 
-Documentation-based · [sed(1)](https://man7.org/linux/man-pages/man1/sed.1.html) · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html)
+For example, forwarding a two-word release label and an empty optional field should still pass two arguments. I’d test the count and print each harmless fixture argument separately.
 
-</details>
+**Follow-up — What happens with no arguments?**
 
-[Basic ↑](#basic)
+Quoted `"$@"` expands to zero arguments when used alone.
 
-## B130
+*P0 · References:* Documentation-based · [Bash · positional parameters](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-**How would you protect a temporary report created by a script?**
+<a name="b123"></a>
+### 14. How do command substitution and arithmetic expansion differ?
 
-<details><summary>P0 · Spoken answer and follow-up</summary>
+**Interview answer**
 
-I’d choose a private working directory, set a restrictive creation mask for the job and use mktemp to create an unpredictable file or directory. I’d check creation succeeded before writing and restrict cleanup to resources the job actually owns. For a report containing customer data I’d also set a retention limit and avoid exposing it as a public CI artifact.
+`$(command)` captures standard output as text, removing trailing newline characters. `$((expression))` evaluates integer arithmetic. For example I’d capture an approved tool’s version using command substitution and increment a retry count with arithmetic expansion. I’d check the command’s status and validate external numeric input before using it in a calculation.
 
-**Follow-up — Does changing umask fix an existing report?**
+**Follow-up — Why is this distinction important for percentages?**
 
-No. The mask affects creation. Existing permissions need separate review.
+Integer division truncates. To get fractional results I’d use a suitable numeric tool and define rounding.
 
-Documentation-based · [Bash · umask](https://man7.org/linux/man-pages/man1/bash.1.html) · [mktemp(1)](https://man7.org/linux/man-pages/man1/mktemp.1.html)
+*P0 · References:* Documentation-based · [Bash · command substitution](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-</details>
+<a name="b111"></a>
+### 15. How would you validate a script that expects an environment and a release tag?
 
-[Basic ↑](#basic)
+**Interview answer**
 
-## Intermediate
+I’d check `$#` before reading `$1` and `$2`. Then I’d reject empty or unknown environments and check the tag against our release rules before any change. If I pass remaining options to another command, I’d remove the two consumed arguments with `shift 2` and forward the rest intact. A clear usage error should go to stderr and return nonzero.
 
-- [P0 · B201 · How do you prevent a failed build from looking green through tee?](#b201)
-- [P0 · B202 · Would you use set -e in every automation script?](#b202)
-- [P0 · B203 · How would you read a file without damaging whitespace or backslashes?](#b203)
-- [P1 · B204 · How would you process filenames containing spaces and newlines?](#b204)
-- [P1 · B205 · How do you capture output and still notice failure?](#b205)
-- [P1 · B206 · How do you stop two scheduled jobs from overlapping?](#b206)
-- [P1 · B207 · When is a Bash array better than a string of options?](#b207)
-- [P0 · B208 · How would you design a command-line interface with options and filenames?](#b208)
-- [P0 · B209 · How would you enforce a required environment without silently choosing production?](#b209)
-- [P1 · B210 · How do you extract a filename or remove an extension in Bash?](#b210)
-- [P1 · B211 · How would you group failed requests by service with an associative array?](#b211)
-- [P1 · B212 · How do you choose between mapfile and a read loop?](#b212)
-- [P0 · B213 · How would you validate and extract parts of a release tag?](#b213)
-- [P1 · B214 · How would you make an empty input directory safe for a batch job?](#b214)
-- [P1 · B215 · When would you quote the delimiter of a here-document?](#b215)
-- [P0 · B216 · How would you keep a command inside a read loop from consuming the rest of the input?](#b216)
-- [P1 · B217 · When should commands run in braces versus parentheses?](#b217)
-- [P1 · B218 · What is exec useful for in an operations script?](#b218)
-- [P1 · B219 · Why does the quoting of a trap handler matter?](#b219)
-- [P0 · B220 · How do you implement a deadline without calling every failure a timeout?](#b220)
-- [P1 · B221 · What makes a retry loop safe enough for deployment automation?](#b221)
-- [P1 · B222 · How do you publish a generated report without exposing a half-written file?](#b222)
-- [P0 · B223 · How would you check a JSON response in a release gate?](#b223)
-- [P0 · B224 · What does a successful curl exit tell a health-check script?](#b224)
-- [P1 · B225 · How would you find configuration relative to a script when the caller changes directories?](#b225)
-- [P1 · B226 · How would you write a reliable disk-usage alert for one path?](#b226)
-- [P1 · B227 · How would you build a small host-health report in Bash?](#b227)
-- [P1 · B228 · How would you make a text report reproducible across build agents?](#b228)
-- [P1 · B229 · How would you rank the largest files while handling unusual names?](#b229)
-- [P1 · B230 · What checks would you require before merging a Bash deployment change?](#b230)
+**Follow-up — Why validate count and values separately?**
 
-## B201
+Two arguments can include an empty string. Count alone doesn’t establish a valid target.
 
-**How do you prevent a failed build from looking green through tee?**
+*P0 · References:* Documentation-based · [Bash · positional parameters](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-<details><summary>P0 · Spoken answer and follow-up</summary>
+**Intermediate**
 
-By default Bash returns the last pipeline stage’s status. A successful logger can therefore hide a failed build. I’d use pipefail where appropriate and capture PIPESTATUS immediately when I need to distinguish producer and logger failures.
+<a name="b207"></a>
+### 16. When is a Bash array better than a string of options?
 
-A failing build and a full log disk require different fixes. I’d keep both statuses, preserve the first useful error and stop promotion if either mandatory step failed.
-
-**Follow-up — Which failure does pipefail return?**
-
-The rightmost nonzero status by pipeline position, or zero when all stages succeed.
-
-Documentation-based · [Bash · pipefail](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B202
-
-**Would you use set -e in every automation script?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-I treat errexit as a guardrail with context-dependent exceptions. Commands used as conditions, some AND or OR list elements and most nonfinal pipeline elements can behave differently. I still handle critical failures explicitly and define which outcomes are acceptable.
-
-If a migration fails, I’d stop promotion in an explicit branch and record the migration state. An automatic shell exit cannot decide whether partial changes are safe to retry.
-
-**Follow-up — Does an ERR trap catch everything?**
-
-No. Many of the same conditional exceptions apply.
-
-Documentation-based · [Bash · errexit](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B203
-
-**How would you read a file without damaging whitespace or backslashes?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-For ordinary text I’d use a loop with `IFS= read -r line` and redirect the file into the loop. Empty IFS prevents trimming and -r keeps backslashes literal. I also decide whether to accept a final record without a newline.
-
-For configuration imports I’d test a leading space, a blank line, a backslash and an unterminated final line. If the format allows the last one I’d explicitly handle the remaining nonempty value.
-
-**Follow-up — Can this preserve arbitrary binary data?**
-
-No. Shell variables cannot store embedded NUL bytes.
-
-Documentation-based · [SC2162](https://www.shellcheck.net/wiki/SC2162) · [Bash · word splitting](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B204
-
-**How would you process filenames containing spaces and newlines?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d preserve filename boundaries end to end. When possible I’d ask find to pass names directly to a command using its exec action. For a pipeline between compatible tools I’d use a NUL-delimited producer and consumer. Newlines can be part of a valid filename.
-
-I’d test the workflow with a leading dash, spaces and a newline in a disposable directory. The receiving program still needs to handle options safely.
-
-**Follow-up — Why avoid parsing ls?**
-
-Its display is meant for people and cannot reliably preserve arbitrary filename boundaries.
-
-Documentation-based · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [xargs(1)](https://man7.org/linux/man-pages/man1/xargs.1.html) · [Bash · associative](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B205
-
-**How do you capture output and still notice failure?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I separate declaring a local variable from assigning a command substitution. An assignment-only command takes the status of its last substitution, while a declaration builtin can mask it. I test the assignment and handle failure immediately.
-
-In a release lookup I’d stop if the command fails and separately validate that a successful lookup returned a nonempty version. A zero exit code alone is insufficient for that contract.
-
-**Follow-up — Does command substitution preserve trailing newlines?**
-
-It removes trailing newlines. Internal newlines survive in the value.
-
-Documentation-based · [Bash · command substitution](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2155](https://www.shellcheck.net/wiki/SC2155)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B206
-
-**How do you stop two scheduled jobs from overlapping?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-For a single host I’d use a lock held for the full critical section. With flock I can choose a bounded wait or a nonblocking attempt and report contention separately. I’d also make the operation repeatable in case the first run finishes only part of its work.
-
-For a backup I’d record whether a run succeeded, failed or skipped because another copy was active. I’d alert if repeated skips threaten the recovery objective.
-
-**Follow-up — Is a local lock enough for replicas on different machines?**
-
-No. Use a coordinated lease or a scheduler with the required scope.
-
-Documentation-based · [flock(1)](https://man7.org/linux/man-pages/man1/flock.1.html) · [crontab(5)](https://man7.org/linux/man-pages/man5/crontab.5.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B207
-
-**When is a Bash array better than a string of options?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 I use an array when constructing a command with optional flags and values. Each element stays one argument when expanded as `"${args[@]}"`. A plain string cannot reliably represent nested quoting, empty values and arbitrary whitespace.
 
@@ -766,17 +256,12 @@ For a deployment wrapper I’d append a flag and its validated value as separate
 
 No. Require Bash or use a portable positional-parameter approach.
 
-Documentation-based · [Bash · associative](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2086](https://www.shellcheck.net/wiki/SC2086)
+*P1 · References:* Documentation-based · [Bash · associative](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2086](https://www.shellcheck.net/wiki/SC2086)
 
-</details>
+<a name="b208"></a>
+### 17. How would you design a command-line interface with options and filenames?
 
-[Intermediate ↑](#intermediate)
-
-## B208
-
-**How would you design a command-line interface with options and filenames?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 I’d use getopts for short flags, validate required option values and handle a missing value differently from an unknown flag. After parsing, `shift "$((OPTIND - 1))"` leaves the operands. I’d validate their number and preserve their boundaries. If I parse more than once in a function I’d initialize a local OPTIND to one for each pass.
 
@@ -784,17 +269,12 @@ I’d use getopts for short flags, validate required option values and handle a 
 
 Builtin getopts handles short options. I’d use a deliberate case parser or an appropriate CLI library.
 
-Documentation-based · [Bash · getopts](https://man7.org/linux/man-pages/man1/bash.1.html)
+*P0 · References:* Documentation-based · [Bash · getopts](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-</details>
+<a name="b209"></a>
+### 18. How would you enforce a required environment without silently choosing production?
 
-[Intermediate ↑](#intermediate)
-
-## B209
-
-**How would you enforce a required environment without silently choosing production?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 I’d use a required-value check such as `${TARGET:?target required}` in a standalone noninteractive script before doing work, then validate the value against an explicit allowlist. An empty or misspelled target must fail before credential lookup or deployment. In a sourced function I’d prefer an explicit conditional and return so the caller controls recovery.
 
@@ -802,17 +282,12 @@ I’d use a required-value check such as `${TARGET:?target required}` in a stand
 
 No. A variable can be set to an empty string.
 
-Documentation-based · [Bash · parameter expansion](https://man7.org/linux/man-pages/man1/bash.1.html)
+*P0 · References:* Documentation-based · [Bash · parameter expansion](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-</details>
+<a name="b210"></a>
+### 19. How do you extract a filename or remove an extension in Bash?
 
-[Intermediate ↑](#intermediate)
-
-## B210
-
-**How do you extract a filename or remove an extension in Bash?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 For a known path I can use `${path##*/}` to remove the longest leading pattern ending in a slash. Then `${name%.*}` removes the shortest matching suffix starting at a dot. That preserves earlier dots in a release name. I’d define what trailing slashes, dotfiles and compound extensions mean before using this to name artifacts.
 
@@ -820,53 +295,12 @@ For a known path I can use `${path##*/}` to remove the longest leading pattern e
 
 It removes the longest matching suffix. For a.tar.gz it can remove both extensions.
 
-Documentation-based · [Bash · parameter expansion](https://man7.org/linux/man-pages/man1/bash.1.html) · [basename(1)](https://man7.org/linux/man-pages/man1/basename.1.html) · [dirname(1)](https://man7.org/linux/man-pages/man1/dirname.1.html)
+*P1 · References:* Documentation-based · [Bash · parameter expansion](https://man7.org/linux/man-pages/man1/bash.1.html) · [basename(1)](https://man7.org/linux/man-pages/man1/basename.1.html) · [dirname(1)](https://man7.org/linux/man-pages/man1/dirname.1.html)
 
-</details>
+<a name="b213"></a>
+### 20. How would you validate and extract parts of a release tag?
 
-[Intermediate ↑](#intermediate)
-
-## B211
-
-**How would you group failed requests by service with an associative array?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-For a small, known set of service names I’d use `declare -A counts` and update the count for the validated key. I’d treat missing counts as zero and define an output order separately. If distinct keys can grow with every request I’d move aggregation to a bounded tool. I’d also keep malformed records out of the totals and report them.
-
-**Follow-up — Can you rely on insertion order?**
-
-No. Produce a sorted report explicitly when reproducible output matters.
-
-Documentation-based · [Bash · associative](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B212
-
-**How do you choose between mapfile and a read loop?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-For a small release manifest, `mapfile -t rows < manifest` gives one array element per line without the newline. That’s convenient for indexed checks and repeated passes. For a large stream I’d use a read loop or a streaming parser to bound memory. Either way I’d define how blank records and a missing final newline should be handled.
-
-**Follow-up — Does a successful mapfile prove the upstream producer succeeded?**
-
-No. A separately running producer needs its own status check.
-
-Documentation-based · [Bash · mapfile](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2162](https://www.shellcheck.net/wiki/SC2162)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B213
-
-**How would you validate and extract parts of a release tag?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 For a tag shaped like v12.34 I’d store `^v([0-9]+)\.([0-9]+)$` in a regex variable and use `[[ $tag =~ $re ]]`. I’d copy the captures from BASH_REMATCH immediately after success. Anchoring both ends rejects extra text. For full semantic version rules I’d use a proper version library and test pre-release cases.
 
@@ -874,35 +308,12 @@ For a tag shaped like v12.34 I’d store `^v([0-9]+)\.([0-9]+)$` in a regex vari
 
 Quoting the whole right-hand value makes it literal in modern Bash.
 
-Documentation-based · [Bash · regular expression](https://man7.org/linux/man-pages/man1/bash.1.html)
+*P0 · References:* Documentation-based · [Bash · regular expression](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-</details>
+<a name="b215"></a>
+### 21. When would you quote the delimiter of a here-document?
 
-[Intermediate ↑](#intermediate)
-
-## B214
-
-**How would you make an empty input directory safe for a batch job?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-With default Bash globbing, an unmatched pattern may survive as literal text. I’d enable nullglob in a confined scope, collect matches into an array and check its length before invoking a tool. I’d decide whether zero inputs is a valid no-op or a failed prerequisite. Some tools switch to stdin when given no paths, which can hang an unattended job.
-
-**Follow-up — When is failglob more suitable?**
-
-When any unmatched required pattern should stop expansion with an error.
-
-Documentation-based · [Bash · nullglob](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B215
-
-**When would you quote the delimiter of a here-document?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 I’d quote the delimiter when generating literal configuration or a script for another interpreter. That prevents the current shell from expanding variables and command substitutions in the body. An unquoted delimiter is useful for intentional local expansion of trusted values. I’d verify which stage owns each substitution and use a real serializer when the destination requires escaping.
 
@@ -910,71 +321,205 @@ I’d quote the delimiter when generating literal configuration or a script for 
 
 It supplies one expanded string with a newline appended.
 
-Documentation-based · [Bash · here documents](https://man7.org/linux/man-pages/man1/bash.1.html)
+*P1 · References:* Documentation-based · [Bash · here documents](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-</details>
+**Advanced**
 
-[Intermediate ↑](#intermediate)
+<a name="b308"></a>
+### 22. How can two functions accidentally change the same variable despite local declarations?
 
-## B216
+**Interview answer**
 
-**How would you keep a command inside a read loop from consuming the rest of the input?**
+Bash functions use dynamic scoping. A helper can see the caller’s local variable if the helper has no closer binding of that name. A helper that assigns result might silently replace its caller’s result. I’d declare scratch state in each function and use explicit data interfaces. For a nameref I’d control which variable names are allowed and avoid collisions.
 
-<details><summary>P0 · Spoken answer and follow-up</summary>
+**Follow-up — Would a subshell protect the variable?**
 
-I’d give the loop its own descriptor, for example reading with `read -r -u 3` while descriptor 3 points at the manifest. The child can then use standard input independently. If a command such as ssh needs no input I can also disable its stdin. I’d test three records and verify the last one actually ran.
+It isolates that state change, but it also prevents intended changes from reaching the caller.
 
-**Follow-up — When would redirecting stdin away be wrong?**
+*P2 · References:* Documentation-based · [Bash · local](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-When the child legitimately needs a payload. Separate channels instead.
+<a name="topic-3"></a>
+## 3. Conditions, loops and functions
 
-Documentation-based · [Bash · file descriptors](https://man7.org/linux/man-pages/man1/bash.1.html) · [SSH client](https://man.openbsd.org/ssh) · [SC2095](https://www.shellcheck.net/wiki/SC2095)
+**Basic**
 
-</details>
+<a name="b112"></a>
+### 23. Why choose case over a chain of if statements for a deployment target?
 
-[Intermediate ↑](#intermediate)
+**Interview answer**
 
-## B217
+When I’m matching one value against a small set of alternatives, case gives me a clear allowlist. I’d have explicit arms for test and staging, put production behind its own approval path and reject everything else. Pattern order matters because an ordinary arm ending in two semicolons stops after the first match. A broad wildcard belongs last.
 
-**When should commands run in braces versus parentheses?**
+**Follow-up — Could you use it for an arbitrary range of numbers?**
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+I’d use an arithmetic comparison after validating numeric input.
 
-Braces group commands in the current shell. Parentheses run a group in a subshell environment. I’d use braces when I want to redirect several outputs together and keep state changes. For a build in one subdirectory I’d prefer a subshell so a changed directory does not leak into the next stage. I’d still check the group’s status.
+*P0 · References:* Documentation-based · [Bash · case](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-**Follow-up — Does a subshell undo file edits?**
+<a name="b113"></a>
+### 24. When do you use single brackets, double brackets or arithmetic parentheses?
 
-No. Shell state is isolated, while filesystem and external side effects remain.
+**Interview answer**
 
-Documentation-based · [Bash · grouping](https://man7.org/linux/man-pages/man1/bash.1.html)
+Single brackets invoke a test command, so each operator and operand must be a separate argument. Double brackets are a Bash conditional construct with pattern and regex support and safer handling of unquoted operands. For integer comparisons I’d use arithmetic syntax after validating the input. In a script that must run under sh, I’d stick to portable test forms.
 
-</details>
+**Follow-up — Why does `[ "$x"="yes" ]` misbehave?**
 
-[Intermediate ↑](#intermediate)
+The middle is one nonempty string. Spaces around the comparison operator matter.
 
-## B218
+*P0 · References:* Documentation-based · [Bash · test](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-**What is exec useful for in an operations script?**
+<a name="b115"></a>
+### 25. How do you choose between for, while and until?
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
-With a command, exec replaces the current shell process. A simple entrypoint can hand control to the real service so signals reach it directly. With redirections alone, exec changes the current shell’s descriptors for following commands. I’d choose that only when the lifetime is intentional, because later messages may otherwise disappear into an unexpected file.
+I use for when I already have a list, such as an array of approved services. I use while to consume a stream or continue while a check succeeds. Until expresses waiting for a success. For a deployment readiness check I’d give every attempt a timeout and stop at an overall deadline so a broken dependency can’t hold an executor forever.
 
-**Follow-up — Can a successful exec run my shell cleanup afterward?**
+**Follow-up — What if the check fails because the credentials are invalid?**
 
-No. The old shell has been replaced. Transfer cleanup responsibility first.
+Stop and report that permanent failure instead of waiting for readiness.
 
-Documentation-based · [Bash · exec](https://man7.org/linux/man-pages/man1/bash.1.html)
+*P0 · References:* Documentation-based · [Bash · for name](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-</details>
+<a name="b116"></a>
+### 26. When would you use break or continue in a batch job?
 
-[Intermediate ↑](#intermediate)
+**Interview answer**
 
-## B219
+I use continue to skip a record I can account for, such as an already processed build ID. I use break when the rest of the work is unsafe, for example if the destination has changed. I’d keep a record of processed, skipped and failed items. Leaving a loop is a control decision, so I still set the final job status explicitly.
 
-**Why does the quoting of a trap handler matter?**
+**Follow-up — Does break exit the whole script?**
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+By default it exits the innermost enclosing loop. Execution then continues after it.
+
+*P1 · References:* Documentation-based · [Bash · while](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b117"></a>
+### 27. What belongs in a Bash function, and how do you get a result back?
+
+**Interview answer**
+
+I’d give a function one responsibility such as validating a manifest. Its arguments are positional parameters while it runs. I use local variables for scratch state, return a status for success or failure and reserve stdout for the value a caller needs. For example a version reader should emit just the version, with any explanation on stderr.
+
+**Follow-up — Why not return a version number directly?**
+
+A shell return status is a small integer. It cannot represent arbitrary text or a full application result.
+
+*P0 · References:* Documentation-based · [Bash · shell functions](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b118"></a>
+### 28. What’s the difference between return and exit in a shared script?
+
+**Interview answer**
+
+Return ends the current function or a sourced file and hands a status to its caller. Exit ends the current shell environment. In a library I’d return an error so the deployment wrapper can close resources, report context and decide whether to stop. An exit inside a sourced helper could terminate the caller unexpectedly.
+
+**Follow-up — What happens in a subshell?**
+
+An exit there ends that subshell. Its parent can inspect the status and continue.
+
+*P0 · References:* Documentation-based · [Bash · return](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="topic-4"></a>
+## 4. Exit status, streams and pipeline failure handling
+
+**Basic**
+
+<a name="b104"></a>
+### 29. How should a deployment script handle exit status?
+
+**Interview answer**
+
+I treat an exit code as part of the command’s interface. Zero normally means success, but a nonzero value may describe an expected outcome. I test the command directly or capture its status immediately before another command overwrites it.
+
+For grep, a missing match returns one and a normal execution error returns two in GNU grep. I’d allow a missing optional marker, while a read error should fail the step.
+
+**Follow-up — What can quiet grep hide?**
+
+GNU grep with -q can return success after finding a match even if an error occurred.
+
+*P0 · References:* Documentation-based · [Bash · pipefail](https://man7.org/linux/man-pages/man1/bash.1.html) · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html)
+
+<a name="b105"></a>
+### 30. How do stdout and stderr affect a CI pipeline?
+
+**Interview answer**
+
+Standard output usually carries results, while standard error carries diagnostics. A normal pipe connects stdout to the next command’s input. If I mix diagnostics into structured data I can break the consumer even though the producer succeeded.
+
+For a script returning JSON I’d send progress messages to stderr, validate the result separately and preserve both streams with appropriate redaction in CI.
+
+**Follow-up — What does 2>&1 mean?**
+
+Duplicate the current destination of descriptor 1 onto descriptor 2 at this point in the redirections.
+
+*P0 · References:* Documentation-based · [Bash · redirections](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b122"></a>
+### 31. What’s the difference between overwrite, append and tee?
+
+**Interview answer**
+
+A normal `>` opens the destination for writing and usually truncates it. `>>` appends. Tee can copy the stream to a file while also forwarding it. For a job log I might choose append with a run identifier. For an artifact I’d stage a fresh file and validate it before publication. I’d check write failures in either case.
+
+**Follow-up — Does tee automatically capture stderr?**
+
+No. By default it receives only the stream connected to its stdin.
+
+*P0 · References:* Documentation-based · [Bash · redirections](https://man7.org/linux/man-pages/man1/bash.1.html) · [tee(1)](https://man7.org/linux/man-pages/man1/tee.1.html)
+
+**Intermediate**
+
+<a name="b201"></a>
+### 32. How do you prevent a failed build from looking green through tee?
+
+**Interview answer**
+
+By default Bash returns the last pipeline stage’s status. A successful logger can therefore hide a failed build. I’d use pipefail where appropriate and capture PIPESTATUS immediately when I need to distinguish producer and logger failures.
+
+A failing build and a full log disk require different fixes. I’d keep both statuses, preserve the first useful error and stop promotion if either mandatory step failed.
+
+**Follow-up — Which failure does pipefail return?**
+
+The rightmost nonzero status by pipeline position, or zero when all stages succeed.
+
+*P0 · References:* Documentation-based · [Bash · pipefail](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b202"></a>
+### 33. Would you use set -e in every automation script?
+
+**Interview answer**
+
+I treat errexit as a guardrail with context-dependent exceptions. Commands used as conditions, some AND or OR list elements and most nonfinal pipeline elements can behave differently. I still handle critical failures explicitly and define which outcomes are acceptable.
+
+If a migration fails, I’d stop promotion in an explicit branch and record the migration state. An automatic shell exit cannot decide whether partial changes are safe to retry.
+
+**Follow-up — Does an ERR trap catch everything?**
+
+No. Many of the same conditional exceptions apply.
+
+*P0 · References:* Documentation-based · [Bash · errexit](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b205"></a>
+### 34. How do you capture output and still notice failure?
+
+**Interview answer**
+
+I separate declaring a local variable from assigning a command substitution. An assignment-only command takes the status of its last substitution, while a declaration builtin can mask it. I test the assignment and handle failure immediately.
+
+In a release lookup I’d stop if the command fails and separately validate that a successful lookup returned a nonempty version. A zero exit code alone is insufficient for that contract.
+
+**Follow-up — Does command substitution preserve trailing newlines?**
+
+It removes trailing newlines. Internal newlines survive in the value.
+
+*P1 · References:* Documentation-based · [Bash · command substitution](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2155](https://www.shellcheck.net/wiki/SC2155)
+
+<a name="b219"></a>
+### 35. Why does the quoting of a trap handler matter?
+
+**Interview answer**
 
 Double quotes can expand a value when I register the handler. A single-quoted action defers expansion until it runs. I often register a named cleanup function so the timing is explicit. I’d check that the resource variable is still in scope and refers to the original owned path at exit. A late expansion of a reused variable can be just as dangerous.
 
@@ -982,243 +527,14 @@ Double quotes can expand a value when I register the handler. A single-quoted ac
 
 An EXIT handler running later cannot depend on that local still existing.
 
-Documentation-based · [Bash · trap](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2064](https://www.shellcheck.net/wiki/SC2064)
+*P1 · References:* Documentation-based · [Bash · trap](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2064](https://www.shellcheck.net/wiki/SC2064)
 
-</details>
+**Advanced**
 
-[Intermediate ↑](#intermediate)
+<a name="b301"></a>
+### 36. Why is a counter zero after a pipeline reads ten records?
 
-## B220
-
-**How do you implement a deadline without calling every failure a timeout?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-For a bounded external check I’d use GNU timeout with a documented limit and capture its status immediately. A normal deadline expiry commonly returns 124. I’d also record elapsed time and whether the wrapper could launch the program. I’d keep a separate budget for the entire job, including cleanup, and preserve evidence if work could still be running elsewhere.
-
-**Follow-up — Does a timeout undo work already submitted?**
-
-No. Query the destination before retrying any change.
-
-Documentation-based · [timeout(1)](https://man7.org/linux/man-pages/man1/timeout.1.html) · [Bash · exit status](https://man7.org/linux/man-pages/man1/bash.1.html) · [signal(7)](https://man7.org/linux/man-pages/man7/signal.7.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B221
-
-**What makes a retry loop safe enough for deployment automation?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d classify failures, cap attempts and total time, and back off with jitter to avoid synchronized retries. For an operation that creates a resource I need an idempotency key or a way to confirm the previous result. A lost response can mean the operation already succeeded. Invalid input or an authorization error generally deserves immediate action instead of another attempt.
-
-**Follow-up — What would you log?**
-
-The operation ID, attempt, elapsed time and sanitized error class, without tokens or sensitive payloads.
-
-Documentation-based · [Bash · until](https://man7.org/linux/man-pages/man1/bash.1.html) · [sleep(1)](https://man7.org/linux/man-pages/man1/sleep.1.html) · [HTTP idempotence](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B222
-
-**How do you publish a generated report without exposing a half-written file?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d create a private temporary file in the destination directory, check the writer’s status, validate the content and permissions, then rename it over the target on the same filesystem. Readers opening the name see a complete version. I’d retain a known-good copy and clean up the candidate on failure. For crash durability I’d require stronger storage guarantees.
-
-**Follow-up — Why avoid a generic temporary directory for the last move?**
-
-A cross-filesystem move can turn into a copy and removal.
-
-Documentation-based · [mktemp(1)](https://man7.org/linux/man-pages/man1/mktemp.1.html) · [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) · [rename(2)](https://man7.org/linux/man-pages/man2/rename.2.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B223
-
-**How would you check a JSON response in a release gate?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-I’d use a JSON parser. For one expected response I might use `jq -e '.ready == true'` so false readiness gives a failing status. I’d handle transport errors, malformed JSON, absent fields and a valid negative response separately. If the endpoint can return multiple documents I’d enforce cardinality too. A text match can succeed inside a message or unrelated field.
-
-**Follow-up — How do you inject a plain string into a jq filter?**
-
-Use --arg and refer to the resulting jq variable instead of assembling filter code.
-
-Documentation-based · [jq 1.7](https://jqlang.org/manual/v1.7/) · [Bash · exit status](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B224
-
-**What does a successful curl exit tell a health-check script?**
-
-<details><summary>P0 · Spoken answer and follow-up</summary>
-
-By default a completed HTTP exchange can produce exit zero even for a server error. I’d set connection and total timeouts, record the response code and validate the response contract. For supported curl versions --fail-with-body helps surface HTTP errors while retaining diagnostic content, which I’d keep private. A successful HTTP status still needs a semantic check.
-
-**Follow-up — Can a redirect count as success?**
-
-Only if the health contract permits that exact behavior. A login redirect is often a failed check.
-
-Documentation-based · [curl](https://curl.se/docs/manpage.html) · [timeout(1)](https://man7.org/linux/man-pages/man1/timeout.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B225
-
-**How would you find configuration relative to a script when the caller changes directories?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-In Bash I’d start from `${BASH_SOURCE[0]}`, derive its directory, check that resolution succeeded and use explicit paths from there. I’d resolve it before changing directories and decide whether a symlink points to the release or the caller-facing location. For an installed application I might prefer a configured absolute directory with a documented override.
-
-**Follow-up — Why not always use $0?**
-
-In a sourced library it can identify the caller instead of the library file.
-
-Documentation-based · [dirname(1)](https://man7.org/linux/man-pages/man1/dirname.1.html) · [Bash · BASH_SOURCE](https://man7.org/linux/man-pages/man1/bash.1.html) · [readlink(1)](https://man7.org/linux/man-pages/man1/readlink.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B226
-
-**How would you write a reliable disk-usage alert for one path?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d identify the actual write path and query that filesystem with a predictable format such as GNU `df --output=pcent /srv/data`. I’d pin the locale, check df succeeded and validate the numeric result before comparing it. I’d treat a missing mount or malformed response as unknown. I’d monitor inodes separately because block space is only one failure dimension.
-
-**Follow-up — Why avoid parsing df -h as a number?**
-
-Human-readable sizes use varying units and rounding. I want a stable numeric field.
-
-Documentation-based · [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B227
-
-**How would you build a small host-health report in Bash?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d timestamp the sample, use available memory rather than just free bytes and measure CPU over an interval. For large processes I’d request explicit columns such as `ps -eo pid=,rss=,comm=`, label RSS in KiB and filter numerically. I’d report missing metrics as unknown. A container’s resource budget may differ from the host view.
-
-**Follow-up — How would you filter at 512 MiB?**
-
-Compare the RSS column against 524288 KiB. Shared pages make summed RSS an imperfect total.
-
-Original on a reported topic · [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) · [free(1)](https://man7.org/linux/man-pages/man1/free.1.html) · [vmstat(8)](https://man7.org/linux/man-pages/man8/vmstat.8.html) · [E22](../research/INTERVIEW-EXPERIENCES.md#e22) · [E26](../research/INTERVIEW-EXPERIENCES.md#e26)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B228
-
-**How would you make a text report reproducible across build agents?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d fix the input schema, time zone and locale for every stage that depends on them. For a bytewise report I’d use a C locale for sorting and grouping and define tie-breaking for equal counts. I’d validate a small fixture with duplicates, mixed case and numbers. Setting a variable on only the first command of a pipeline may leave later stages unchanged.
-
-**Follow-up — When would you avoid bytewise sorting?**
-
-When the user needs a particular language’s collation rules.
-
-Documentation-based · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) · [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) · [uniq(1)](https://man7.org/linux/man-pages/man1/uniq.1.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B229
-
-**How would you rank the largest files while handling unusual names?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d ask whether the interviewer wants allocated space or logical length. For logical bytes GNU find can emit size and filename as one NUL-terminated record. I’d sort those records numerically in descending order with GNU sort -z and display names through a safe renderer. I’d bound the scan to the intended filesystem and report traversal errors before claiming the list is complete.
-
-**Follow-up — Why avoid parsing ls -l?**
-
-Display formatting, locale and embedded newlines make it unreliable as a machine interface.
-
-Original on a reported topic · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [stat(1)](https://man7.org/linux/man-pages/man1/stat.1.html) · [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) · [E24](../research/INTERVIEW-EXPERIENCES.md#e24)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## B230
-
-**What checks would you require before merging a Bash deployment change?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d parse it with the intended shell, run ShellCheck in the right dialect and test the observable contract in isolation. My fixtures would include a valid run, no input, unusual names, a failed dependency and a failed output write. I’d verify side effects as well as exit status. A test job should have no production credentials or live deployment target.
-
-**Follow-up — What does bash -n miss?**
-
-Runtime command lookup, data-dependent failures and most side effects need actual tests.
-
-Documentation-based · [ShellCheck](https://github.com/koalaman/shellcheck) · [Bash 5.2 on Debian](https://manpages.debian.org/bookworm/bash/bash.1.en.html) · [Bats tests](https://bats-core.readthedocs.io/en/stable/writing-tests.html)
-
-</details>
-
-[Intermediate ↑](#intermediate)
-
-## Advanced
-
-- [P1 · B301 · Why is a counter zero after a pipeline reads ten records?](#b301)
-- [P1 · B302 · How would you make cleanup safe after a failed script?](#b302)
-- [P1 · B303 · How would you run checks concurrently without losing failures?](#b303)
-- [P2 · B304 · How would you find the most active clients in a 100 GB access log?](#b304)
-- [P2 · B305 · How do shell options affect command substitutions?](#b305)
-- [P1 · B306 · Why can a helper function change behavior when you put it inside an if?](#b306)
-- [P2 · B307 · How would you design error diagnostics without printing sensitive commands?](#b307)
-- [P2 · B308 · How can two functions accidentally change the same variable despite local declarations?](#b308)
-- [P1 · B309 · How do you prove that a process substitution finished successfully?](#b309)
-- [P2 · B310 · When would you use a Bash coprocess, and when would you avoid one?](#b310)
-- [P1 · B311 · How would you build a bounded worker pool on a Bash 5.2 runner?](#b311)
-- [P2 · B312 · How would you handle cancellation while waiting for several child processes?](#b312)
-- [P2 · B313 · A wrapper exited. How could a child keep its lock alive?](#b313)
-- [P1 · B314 · How would you prevent user-controlled CI metadata from becoming shell code?](#b314)
-- [P1 · B315 · Where can credentials leak in a Jenkins Pipeline even if masking is enabled?](#b315)
-- [P1 · B316 · How do you make the same script behave consistently in Jenkins and GitHub Actions?](#b316)
-- [P1 · B317 · How would you isolate startup-file effects in an automated build?](#b317)
-- [P1 · B318 · How would you handle a directory tree too large for a single command line?](#b318)
-- [P2 · B319 · Why is a successful path check insufficient before a sensitive file operation?](#b319)
-- [P2 · B320 · How would you pass multiline structured output between CI steps reliably?](#b320)
-- [P1 · B321 · How would you test a destructive wrapper without giving it a real target?](#b321)
-- [P2 · B322 · How would you allocate time across a deployment pipeline that has a strict deadline?](#b322)
-- [P1 · B323 · How would you reconcile two very large sorted manifests without loading them into memory?](#b323)
-- [P1 · B324 · How would you ensure the artifact you deploy is exactly what passed CI?](#b324)
-- [P1 · B325 · When should a Bash automation project move to another language?](#b325)
-
-## B301
-
-**Why is a counter zero after a pipeline reads ten records?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 By default, Bash normally runs pipeline stages in subshell environments. A loop in the last stage can update a copy of my variable and then exit. I’d redirect a file directly into the loop if the loop needs to update the current shell.
 
@@ -1228,77 +544,12 @@ For a generated stream, process substitution can keep the consumer local. I’d 
 
 With that option enabled and job control off, Bash can run the last pipeline stage in the current shell.
 
-Documentation-based · [Bash · lastpipe](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2030](https://www.shellcheck.net/wiki/SC2030)
+*P1 · References:* Documentation-based · [Bash · lastpipe](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2030](https://www.shellcheck.net/wiki/SC2030)
 
-</details>
+<a name="b305"></a>
+### 37. How do shell options affect command substitutions?
 
-[Advanced ↑](#advanced)
-
-## B302
-
-**How would you make cleanup safe after a failed script?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d create a private temporary resource, verify creation and register cleanup for the exact resource I own. I’d preserve the original exit status so a cleanup error cannot disguise the main failure. I’d make cleanup safe to repeat and handle termination deliberately.
-
-For a report export, the previous good report stays visible until a complete replacement is validated. A failed run leaves the prior output intact and records any cleanup problem.
-
-**Follow-up — Will an EXIT trap always run?**
-
-No. A forced kill or machine failure can prevent cleanup. Plan stale-resource recovery.
-
-Documentation-based · [Bash · trap](https://man7.org/linux/man-pages/man1/bash.1.html) · [mktemp(1)](https://man7.org/linux/man-pages/man1/mktemp.1.html) · [SC2064](https://www.shellcheck.net/wiki/SC2064)
-
-</details>
-
-[Advanced ↑](#advanced)
-
-## B303
-
-**How would you run checks concurrently without losing failures?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d bound concurrency to protect the dependency, set deadlines and keep a mapping from each background PID to its target. I’d collect individual statuses with wait and handle timeout separately. I’d also account for cancellation so work does not continue after a job is abandoned.
-
-For a set of approved health checks I’d report per-target failures and an overall status. I’d retry only transient, safe requests with a cap and delay.
-
-**Follow-up — Why not a bare wait?**
-
-In Bash a no-argument wait can return zero after all jobs complete, hiding individual failures.
-
-Original on a reported topic · [Bash · wait](https://man7.org/linux/man-pages/man1/bash.1.html) · [timeout(1)](https://man7.org/linux/man-pages/man1/timeout.1.html) · [E2](../research/INTERVIEW-EXPERIENCES.md#e2)
-
-</details>
-
-[Advanced ↑](#advanced)
-
-## B304
-
-**How would you find the most active clients in a 100 GB access log?**
-
-<details><summary>P2 · Spoken answer and follow-up</summary>
-
-First I’d verify the client field, proxy behavior, rotation boundary and whether the count must be exact. The memory requirement depends on the number of unique clients. With bounded cardinality I’d stream counts in awk. If distinct keys could exhaust memory I’d external-sort extracted keys, group adjacent duplicates, then rank by numeric count.
-
-I’d run against a protected copy with a scratch quota and compare totals with a small known fixture. Sorting the live log on a busy node could make the incident worse.
-
-**Follow-up — Why sort before uniq?**
-
-It groups only adjacent equal records.
-
-Adapted report · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) · [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) · [uniq(1)](https://man7.org/linux/man-pages/man1/uniq.1.html) · [E5](../research/INTERVIEW-EXPERIENCES.md#e5) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
-
-</details>
-
-[Advanced ↑](#advanced)
-
-## B305
-
-**How do shell options affect command substitutions?**
-
-<details><summary>P2 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 I check the actual interpreter and options. In ordinary non-POSIX Bash, a command substitution normally clears errexit unless inherit_errexit is enabled. A failed command followed by a successful print inside the substitution can therefore leave a successful outer assignment.
 
@@ -1308,17 +559,12 @@ I’d make the producer return failure explicitly and then validate its output. 
 
 It changes pipeline status. It cannot automatically handle an unrelated sequence of commands.
 
-Documentation-based · [Bash · command substitution](https://man7.org/linux/man-pages/man1/bash.1.html) · [Bash 5.2 on Debian](https://manpages.debian.org/bookworm/bash/bash.1.en.html)
+*P2 · References:* Documentation-based · [Bash · command substitution](https://man7.org/linux/man-pages/man1/bash.1.html) · [Bash 5.2 on Debian](https://manpages.debian.org/bookworm/bash/bash.1.en.html)
 
-</details>
+<a name="b306"></a>
+### 38. Why can a helper function change behavior when you put it inside an if?
 
-[Advanced ↑](#advanced)
-
-## B306
-
-**Why can a helper function change behavior when you put it inside an if?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 Bash suppresses errexit in conditional tests. Calling a function in one of those contexts can suppress it throughout that function’s body. An unsuccessful check followed by a successful print can therefore return success to the if. I’d make critical steps propagate their failures explicitly, then test the helper both directly and as a condition. That keeps its contract independent of the caller.
 
@@ -1326,215 +572,237 @@ Bash suppresses errexit in conditional tests. Calling a function in one of those
 
 It cannot force the ignored context to honor errexit for those commands.
 
-Documentation-based · [Bash · ERR](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2310](https://www.shellcheck.net/wiki/SC2310)
+*P1 · References:* Documentation-based · [Bash · ERR](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2310](https://www.shellcheck.net/wiki/SC2310)
 
-</details>
+<a name="topic-5"></a>
+## 5. Text processing, input files and large datasets
 
-[Advanced ↑](#advanced)
+**Basic**
 
-## B307
+<a name="b108"></a>
+### 39. When would you choose grep, sed or awk?
 
-**How would you design error diagnostics without printing sensitive commands?**
+**Interview answer**
 
-<details><summary>P2 · Spoken answer and follow-up</summary>
+I choose by the shape of the task. Grep selects matching records, sed applies stream edits and awk handles fields and aggregation. I’d first confirm whether the input is a simple line format or structured data requiring a parser.
 
-I’d log the job ID, phase, status and a safe source location. An ERR trap with errtrace can help inside functions and subshells, but conditional exceptions still apply. I’d capture the status before the logger runs and avoid recording expanded command strings, arguments or full environments. Explicit reporting at the deployment boundary still matters when an expected error bypasses the trap.
+For whitespace-separated service and status fields, I’d use awk to count failures by service. I wouldn’t split arbitrary JSON or quoted CSV on punctuation because valid values can contain it.
 
-**Follow-up — Why might I see two reports?**
+**Follow-up — What do you test first?**
 
-A failure can propagate through several monitored contexts. Correlate them by run and phase.
+A small fixture with malformed, empty and representative successful records.
 
-Documentation-based · [Bash · trap](https://man7.org/linux/man-pages/man1/bash.1.html)
+*P1 · References:* Original on a reported topic · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) · [sed(1)](https://man7.org/linux/man-pages/man1/sed.1.html) · [E8](../research/INTERVIEW-EXPERIENCES.md#e8)
 
-</details>
+<a name="b121"></a>
+### 40. Why do you often use printf in automation instead of echo?
 
-[Advanced ↑](#advanced)
+**Interview answer**
 
-## B308
+I want the format and the data to be separate. With `printf '%s\n' "$message"` a leading dash, percent sign or backslash in the value won’t become a formatting instruction. Echo options and escape behavior vary across shells. For a report I’d use a fixed format for fields and a format-aware encoder if the destination is JSON.
 
-**How can two functions accidentally change the same variable despite local declarations?**
+**Follow-up — What’s wrong with using a variable as the format?**
 
-<details><summary>P2 · Spoken answer and follow-up</summary>
+Its percent sequences and escapes may change the output unexpectedly.
 
-Bash functions use dynamic scoping. A helper can see the caller’s local variable if the helper has no closer binding of that name. A helper that assigns result might silently replace its caller’s result. I’d declare scratch state in each function and use explicit data interfaces. For a nameref I’d control which variable names are allowed and avoid collisions.
+*P0 · References:* Documentation-based · [Bash · printf](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-**Follow-up — Would a subshell protect the variable?**
+<a name="b125"></a>
+### 41. How would you search for a literal build ID in a set of log files?
 
-It isolates that state change, but it also prevents intended changes from reaching the caller.
+**Interview answer**
 
-Documentation-based · [Bash · local](https://man7.org/linux/man-pages/man1/bash.1.html)
+I’d restrict the directory and time window, then use a fixed-string search like `grep -F -- "$build" sample.log`. The fixed-string flag matters for IDs containing dots or brackets. For nested directories I’d select candidate files with find and pass paths as arguments. I’d distinguish a genuine no-match from an unreadable input before reporting the deployment absent.
 
-</details>
+**Follow-up — Why quote a find pattern like '*.log'?**
 
-[Advanced ↑](#advanced)
+The pattern should reach find unchanged so it is applied during traversal.
 
-## B309
+*P0 · References:* Original on a reported topic · [Bash · pathname expansion](https://man7.org/linux/man-pages/man1/bash.1.html) · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [E23](../research/INTERVIEW-EXPERIENCES.md#e23)
 
-**How do you prove that a process substitution finished successfully?**
+<a name="b126"></a>
+### 42. When should you use grep -F or grep -E?
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
-The consumer’s status describes its own work. It can happily read partial output from a producer that later fails. For a release manifest I’d first generate a private staged file and check the producer status, then validate and consume it. If streaming is essential I’d explicitly track the producer, close unused descriptors and wait for it before accepting results.
+I’d use fixed strings for a literal request ID. I’d use extended regular expressions when I need structure, for instance a three-digit server error in a known field. I’d test a valid match, a near miss and a malformed line. If fields matter I’d parse them explicitly because a status-like number in a URL can create a false positive.
 
-**Follow-up — Does pipefail cover the producer in a process substitution?**
+**Follow-up — What does grep -c count?**
 
-No. It is separate from the foreground pipeline’s list of stages.
+It counts selected lines per input file. Multiple matches on one line still count once.
 
-Documentation-based · [Bash · process substitution](https://man7.org/linux/man-pages/man1/bash.1.html)
+*P1 · References:* Documentation-based · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) · [Bash · regular expression](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-</details>
+<a name="b127"></a>
+### 43. How would you explain different line, character and byte counts for the same input?
 
-[Advanced ↑](#advanced)
+**Interview answer**
 
-## B310
+I’d clarify the unit before writing the command. GNU wc -l counts newline characters, -c counts bytes and -m counts characters under the active locale. A last record without a newline can be missed by the line count. In UTF-8 a visible letter can occupy several bytes. I’d test a non-ASCII sample and an unterminated last record.
 
-**When would you use a Bash coprocess, and when would you avoid one?**
+**Follow-up — Can you apply this directly to a word processor document?**
 
-<details><summary>P2 · Spoken answer and follow-up</summary>
+First extract actual text with an approved parser for that document format.
 
-A coprocess gives the shell an asynchronous command with input and output descriptors. It can be useful for a small line-based exchange with a trusted tool. I’d define framing, flush behavior, cancellation and when each end closes. If both sides write more than their peer reads, buffering can stall both. For a complex protocol I’d use a language with stronger I/O abstractions.
+*P1 · References:* Original on a reported topic · [wc(1)](https://man7.org/linux/man-pages/man1/wc.1.html) · [Bash · printf](https://man7.org/linux/man-pages/man1/bash.1.html) · [E24](../research/INTERVIEW-EXPERIENCES.md#e24)
 
-**Follow-up — Why save its PID promptly?**
+<a name="b128"></a>
+### 44. When is cut enough and when would you switch to awk or a parser?
 
-I need a stable handle for waiting even if the coprocess finishes and Bash unsets its variables.
+**Interview answer**
 
-Documentation-based · [Bash · coproc](https://man7.org/linux/man-pages/man1/bash.1.html) · [pipe(7)](https://man7.org/linux/man-pages/man7/pipe.7.html)
+For consistently delimited plain records I’d use cut to select fields. For aligned text with changing runs of whitespace I’d use awk’s default field handling. An exported CSV containing quoted commas or embedded newlines needs a real CSV parser. I’d test a missing field and a quoted delimiter before trusting an operational report.
 
-</details>
+**Follow-up — What can go wrong with cut on a line with no delimiter?**
 
-[Advanced ↑](#advanced)
+Without its suppression option the whole line can pass through.
 
-## B311
+*P1 · References:* Documentation-based · [cut(1)](https://man7.org/linux/man-pages/man1/cut.1.html) · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html)
 
-**How would you build a bounded worker pool on a Bash 5.2 runner?**
+<a name="b129"></a>
+### 45. How would you use sed to inspect a configuration without editing it?
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
-I’d maintain a map of owned PIDs to task IDs, launch only up to a fixed limit, then use `wait -n -p finished` with the relevant children to free a slot. I’d handle nonzero status explicitly and check that a completion ID was assigned before reading it. Finally I’d drain the remaining workers and fail the job if required work failed.
+I’d start with a trusted sample and restrict what I print. For example `sed -n '2,5p' sample.conf` prints a known range without the default output of every line. For a proposed change I’d produce a separate candidate, review the diff privately and validate it with the application. I’d keep sensitive lines out of CI logs.
 
-**Follow-up — What if an older runner lacks that wait option?**
+**Follow-up — Why might sed print a matching line twice?**
 
-Require a compatible version or wait on recorded PIDs individually and accept less efficient scheduling.
+An explicit print plus the default print can both emit it.
 
-Documentation-based · [Bash · wait -n](https://man7.org/linux/man-pages/man1/bash.1.html) · [Bash 5.2 on Debian](https://manpages.debian.org/bookworm/bash/bash.1.en.html)
+*P1 · References:* Documentation-based · [sed(1)](https://man7.org/linux/man-pages/man1/sed.1.html) · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html)
 
-</details>
+**Intermediate**
 
-[Advanced ↑](#advanced)
+<a name="b203"></a>
+### 46. How would you read a file without damaging whitespace or backslashes?
 
-## B312
+**Interview answer**
 
-**How would you handle cancellation while waiting for several child processes?**
+For ordinary text I’d use a loop with `IFS= read -r line` and redirect the file into the loop. Empty IFS prevents trimming and -r keeps backslashes literal. I also decide whether to accept a final record without a newline.
 
-<details><summary>P2 · Spoken answer and follow-up</summary>
+For configuration imports I’d test a leading space, a blank line, a backslash and an unterminated final line. If the format allows the last one I’d explicitly handle the remaining nonempty value.
 
-I’d stop launching new work, mark cancellation, request orderly termination of only the children I own, then collect their statuses within a deadline. A trapped signal can interrupt the wait builtin before a child has exited. I’d keep cancellation distinct from a failed task. If descendants can detach I’d rely on supervisor-level containment and reconcile external work separately.
+**Follow-up — Can this preserve arbitrary binary data?**
 
-**Follow-up — Why avoid signalling the entire process group blindly?**
+No. Shell variables cannot store embedded NUL bytes.
 
-It may include the invoking shell or unrelated jobs sharing that group.
+*P0 · References:* Documentation-based · [SC2162](https://www.shellcheck.net/wiki/SC2162) · [Bash · word splitting](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-Documentation-based · [Bash · signals](https://man7.org/linux/man-pages/man1/bash.1.html) · [signal(7)](https://man7.org/linux/man-pages/man7/signal.7.html)
+<a name="b204"></a>
+### 47. How would you process filenames containing spaces and newlines?
 
-</details>
+**Interview answer**
 
-[Advanced ↑](#advanced)
+I’d preserve filename boundaries end to end. When possible I’d ask find to pass names directly to a command using its exec action. For a pipeline between compatible tools I’d use a NUL-delimited producer and consumer. Newlines can be part of a valid filename.
 
-## B313
+I’d test the workflow with a leading dash, spaces and a newline in a disposable directory. The receiving program still needs to handle options safely.
 
-**A wrapper exited. How could a child keep its lock alive?**
+**Follow-up — Why avoid parsing ls?**
 
-<details><summary>P2 · Spoken answer and follow-up</summary>
+Its display is meant for people and cannot reliably preserve arbitrary filename boundaries.
 
-A lock taken through flock can remain associated with the same open file description inherited by descendants. A background helper that keeps that descriptor can extend the lock beyond the intended critical section. I’d inspect the descriptor lifetime and decide whether the helper belongs inside the protected work. I’d close the inherited copy only for helpers that must operate outside it.
+*P1 · References:* Documentation-based · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [xargs(1)](https://man7.org/linux/man-pages/man1/xargs.1.html) · [Bash · associative](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-**Follow-up — Why not unlink the lock path?**
+<a name="b211"></a>
+### 48. How would you group failed requests by service with an associative array?
 
-A replacement path can refer to another inode and admit a second writer.
+**Interview answer**
 
-Documentation-based · [flock(1)](https://man7.org/linux/man-pages/man1/flock.1.html) · [flock(2)](https://man7.org/linux/man-pages/man2/flock.2.html) · [Bash · file descriptors](https://man7.org/linux/man-pages/man1/bash.1.html)
+For a small, known set of service names I’d use `declare -A counts` and update the count for the validated key. I’d treat missing counts as zero and define an output order separately. If distinct keys can grow with every request I’d move aggregation to a bounded tool. I’d also keep malformed records out of the totals and report them.
 
-</details>
+**Follow-up — Can you rely on insertion order?**
 
-[Advanced ↑](#advanced)
+No. Produce a sorted report explicitly when reproducible output matters.
 
-## B314
+*P1 · References:* Documentation-based · [Bash · associative](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-**How would you prevent user-controlled CI metadata from becoming shell code?**
+<a name="b212"></a>
+### 49. How do you choose between mapfile and a read loop?
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
-I’d keep the script source constant and pass untrusted metadata as data, for example through an intermediate environment variable referenced with proper quoting. I’d validate target names and use an argument array for optional values. I’d avoid eval and direct expression insertion into a run block. The tool receiving the value still needs its own validation and option handling.
+For a small release manifest, `mapfile -t rows < manifest` gives one array element per line without the newline. That’s convenient for indexed checks and repeated passes. For a large stream I’d use a read loop or a streaming parser to bound memory. Either way I’d define how blank records and a missing final newline should be handled.
 
-**Follow-up — Is quoting enough for a user-selected deployment target?**
+**Follow-up — Does a successful mapfile prove the upstream producer succeeded?**
 
-It preserves the argument. Authorization and an allowlist still determine whether the target is permitted.
+No. A separately running producer needs its own status check.
 
-Documentation-based · [Bash · eval](https://man7.org/linux/man-pages/man1/bash.1.html) · [GitHub script injection](https://docs.github.com/en/actions/concepts/security/script-injections)
+*P1 · References:* Documentation-based · [Bash · mapfile](https://man7.org/linux/man-pages/man1/bash.1.html) · [SC2162](https://www.shellcheck.net/wiki/SC2162)
 
-</details>
+<a name="b214"></a>
+### 50. How would you make an empty input directory safe for a batch job?
 
-[Advanced ↑](#advanced)
+**Interview answer**
 
-## B315
+With default Bash globbing, an unmatched pattern may survive as literal text. I’d enable nullglob in a confined scope, collect matches into an array and check its length before invoking a tool. I’d decide whether zero inputs is a valid no-op or a failed prerequisite. Some tools switch to stdin when given no paths, which can hang an unattended job.
 
-**Where can credentials leak in a Jenkins Pipeline even if masking is enabled?**
+**Follow-up — When is failglob more suitable?**
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+When any unmatched required pattern should stop expansion with an error.
 
-A secret can be expanded by Groovy before the shell runs, passed as a command argument, exposed in xtrace or left in workspace artifacts. I’d scope credentials narrowly, use trusted agents and a literal Pipeline script string, and prefer a tool interface that avoids secrets on the command line. Masking is a best-effort layer. I’d test with synthetic markers.
+*P1 · References:* Documentation-based · [Bash · nullglob](https://man7.org/linux/man-pages/man1/bash.1.html)
 
-**Follow-up — Why care about the agent’s other jobs?**
+<a name="b216"></a>
+### 51. How would you keep a command inside a read loop from consuming the rest of the input?
 
-Concurrent processes with sufficient access may read environment or workspace data.
+**Interview answer**
 
-Documentation-based · [Jenkins credentials](https://www.jenkins.io/doc/pipeline/steps/credentials-binding/) · [Jenkins Pipeline](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/) · [Bash · set -x](https://man7.org/linux/man-pages/man1/bash.1.html)
+I’d give the loop its own descriptor, for example reading with `read -r -u 3` while descriptor 3 points at the manifest. The child can then use standard input independently. If a command such as ssh needs no input I can also disable its stdin. I’d test three records and verify the last one actually ran.
 
-</details>
+**Follow-up — When would redirecting stdin away be wrong?**
 
-[Advanced ↑](#advanced)
+When the child legitimately needs a payload. Separate channels instead.
 
-## B316
+*P0 · References:* Documentation-based · [Bash · file descriptors](https://man7.org/linux/man-pages/man1/bash.1.html) · [SSH client](https://man.openbsd.org/ssh) · [SC2095](https://www.shellcheck.net/wiki/SC2095)
 
-**How do you make the same script behave consistently in Jenkins and GitHub Actions?**
+<a name="b228"></a>
+### 52. How would you make a text report reproducible across build agents?
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
-I’d define which Bash version and flags are required, invoke the checked-in script consistently and make status handling explicit. Jenkins sh can use the agent’s default shell and flags. GitHub Actions distinguishes an unspecified shell from an explicit bash shell on Linux. I’d test an early pipeline failure on both and inspect how each wrapper treats the exit code.
+I’d fix the input schema, time zone and locale for every stage that depends on them. For a bytewise report I’d use a C locale for sorting and grouping and define tie-breaking for equal counts. I’d validate a small fixture with duplicates, mixed case and numbers. Setting a variable on only the first command of a pipeline may leave later stages unchanged.
 
-**Follow-up — What about returnStatus in Jenkins?**
+**Follow-up — When would you avoid bytewise sorting?**
 
-It makes the result available as a value. The caller must decide whether that value blocks progression.
+When the user needs a particular language’s collation rules.
 
-Documentation-based · [GitHub Actions shell](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax) · [Jenkins sh](https://www.jenkins.io/doc/pipeline/steps/workflow-durable-task-step/) · [Bash · errexit](https://man7.org/linux/man-pages/man1/bash.1.html)
+*P1 · References:* Documentation-based · [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) · [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) · [uniq(1)](https://man7.org/linux/man-pages/man1/uniq.1.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
 
-</details>
+<a name="b229"></a>
+### 53. How would you rank the largest files while handling unusual names?
 
-[Advanced ↑](#advanced)
+**Interview answer**
 
-## B317
+I’d ask whether the interviewer wants allocated space or logical length. For logical bytes GNU find can emit size and filename as one NUL-terminated record. I’d sort those records numerically in descending order with GNU sort -z and display names through a safe renderer. I’d bound the scan to the intended filesystem and report traversal errors before claiming the list is complete.
 
-**How would you isolate startup-file effects in an automated build?**
+**Follow-up — Why avoid parsing ls -l?**
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+Display formatting, locale and embedded newlines make it unreliable as a machine interface.
 
-I’d compare the exact invocation, login and interactive modes and the presence of startup hooks. Noninteractive Bash can read a file named by BASH_ENV. Disabling profile and rc loading alone may leave that hook active. For a clean test I’d start a trusted interpreter with an allowlisted environment in a disposable directory, then reintroduce approved settings individually.
+*P1 · References:* Original on a reported topic · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [stat(1)](https://man7.org/linux/man-pages/man1/stat.1.html) · [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) · [E24](../research/INTERVIEW-EXPERIENCES.md#e24)
 
-**Follow-up — Could a clean environment change other behavior?**
+**Advanced**
 
-Yes. Locale, HOME, tool paths and proxy settings may change, so I’d compare deliberately.
+<a name="b304"></a>
+### 54. How would you find the most active clients in a 100 GB access log?
 
-Documentation-based · [Bash · BASH_ENV](https://man7.org/linux/man-pages/man1/bash.1.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
+**Interview answer**
 
-</details>
+First I’d verify the client field, proxy behavior, rotation boundary and whether the count must be exact. The memory requirement depends on the number of unique clients. With bounded cardinality I’d stream counts in awk. If distinct keys could exhaust memory I’d external-sort extracted keys, group adjacent duplicates, then rank by numeric count.
 
-[Advanced ↑](#advanced)
+I’d run against a protected copy with a scratch quota and compare totals with a small known fixture. Sorting the live log on a busy node could make the incident worse.
 
-## B318
+**Follow-up — Why sort before uniq?**
 
-**How would you handle a directory tree too large for a single command line?**
+It groups only adjacent equal records.
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+*P2 · References:* Adapted report · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) · [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) · [uniq(1)](https://man7.org/linux/man-pages/man1/uniq.1.html) · [E5](../research/INTERVIEW-EXPERIENCES.md#e5) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
+
+<a name="b318"></a>
+### 55. How would you handle a directory tree too large for a single command line?
+
+**Interview answer**
 
 Expanding all paths in the shell risks excessive memory and a launch failure at the system argument limit. I’d use find with a batched exec action, or a NUL-delimited stream into a compatible xargs, and bound concurrency. I’d verify behavior for no matches and account for every batch’s failures. If individual outcomes matter, I’d record a per-item manifest.
 
@@ -1542,89 +810,12 @@ Expanding all paths in the shell risks excessive memory and a launch failure at 
 
 Generally no. Its aggregate status has its own meaning. Capture per-item details separately.
 
-Documentation-based · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [xargs(1)](https://man7.org/linux/man-pages/man1/xargs.1.html) · [execve(2)](https://man7.org/linux/man-pages/man2/execve.2.html)
+*P1 · References:* Documentation-based · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [xargs(1)](https://man7.org/linux/man-pages/man1/xargs.1.html) · [execve(2)](https://man7.org/linux/man-pages/man2/execve.2.html)
 
-</details>
+<a name="b323"></a>
+### 56. How would you reconcile two very large sorted manifests without loading them into memory?
 
-[Advanced ↑](#advanced)
-
-## B319
-
-**Why is a successful path check insufficient before a sensitive file operation?**
-
-<details><summary>P2 · Spoken answer and follow-up</summary>
-
-The object named by a path can change after I check it. A shared writable directory introduces a race even if my variable is perfectly quoted. I’d prefer private directories with trusted ownership, controlled temporary creation and operations tied to an already opened object. For adversarial path handling I’d switch to a helper with appropriate filesystem APIs instead of chaining shell tests.
-
-**Follow-up — Does resolving a symlink once close the race?**
-
-No. Another lookup can observe changed directory entries.
-
-Documentation-based · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [rename(2)](https://man7.org/linux/man-pages/man2/rename.2.html) · [stat(1)](https://man7.org/linux/man-pages/man1/stat.1.html)
-
-</details>
-
-[Advanced ↑](#advanced)
-
-## B320
-
-**How would you pass multiline structured output between CI steps reliably?**
-
-<details><summary>P2 · Spoken answer and follow-up</summary>
-
-I’d choose an interface that preserves the data boundary. For a small typed result I’d serialize compact JSON and validate it before publishing. GitHub Actions supports multiline values in environment files, but an arbitrary payload can contain a chosen delimiter. For unconstrained or large content I’d use a protected file and pass its location or artifact identity separately.
-
-**Follow-up — Is an output variable a safe secret store?**
-
-No. I’d keep sensitive material within the approved credential mechanism.
-
-Documentation-based · [jq 1.7](https://jqlang.org/manual/v1.7/) · [GitHub workflow commands](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-commands) · [Bash · printf](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Advanced ↑](#advanced)
-
-## B321
-
-**How would you test a destructive wrapper without giving it a real target?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
-
-I’d isolate it in a temporary directory with no production credentials or network dependency. I’d substitute an approved fake executable that records exact argument boundaries and returns controlled statuses. In Bats I’d use run and assert status, output and recorded calls separately. I’d prove invalid input never reaches the fake and failed work never produces a success marker.
-
-**Follow-up — What if the script uses an absolute production path?**
-
-PATH substitution cannot intercept it. Refactor the dependency boundary or use an isolated image.
-
-Documentation-based · [Bats tests](https://bats-core.readthedocs.io/en/stable/writing-tests.html) · [ShellCheck](https://github.com/koalaman/shellcheck) · [Bash · command -v](https://man7.org/linux/man-pages/man1/bash.1.html)
-
-</details>
-
-[Advanced ↑](#advanced)
-
-## B322
-
-**How would you allocate time across a deployment pipeline that has a strict deadline?**
-
-<details><summary>P2 · Spoken answer and follow-up</summary>
-
-I’d reserve time for cancellation and verification, then give each call a limit within the remaining overall budget. A timeout per attempt can still exceed the service window once queuing and retries are included. I’d use an outer runner deadline as a final guard, record the last acknowledged action and check the destination before deciding whether a timed-out change is safe to repeat.
-
-**Follow-up — Should a cancellation look like a normal transient failure?**
-
-No. It needs separate reporting and must stop automatic retries.
-
-Documentation-based · [Bash · SECONDS](https://man7.org/linux/man-pages/man1/bash.1.html) · [timeout(1)](https://man7.org/linux/man-pages/man1/timeout.1.html) · [Jenkins timeout](https://www.jenkins.io/doc/pipeline/steps/workflow-basic-steps/) · [HTTP idempotence](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)
-
-</details>
-
-[Advanced ↑](#advanced)
-
-## B323
-
-**How would you reconcile two very large sorted manifests without loading them into memory?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 I’d agree on a stable unique key, normalize both inputs under the same locale and verify sort order. For newline-safe identifiers I can use comm to stream left-only, right-only and shared records. I’d check for duplicates separately if multiplicity matters. I’d preserve both original files and compare counts before treating missing entries as evidence of lost data.
 
@@ -1632,17 +823,399 @@ I’d agree on a stable unique key, normalize both inputs under the same locale 
 
 Normally no. Inspect its output and treat operational failure separately.
 
-Documentation-based · [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) · [comm(1)](https://man7.org/linux/man-pages/man1/comm.1.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
+*P1 · References:* Documentation-based · [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) · [comm(1)](https://man7.org/linux/man-pages/man1/comm.1.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
 
-</details>
+<a name="topic-6"></a>
+## 6. Filesystem safety, locking and script testing
 
-[Advanced ↑](#advanced)
+**Basic**
 
-## B324
+<a name="b130"></a>
+### 57. How would you protect a temporary report created by a script?
 
-**How would you ensure the artifact you deploy is exactly what passed CI?**
+**Interview answer**
 
-<details><summary>P1 · Spoken answer and follow-up</summary>
+I’d choose a private working directory, set a restrictive creation mask for the job and use mktemp to create an unpredictable file or directory. I’d check creation succeeded before writing and restrict cleanup to resources the job actually owns. For a report containing customer data I’d also set a retention limit and avoid exposing it as a public CI artifact.
+
+**Follow-up — Does changing umask fix an existing report?**
+
+No. The mask affects creation. Existing permissions need separate review.
+
+*P0 · References:* Documentation-based · [Bash · umask](https://man7.org/linux/man-pages/man1/bash.1.html) · [mktemp(1)](https://man7.org/linux/man-pages/man1/mktemp.1.html)
+
+<a name="b114"></a>
+### 58. How would you check a configuration file before a release?
+
+**Interview answer**
+
+I’d check the expected path, use `[[ -f $config && -r $config ]]` for an ordinary readable file and add a nonempty check if an empty config is invalid. Those are helpful diagnostics. I’d still handle failure when the application opens it and validate the content with the actual parser. A nonempty file can hold an error page or stale data.
+
+**Follow-up — What about symlinks?**
+
+Most file tests follow the target. Use `-L` to test the link itself.
+
+*P0 · References:* Documentation-based · [Bash · conditional expressions](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+**Intermediate**
+
+<a name="b206"></a>
+### 59. How do you stop two scheduled jobs from overlapping?
+
+**Interview answer**
+
+For a single host I’d use a lock held for the full critical section. With flock I can choose a bounded wait or a nonblocking attempt and report contention separately. I’d also make the operation repeatable in case the first run finishes only part of its work.
+
+For a backup I’d record whether a run succeeded, failed or skipped because another copy was active. I’d alert if repeated skips threaten the recovery objective.
+
+**Follow-up — Is a local lock enough for replicas on different machines?**
+
+No. Use a coordinated lease or a scheduler with the required scope.
+
+*P1 · References:* Documentation-based · [flock(1)](https://man7.org/linux/man-pages/man1/flock.1.html) · [crontab(5)](https://man7.org/linux/man-pages/man5/crontab.5.html)
+
+<a name="b222"></a>
+### 60. How do you publish a generated report without exposing a half-written file?
+
+**Interview answer**
+
+I’d create a private temporary file in the destination directory, check the writer’s status, validate the content and permissions, then rename it over the target on the same filesystem. Readers opening the name see a complete version. I’d retain a known-good copy and clean up the candidate on failure. For crash durability I’d require stronger storage guarantees.
+
+**Follow-up — Why avoid a generic temporary directory for the last move?**
+
+A cross-filesystem move can turn into a copy and removal.
+
+*P1 · References:* Documentation-based · [mktemp(1)](https://man7.org/linux/man-pages/man1/mktemp.1.html) · [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) · [rename(2)](https://man7.org/linux/man-pages/man2/rename.2.html)
+
+<a name="b230"></a>
+### 61. What checks would you require before merging a Bash deployment change?
+
+**Interview answer**
+
+I’d parse it with the intended shell, run ShellCheck in the right dialect and test the observable contract in isolation. My fixtures would include a valid run, no input, unusual names, a failed dependency and a failed output write. I’d verify side effects as well as exit status. A test job should have no production credentials or live deployment target.
+
+**Follow-up — What does bash -n miss?**
+
+Runtime command lookup, data-dependent failures and most side effects need actual tests.
+
+*P1 · References:* Documentation-based · [ShellCheck](https://github.com/koalaman/shellcheck) · [Bash 5.2 on Debian](https://manpages.debian.org/bookworm/bash/bash.1.en.html) · [Bats tests](https://bats-core.readthedocs.io/en/stable/writing-tests.html)
+
+**Advanced**
+
+<a name="b302"></a>
+### 62. How would you make cleanup safe after a failed script?
+
+**Interview answer**
+
+I’d create a private temporary resource, verify creation and register cleanup for the exact resource I own. I’d preserve the original exit status so a cleanup error cannot disguise the main failure. I’d make cleanup safe to repeat and handle termination deliberately.
+
+For a report export, the previous good report stays visible until a complete replacement is validated. A failed run leaves the prior output intact and records any cleanup problem.
+
+**Follow-up — Will an EXIT trap always run?**
+
+No. A forced kill or machine failure can prevent cleanup. Plan stale-resource recovery.
+
+*P1 · References:* Documentation-based · [Bash · trap](https://man7.org/linux/man-pages/man1/bash.1.html) · [mktemp(1)](https://man7.org/linux/man-pages/man1/mktemp.1.html) · [SC2064](https://www.shellcheck.net/wiki/SC2064)
+
+<a name="b313"></a>
+### 63. A wrapper exited. How could a child keep its lock alive?
+
+**Interview answer**
+
+A lock taken through flock can remain associated with the same open file description inherited by descendants. A background helper that keeps that descriptor can extend the lock beyond the intended critical section. I’d inspect the descriptor lifetime and decide whether the helper belongs inside the protected work. I’d close the inherited copy only for helpers that must operate outside it.
+
+**Follow-up — Why not unlink the lock path?**
+
+A replacement path can refer to another inode and admit a second writer.
+
+*P2 · References:* Documentation-based · [flock(1)](https://man7.org/linux/man-pages/man1/flock.1.html) · [flock(2)](https://man7.org/linux/man-pages/man2/flock.2.html) · [Bash · file descriptors](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b319"></a>
+### 64. Why is a successful path check insufficient before a sensitive file operation?
+
+**Interview answer**
+
+The object named by a path can change after I check it. A shared writable directory introduces a race even if my variable is perfectly quoted. I’d prefer private directories with trusted ownership, controlled temporary creation and operations tied to an already opened object. For adversarial path handling I’d switch to a helper with appropriate filesystem APIs instead of chaining shell tests.
+
+**Follow-up — Does resolving a symlink once close the race?**
+
+No. Another lookup can observe changed directory entries.
+
+*P2 · References:* Documentation-based · [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) · [rename(2)](https://man7.org/linux/man-pages/man2/rename.2.html) · [stat(1)](https://man7.org/linux/man-pages/man1/stat.1.html)
+
+<a name="b321"></a>
+### 65. How would you test a destructive wrapper without giving it a real target?
+
+**Interview answer**
+
+I’d isolate it in a temporary directory with no production credentials or network dependency. I’d substitute an approved fake executable that records exact argument boundaries and returns controlled statuses. In Bats I’d use run and assert status, output and recorded calls separately. I’d prove invalid input never reaches the fake and failed work never produces a success marker.
+
+**Follow-up — What if the script uses an absolute production path?**
+
+PATH substitution cannot intercept it. Refactor the dependency boundary or use an isolated image.
+
+*P1 · References:* Documentation-based · [Bats tests](https://bats-core.readthedocs.io/en/stable/writing-tests.html) · [ShellCheck](https://github.com/koalaman/shellcheck) · [Bash · command -v](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="topic-7"></a>
+## 7. Background jobs, concurrency, deadlines and retry
+
+**Basic**
+
+<a name="b106"></a>
+### 66. What does $! tell you after starting a background job?
+
+**Interview answer**
+
+In Bash it gives the PID associated with the most recently backgrounded job. I save it immediately because another launch can replace it. Starting successfully tells me very little about whether the work completed.
+
+For two independent package checks, I’d save each PID, wait for each explicitly and report the status for each package. That keeps a failed background check from being hidden by a successful foreground step.
+
+**Follow-up — Is $? the same value?**
+
+No. It records the most recent foreground pipeline status.
+
+*P0 · References:* Adapted report · [Bash · positional parameters](https://man7.org/linux/man-pages/man1/bash.1.html) · [E5](../research/INTERVIEW-EXPERIENCES.md#e5)
+
+**Intermediate**
+
+<a name="b220"></a>
+### 67. How do you implement a deadline without calling every failure a timeout?
+
+**Interview answer**
+
+For a bounded external check I’d use GNU timeout with a documented limit and capture its status immediately. A normal deadline expiry commonly returns 124. I’d also record elapsed time and whether the wrapper could launch the program. I’d keep a separate budget for the entire job, including cleanup, and preserve evidence if work could still be running elsewhere.
+
+**Follow-up — Does a timeout undo work already submitted?**
+
+No. Query the destination before retrying any change.
+
+*P0 · References:* Documentation-based · [timeout(1)](https://man7.org/linux/man-pages/man1/timeout.1.html) · [Bash · exit status](https://man7.org/linux/man-pages/man1/bash.1.html) · [signal(7)](https://man7.org/linux/man-pages/man7/signal.7.html)
+
+<a name="b221"></a>
+### 68. What makes a retry loop safe enough for deployment automation?
+
+**Interview answer**
+
+I’d classify failures, cap attempts and total time, and back off with jitter to avoid synchronized retries. For an operation that creates a resource I need an idempotency key or a way to confirm the previous result. A lost response can mean the operation already succeeded. Invalid input or an authorization error generally deserves immediate action instead of another attempt.
+
+**Follow-up — What would you log?**
+
+The operation ID, attempt, elapsed time and sanitized error class, without tokens or sensitive payloads.
+
+*P1 · References:* Documentation-based · [Bash · until](https://man7.org/linux/man-pages/man1/bash.1.html) · [sleep(1)](https://man7.org/linux/man-pages/man1/sleep.1.html) · [HTTP idempotence](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)
+
+**Advanced**
+
+<a name="b303"></a>
+### 69. How would you run checks concurrently without losing failures?
+
+**Interview answer**
+
+I’d bound concurrency to protect the dependency, set deadlines and keep a mapping from each background PID to its target. I’d collect individual statuses with wait and handle timeout separately. I’d also account for cancellation so work does not continue after a job is abandoned.
+
+For a set of approved health checks I’d report per-target failures and an overall status. I’d retry only transient, safe requests with a cap and delay.
+
+**Follow-up — Why not a bare wait?**
+
+In Bash a no-argument wait can return zero after all jobs complete, hiding individual failures.
+
+*P1 · References:* Original on a reported topic · [Bash · wait](https://man7.org/linux/man-pages/man1/bash.1.html) · [timeout(1)](https://man7.org/linux/man-pages/man1/timeout.1.html) · [E2](../research/INTERVIEW-EXPERIENCES.md#e2)
+
+<a name="b309"></a>
+### 70. How do you prove that a process substitution finished successfully?
+
+**Interview answer**
+
+The consumer’s status describes its own work. It can happily read partial output from a producer that later fails. For a release manifest I’d first generate a private staged file and check the producer status, then validate and consume it. If streaming is essential I’d explicitly track the producer, close unused descriptors and wait for it before accepting results.
+
+**Follow-up — Does pipefail cover the producer in a process substitution?**
+
+No. It is separate from the foreground pipeline’s list of stages.
+
+*P1 · References:* Documentation-based · [Bash · process substitution](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b310"></a>
+### 71. When would you use a Bash coprocess, and when would you avoid one?
+
+**Interview answer**
+
+A coprocess gives the shell an asynchronous command with input and output descriptors. It can be useful for a small line-based exchange with a trusted tool. I’d define framing, flush behavior, cancellation and when each end closes. If both sides write more than their peer reads, buffering can stall both. For a complex protocol I’d use a language with stronger I/O abstractions.
+
+**Follow-up — Why save its PID promptly?**
+
+I need a stable handle for waiting even if the coprocess finishes and Bash unsets its variables.
+
+*P2 · References:* Documentation-based · [Bash · coproc](https://man7.org/linux/man-pages/man1/bash.1.html) · [pipe(7)](https://man7.org/linux/man-pages/man7/pipe.7.html)
+
+<a name="b311"></a>
+### 72. How would you build a bounded worker pool on a Bash 5.2 runner?
+
+**Interview answer**
+
+I’d maintain a map of owned PIDs to task IDs, launch only up to a fixed limit, then use `wait -n -p finished` with the relevant children to free a slot. I’d handle nonzero status explicitly and check that a completion ID was assigned before reading it. Finally I’d drain the remaining workers and fail the job if required work failed.
+
+**Follow-up — What if an older runner lacks that wait option?**
+
+Require a compatible version or wait on recorded PIDs individually and accept less efficient scheduling.
+
+*P1 · References:* Documentation-based · [Bash · wait -n](https://man7.org/linux/man-pages/man1/bash.1.html) · [Bash 5.2 on Debian](https://manpages.debian.org/bookworm/bash/bash.1.en.html)
+
+<a name="b312"></a>
+### 73. How would you handle cancellation while waiting for several child processes?
+
+**Interview answer**
+
+I’d stop launching new work, mark cancellation, request orderly termination of only the children I own, then collect their statuses within a deadline. A trapped signal can interrupt the wait builtin before a child has exited. I’d keep cancellation distinct from a failed task. If descendants can detach I’d rely on supervisor-level containment and reconcile external work separately.
+
+**Follow-up — Why avoid signalling the entire process group blindly?**
+
+It may include the invoking shell or unrelated jobs sharing that group.
+
+*P2 · References:* Documentation-based · [Bash · signals](https://man7.org/linux/man-pages/man1/bash.1.html) · [signal(7)](https://man7.org/linux/man-pages/man7/signal.7.html)
+
+<a name="b322"></a>
+### 74. How would you allocate time across a deployment pipeline that has a strict deadline?
+
+**Interview answer**
+
+I’d reserve time for cancellation and verification, then give each call a limit within the remaining overall budget. A timeout per attempt can still exceed the service window once queuing and retries are included. I’d use an outer runner deadline as a final guard, record the last acknowledged action and check the destination before deciding whether a timed-out change is safe to repeat.
+
+**Follow-up — Should a cancellation look like a normal transient failure?**
+
+No. It needs separate reporting and must stop automatic retries.
+
+*P2 · References:* Documentation-based · [Bash · SECONDS](https://man7.org/linux/man-pages/man1/bash.1.html) · [timeout(1)](https://man7.org/linux/man-pages/man1/timeout.1.html) · [Jenkins timeout](https://www.jenkins.io/doc/pipeline/steps/workflow-basic-steps/) · [HTTP idempotence](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)
+
+<a name="topic-8"></a>
+## 8. Health checks and release gates
+
+**Intermediate**
+
+<a name="b223"></a>
+### 75. How would you check a JSON response in a release gate?
+
+**Interview answer**
+
+I’d use a JSON parser. For one expected response I might use `jq -e '.ready == true'` so false readiness gives a failing status. I’d handle transport errors, malformed JSON, absent fields and a valid negative response separately. If the endpoint can return multiple documents I’d enforce cardinality too. A text match can succeed inside a message or unrelated field.
+
+**Follow-up — How do you inject a plain string into a jq filter?**
+
+Use --arg and refer to the resulting jq variable instead of assembling filter code.
+
+*P0 · References:* Documentation-based · [jq 1.7](https://jqlang.org/manual/v1.7/) · [Bash · exit status](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b224"></a>
+### 76. What does a successful curl exit tell a health-check script?
+
+**Interview answer**
+
+By default a completed HTTP exchange can produce exit zero even for a server error. I’d set connection and total timeouts, record the response code and validate the response contract. For supported curl versions --fail-with-body helps surface HTTP errors while retaining diagnostic content, which I’d keep private. A successful HTTP status still needs a semantic check.
+
+**Follow-up — Can a redirect count as success?**
+
+Only if the health contract permits that exact behavior. A login redirect is often a failed check.
+
+*P0 · References:* Documentation-based · [curl](https://curl.se/docs/manpage.html) · [timeout(1)](https://man7.org/linux/man-pages/man1/timeout.1.html)
+
+<a name="b226"></a>
+### 77. How would you write a reliable disk-usage alert for one path?
+
+**Interview answer**
+
+I’d identify the actual write path and query that filesystem with a predictable format such as GNU `df --output=pcent /srv/data`. I’d pin the locale, check df succeeded and validate the numeric result before comparing it. I’d treat a missing mount or malformed response as unknown. I’d monitor inodes separately because block space is only one failure dimension.
+
+**Follow-up — Why avoid parsing df -h as a number?**
+
+Human-readable sizes use varying units and rounding. I want a stable numeric field.
+
+*P1 · References:* Documentation-based · [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) · [env(1)](https://man7.org/linux/man-pages/man1/env.1.html)
+
+<a name="b227"></a>
+### 78. How would you build a small host-health report in Bash?
+
+**Interview answer**
+
+I’d timestamp the sample, use available memory rather than just free bytes and measure CPU over an interval. For large processes I’d request explicit columns such as `ps -eo pid=,rss=,comm=`, label RSS in KiB and filter numerically. I’d report missing metrics as unknown. A container’s resource budget may differ from the host view.
+
+**Follow-up — How would you filter at 512 MiB?**
+
+Compare the RSS column against 524288 KiB. Shared pages make summed RSS an imperfect total.
+
+*P1 · References:* Original on a reported topic · [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) · [free(1)](https://man7.org/linux/man-pages/man1/free.1.html) · [vmstat(8)](https://man7.org/linux/man-pages/man8/vmstat.8.html) · [E22](../research/INTERVIEW-EXPERIENCES.md#e22) · [E26](../research/INTERVIEW-EXPERIENCES.md#e26)
+
+<a name="topic-9"></a>
+## 9. CI integration, security and provenance
+
+**Advanced**
+
+<a name="b307"></a>
+### 79. How would you design error diagnostics without printing sensitive commands?
+
+**Interview answer**
+
+I’d log the job ID, phase, status and a safe source location. An ERR trap with errtrace can help inside functions and subshells, but conditional exceptions still apply. I’d capture the status before the logger runs and avoid recording expanded command strings, arguments or full environments. Explicit reporting at the deployment boundary still matters when an expected error bypasses the trap.
+
+**Follow-up — Why might I see two reports?**
+
+A failure can propagate through several monitored contexts. Correlate them by run and phase.
+
+*P2 · References:* Documentation-based · [Bash · trap](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b314"></a>
+### 80. How would you prevent user-controlled CI metadata from becoming shell code?
+
+**Interview answer**
+
+I’d keep the script source constant and pass untrusted metadata as data, for example through an intermediate environment variable referenced with proper quoting. I’d validate target names and use an argument array for optional values. I’d avoid eval and direct expression insertion into a run block. The tool receiving the value still needs its own validation and option handling.
+
+**Follow-up — Is quoting enough for a user-selected deployment target?**
+
+It preserves the argument. Authorization and an allowlist still determine whether the target is permitted.
+
+*P1 · References:* Documentation-based · [Bash · eval](https://man7.org/linux/man-pages/man1/bash.1.html) · [GitHub script injection](https://docs.github.com/en/actions/concepts/security/script-injections)
+
+<a name="b315"></a>
+### 81. Where can credentials leak in a Jenkins Pipeline even if masking is enabled?
+
+**Interview answer**
+
+A secret can be expanded by Groovy before the shell runs, passed as a command argument, exposed in xtrace or left in workspace artifacts. I’d scope credentials narrowly, use trusted agents and a literal Pipeline script string, and prefer a tool interface that avoids secrets on the command line. Masking is a best-effort layer. I’d test with synthetic markers.
+
+**Follow-up — Why care about the agent’s other jobs?**
+
+Concurrent processes with sufficient access may read environment or workspace data.
+
+*P1 · References:* Documentation-based · [Jenkins credentials](https://www.jenkins.io/doc/pipeline/steps/credentials-binding/) · [Jenkins Pipeline](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/) · [Bash · set -x](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b316"></a>
+### 82. How do you make the same script behave consistently in Jenkins and GitHub Actions?
+
+**Interview answer**
+
+I’d define which Bash version and flags are required, invoke the checked-in script consistently and make status handling explicit. Jenkins sh can use the agent’s default shell and flags. GitHub Actions distinguishes an unspecified shell from an explicit bash shell on Linux. I’d test an early pipeline failure on both and inspect how each wrapper treats the exit code.
+
+**Follow-up — What about returnStatus in Jenkins?**
+
+It makes the result available as a value. The caller must decide whether that value blocks progression.
+
+*P1 · References:* Documentation-based · [GitHub Actions shell](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax) · [Jenkins sh](https://www.jenkins.io/doc/pipeline/steps/workflow-durable-task-step/) · [Bash · errexit](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b320"></a>
+### 83. How would you pass multiline structured output between CI steps reliably?
+
+**Interview answer**
+
+I’d choose an interface that preserves the data boundary. For a small typed result I’d serialize compact JSON and validate it before publishing. GitHub Actions supports multiline values in environment files, but an arbitrary payload can contain a chosen delimiter. For unconstrained or large content I’d use a protected file and pass its location or artifact identity separately.
+
+**Follow-up — Is an output variable a safe secret store?**
+
+No. I’d keep sensitive material within the approved credential mechanism.
+
+*P2 · References:* Documentation-based · [jq 1.7](https://jqlang.org/manual/v1.7/) · [GitHub workflow commands](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-commands) · [Bash · printf](https://man7.org/linux/man-pages/man1/bash.1.html)
+
+<a name="b324"></a>
+### 84. How would you ensure the artifact you deploy is exactly what passed CI?
+
+**Interview answer**
 
 I’d bind the immutable artifact identity and expected digest to a trusted build record, fetch that version into a private directory and compare the bytes before activation. A checksum stored beside an untrusted download cannot establish its origin. I’d record the promoted digest and compare it with the running version. Mutable names such as latest are inadequate for that decision.
 
@@ -1650,17 +1223,12 @@ I’d bind the immutable artifact identity and expected digest to a trusted buil
 
 Keep the target pinned to the approved identifier and refuse a mismatch.
 
-Documentation-based · [sha256sum(1)](https://man7.org/linux/man-pages/man1/sha256sum.1.html) · [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) · [rename(2)](https://man7.org/linux/man-pages/man2/rename.2.html)
+*P1 · References:* Documentation-based · [sha256sum(1)](https://man7.org/linux/man-pages/man1/sha256sum.1.html) · [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) · [rename(2)](https://man7.org/linux/man-pages/man2/rename.2.html)
 
-</details>
+<a name="b325"></a>
+### 85. When should a Bash automation project move to another language?
 
-[Advanced ↑](#advanced)
-
-## B325
-
-**When should a Bash automation project move to another language?**
-
-<details><summary>P1 · Spoken answer and follow-up</summary>
+**Interview answer**
 
 I’d keep Bash for short orchestration where external tools already perform the hard work and the failure paths stay easy to test. I’d move complex parsing, durable state, coordinated concurrency or complicated retries into a language with typed data and suitable libraries. I’d preserve the CLI contract and existing failure fixtures so the migration can be compared on real requirements.
 
@@ -1668,11 +1236,7 @@ I’d keep Bash for short orchestration where external tools already perform the
 
 Extract the most error-prone parser or state transition first and compare both implementations on sanitized fixtures.
 
-Documentation-based · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) · [jq 1.7](https://jqlang.org/manual/v1.7/) · [Bats tests](https://bats-core.readthedocs.io/en/stable/writing-tests.html)
-
-</details>
-
-[Advanced ↑](#advanced)
+*P1 · References:* Documentation-based · [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) · [jq 1.7](https://jqlang.org/manual/v1.7/) · [Bats tests](https://bats-core.readthedocs.io/en/stable/writing-tests.html)
 
 ## Quick revision
 

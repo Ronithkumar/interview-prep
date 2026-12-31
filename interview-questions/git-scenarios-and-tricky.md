@@ -1,28 +1,181 @@
 # Git and GitHub · Scenarios and tricky questions
 
-[Home](../README.md) · [Concepts](../interview-questions/git-concepts.md) · [Scenarios and tricky](../interview-questions/git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md) · [Speaking guide](../SPEAKING.md)
+[Home](../README.md) · [Concepts](../interview-questions/git-concepts.md) · [Debug](../cheatsheets/git.md) · [Speaking guide](../SPEAKING.md)
 
-[Scenarios](#scenarios) · [Tricky](#tricky) · [Labs](#labs)
 
-Give the impact, your first check, a competing explanation and a recovery test before revealing the answer. [Risk labels](../cheatsheets/README.md#risk-labels)
+Give the impact, your first check, a competing explanation and a recovery test before reading the answer. [Risk labels](../cheatsheets/README.md#risk-labels)
 
-## Scenarios
+## Topic guide
 
-- [G401 · Two branches conflict in deployment configuration. How do you resolve it?](#g401)
-- [G402 · Your push was rejected. How do you avoid losing someone else’s work?](#g402)
-- [G403 · You switched away from a detached commit. Is the work gone?](#g403)
-- [G404 · A merged release broke production. How do you undo it?](#g404)
-- [G405 · A credential was committed and pushed. Is deleting the file enough?](#g405)
-- [G406 · A change from Windows marks every line modified. What would you do?](#g406)
-- [G407 · CI builds the wrong version from a tag. What evidence do you collect?](#g407)
+<a name="scenarios"></a><a name="tricky"></a>
+Each topic starts with **Scenarios** and then **Tricky questions**, where available. For practice, cover the answer and speak first. [Practice labs](#labs)
 
-## G401
+- [1. Working copy, history and recovery](#topic-1) · 5 questions · [Scenarios](#g403) / [Tricky](#g502)
+- [2. Collaborative integration and push safety](#topic-2) · 4 questions · [Scenarios](#g401) / [Tricky](#g501)
+- [3. Release provenance and secret exposure](#topic-3) · 3 questions · [Scenarios](#g405) / [Tricky](#g503)
 
-**Two branches conflict in deployment configuration. How do you resolve it?**
+<a name="topic-1"></a>
+## 1. Working copy, history and recovery
 
-<details><summary>Answer and follow-up</summary>
+**Scenarios**
 
-P0 · Original scenario · [G5](https://git-scm.com/docs/git-merge) · [G6](https://git-scm.com/docs/git-rebase) · [G30](https://git-scm.com/docs/git-ls-files) · [G3](https://git-scm.com/docs/git-diff)
+<a name="g403"></a>
+### 1. You switched away from a detached commit. Is the work gone?
+
+**Situation and task**
+
+I’d stop cleanup operations and determine whether the work was committed. My first priority is to give the correct object a durable name while it still exists.
+
+**Action**
+
+I’d find the candidate in the local reflog and inspect its actual ID and diff. HEAD may now be unrelated. A reflog cannot promise recovery of ordinary unstaged edits. I’d create a new uniquely named recovery branch at the verified commit, then review it separately before any integration.
+
+**Result to verify**
+
+I’d verify the recovery branch points to the expected commit and contains the intended files and tests.
+
+**Rollback boundary**
+
+**Follow-up — When would you back out?**
+
+If the candidate is wrong I’d leave existing branches unchanged and inspect another entry. I’d keep the recovery references until validation is complete.
+
+**Prevent recurrence**
+
+Create named branches before exploratory edits and share durable work through approved remotes.
+
+**Checks behind the answer**
+
+**R**
+
+```bash
+git reflog -n 20 --date=iso
+git log --all --oneline -n 20
+git show --stat HEAD
+```
+
+[Open the incident card](../cheatsheets/git.md#case-g403)
+
+*References:* P0 · Original scenario · [G10](https://git-scm.com/docs/git-reflog) · [G22](https://git-scm.com/docs/git-switch) · [G29](https://git-scm.com/docs/git-branch)
+
+<a name="g404"></a>
+### 2. A merged release broke production. How do you undo it?
+
+**Situation and task**
+
+I’d identify the deployed artifact, scope of impact, migration compatibility and last healthy release. I’d separate immediate service recovery from correcting repository history.
+
+**Action**
+
+I’d inspect the actual release commit and its parents. A true merge needs a deliberate mainline selection. A squash merge is usually a single-parent commit. A source revert cannot reverse external writes. If compatible I’d shift to a known-good artifact, then prepare a reviewed revert on a separate branch and test it against current data.
+
+**Result to verify**
+
+I’d verify the deployed digest, critical transactions, latency and data consistency, then check the correction reached the release branch.
+
+**Rollback boundary**
+
+**Follow-up — When would you back out?**
+
+If the old build cannot read the new schema I’d stop the rollback, isolate risky writes and coordinate a forward fix with the data owner.
+
+**Prevent recurrence**
+
+Use backward-compatible migrations, recorded artifact provenance and rehearsed recovery procedures.
+
+**Checks behind the answer**
+
+**R**
+
+```bash
+git log --first-parent --oneline -n 15
+git show --no-patch --format='%H %P' HEAD
+git diff --stat HEAD^1 HEAD
+```
+
+[Open the incident card](../cheatsheets/git.md#case-g404)
+
+*References:* P0 · Original scenario · [G8](https://git-scm.com/docs/git-revert) · [G5](https://git-scm.com/docs/git-merge) · [G31](https://git-scm.com/docs/gitrevisions)
+
+<a name="g406"></a>
+### 3. A change from Windows marks every line modified. What would you do?
+
+**Situation and task**
+
+I’d pause the review and distinguish intended edits from line-ending conversion or file-mode changes. I’d preserve the working copy before normalization.
+
+**Action**
+
+If the index is LF and the working tree is CRLF, I’d check attributes and checkout settings. Ignoring end-of-line whitespace is only a clue because it can conceal real edits. I’d agree on repository attributes, isolate normalization in a reviewed change and reapply the functional edit separately.
+
+**Result to verify**
+
+I’d verify a fresh checkout on supported platforms and run the script through the real CI interpreter.
+
+**Rollback boundary**
+
+**Follow-up — When would you back out?**
+
+If tools break I’d revert the isolated normalization change and recover the original edit from the saved copy.
+
+**Prevent recurrence**
+
+Enforce consistent endings for executable scripts and keep generated content out of unrelated reviews.
+
+**Checks behind the answer**
+
+**R**
+
+```bash
+git ls-files --eol -- job.sh
+git diff --stat
+git diff --ignore-space-at-eol -- job.sh
+git diff --summary
+```
+
+[Open the incident card](../cheatsheets/git.md#case-g406)
+
+*References:* P1 · Original scenario · [G20](https://git-scm.com/docs/gitattributes) · [G2](https://git-scm.com/docs/git-status) · [G3](https://git-scm.com/docs/git-diff)
+
+**Tricky questions**
+
+<a name="g502"></a>
+### 4. Can reflog recover everything after a hard reset?
+
+**Interview answer**
+
+No. Reflogs record local reference movements, so they can often help recover a previously committed tip that still exists. They do not record every edit in a working directory, and entries expire. Unreachable objects can eventually be pruned.
+
+I’d protect the repository from cleanup, inspect candidate commits and create a recovery reference first. For uncommitted data I’d also check editor history and authorized backups.
+
+**Follow-up — Would a teammate have my reflog?**
+
+Normally no. Their local references may independently contain a shared commit.
+
+*References:* P0 · Documentation-based · [G10](https://git-scm.com/docs/git-reflog) · [G7](https://git-scm.com/docs/git-reset)
+
+<a name="g504"></a>
+### 5. If I revert a merge, can I merge the same branch again to restore everything?
+
+**Interview answer**
+
+Usually that will not restore the reverted tree changes by itself. The original merge still belongs to the ancestry, even though a later commit reversed its effect. Git may therefore consider the previous commits already integrated.
+
+I’d inspect the history and decide whether to revert the revert or introduce a new corrected change. I’d test the intended final tree and later merges before release.
+
+**Follow-up — What if the branch gained new commits?**
+
+A later merge can bring in new changes while still omitting the previously reverted effects.
+
+*References:* P1 · Documentation-based · [G8](https://git-scm.com/docs/git-revert) · [G5](https://git-scm.com/docs/git-merge)
+
+<a name="topic-2"></a>
+## 2. Collaborative integration and push safety
+
+**Scenarios**
+
+<a name="g401"></a>
+### 6. Two branches conflict in deployment configuration. How do you resolve it?
 
 **Situation and task**
 
@@ -59,17 +212,10 @@ git diff --cached --check
 
 [Open the incident card](../cheatsheets/git.md#case-g401)
 
-</details>
+*References:* P0 · Original scenario · [G5](https://git-scm.com/docs/git-merge) · [G6](https://git-scm.com/docs/git-rebase) · [G30](https://git-scm.com/docs/git-ls-files) · [G3](https://git-scm.com/docs/git-diff)
 
-[Scenarios ↑](#scenarios)
-
-## G402
-
-**Your push was rejected. How do you avoid losing someone else’s work?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Original scenario · [G15](https://git-scm.com/docs/git-push) · [G13](https://git-scm.com/docs/git-fetch) · [G21](https://git-scm.com/docs/git-rev-list) · [G26](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
+<a name="g402"></a>
+### 7. Your push was rejected. How do you avoid losing someone else’s work?
 
 **Situation and task**
 
@@ -111,109 +257,47 @@ git fetch origin
 
 [Open the incident card](../cheatsheets/git.md#case-g402)
 
-</details>
+*References:* P0 · Original scenario · [G15](https://git-scm.com/docs/git-push) · [G13](https://git-scm.com/docs/git-fetch) · [G21](https://git-scm.com/docs/git-rev-list) · [G26](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
 
-[Scenarios ↑](#scenarios)
+**Tricky questions**
 
-## G403
+<a name="g501"></a>
+### 8. Why can ours and theirs look reversed during a rebase?
 
-**You switched away from a detached commit. Is the work gone?**
+**Interview answer**
 
-<details><summary>Answer and follow-up</summary>
+During an ordinary merge, ours generally represents the current branch. During a rebase, Git is replaying commits onto another history, so ours is the rebased result so far and theirs is the commit being replayed. I check the operation and inspect each side before resolving.
 
-P0 · Original scenario · [G10](https://git-scm.com/docs/git-reflog) · [G22](https://git-scm.com/docs/git-switch) · [G29](https://git-scm.com/docs/git-branch)
+For a port change on the upstream branch and a feature change to the same line, picking one full side could discard a valid requirement. I’d reconstruct and test the combined setting.
 
-**Situation and task**
+**Follow-up — Is stage 1 always present?**
 
-I’d stop cleanup operations and determine whether the work was committed. My first priority is to give the correct object a durable name while it still exists.
+No. An add/add conflict may lack a common file version.
 
-**Action**
+*References:* P0 · Documentation-based · [G6](https://git-scm.com/docs/git-rebase) · [G5](https://git-scm.com/docs/git-merge)
 
-I’d find the candidate in the local reflog and inspect its actual ID and diff. HEAD may now be unrelated. A reflog cannot promise recovery of ordinary unstaged edits. I’d create a new uniquely named recovery branch at the verified commit, then review it separately before any integration.
+<a name="g505"></a>
+### 9. Is origin/main always the current state of GitHub’s main branch?
 
-**Result to verify**
+**Interview answer**
 
-I’d verify the recovery branch points to the expected commit and contains the intended files and tests.
+No. It is a local remote-tracking reference reflecting what Git last learned under the fetch configuration. It can become stale immediately. I’d check which remote and upstream the branch actually uses, refresh the intended remote and compare again.
 
-**Rollback boundary**
+If two developers both fetched a minute ago, another push can still make their views outdated. The server’s acceptance rules matter at update time.
 
-**Follow-up — When would you back out?**
+**Follow-up — Does origin have a special identity?**
 
-If the candidate is wrong I’d leave existing branches unchanged and inspect another entry. I’d keep the recovery references until validation is complete.
+No. It is a conventional remote name and can point to different repositories across clones.
 
-**Prevent recurrence**
+*References:* P1 · Documentation-based · [G13](https://git-scm.com/docs/git-fetch) · [G39](https://git-scm.com/docs/git-remote) · [G29](https://git-scm.com/docs/git-branch)
 
-Create named branches before exploratory edits and share durable work through approved remotes.
+<a name="topic-3"></a>
+## 3. Release provenance and secret exposure
 
-**Checks behind the answer**
+**Scenarios**
 
-**R**
-
-```bash
-git reflog -n 20 --date=iso
-git log --all --oneline -n 20
-git show --stat HEAD
-```
-
-[Open the incident card](../cheatsheets/git.md#case-g403)
-
-</details>
-
-[Scenarios ↑](#scenarios)
-
-## G404
-
-**A merged release broke production. How do you undo it?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Original scenario · [G8](https://git-scm.com/docs/git-revert) · [G5](https://git-scm.com/docs/git-merge) · [G31](https://git-scm.com/docs/gitrevisions)
-
-**Situation and task**
-
-I’d identify the deployed artifact, scope of impact, migration compatibility and last healthy release. I’d separate immediate service recovery from correcting repository history.
-
-**Action**
-
-I’d inspect the actual release commit and its parents. A true merge needs a deliberate mainline selection. A squash merge is usually a single-parent commit. A source revert cannot reverse external writes. If compatible I’d shift to a known-good artifact, then prepare a reviewed revert on a separate branch and test it against current data.
-
-**Result to verify**
-
-I’d verify the deployed digest, critical transactions, latency and data consistency, then check the correction reached the release branch.
-
-**Rollback boundary**
-
-**Follow-up — When would you back out?**
-
-If the old build cannot read the new schema I’d stop the rollback, isolate risky writes and coordinate a forward fix with the data owner.
-
-**Prevent recurrence**
-
-Use backward-compatible migrations, recorded artifact provenance and rehearsed recovery procedures.
-
-**Checks behind the answer**
-
-**R**
-
-```bash
-git log --first-parent --oneline -n 15
-git show --no-patch --format='%H %P' HEAD
-git diff --stat HEAD^1 HEAD
-```
-
-[Open the incident card](../cheatsheets/git.md#case-g404)
-
-</details>
-
-[Scenarios ↑](#scenarios)
-
-## G405
-
-**A credential was committed and pushed. Is deleting the file enough?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Original scenario · [G25](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) · [X34](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
+<a name="g405"></a>
+### 10. A credential was committed and pushed. Is deleting the file enough?
 
 **Situation and task**
 
@@ -248,64 +332,10 @@ git ls-files -- config.env
 
 [Open the incident card](../cheatsheets/git.md#case-g405)
 
-</details>
+*References:* P0 · Original scenario · [G25](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) · [X34](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
 
-[Scenarios ↑](#scenarios)
-
-## G406
-
-**A change from Windows marks every line modified. What would you do?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Original scenario · [G20](https://git-scm.com/docs/gitattributes) · [G2](https://git-scm.com/docs/git-status) · [G3](https://git-scm.com/docs/git-diff)
-
-**Situation and task**
-
-I’d pause the review and distinguish intended edits from line-ending conversion or file-mode changes. I’d preserve the working copy before normalization.
-
-**Action**
-
-If the index is LF and the working tree is CRLF, I’d check attributes and checkout settings. Ignoring end-of-line whitespace is only a clue because it can conceal real edits. I’d agree on repository attributes, isolate normalization in a reviewed change and reapply the functional edit separately.
-
-**Result to verify**
-
-I’d verify a fresh checkout on supported platforms and run the script through the real CI interpreter.
-
-**Rollback boundary**
-
-**Follow-up — When would you back out?**
-
-If tools break I’d revert the isolated normalization change and recover the original edit from the saved copy.
-
-**Prevent recurrence**
-
-Enforce consistent endings for executable scripts and keep generated content out of unrelated reviews.
-
-**Checks behind the answer**
-
-**R**
-
-```bash
-git ls-files --eol -- job.sh
-git diff --stat
-git diff --ignore-space-at-eol -- job.sh
-git diff --summary
-```
-
-[Open the incident card](../cheatsheets/git.md#case-g406)
-
-</details>
-
-[Scenarios ↑](#scenarios)
-
-## G407
-
-**CI builds the wrong version from a tag. What evidence do you collect?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Original scenario · [G23](https://git-scm.com/docs/git-clone) · [G28](https://git-scm.com/docs/git-rev-parse) · [G34](https://git-scm.com/docs/git-ls-remote) · [G17](https://git-scm.com/docs/git-tag)
+<a name="g407"></a>
+### 11. CI builds the wrong version from a tag. What evidence do you collect?
 
 **Situation and task**
 
@@ -347,71 +377,14 @@ git ls-remote --tags origin refs/tags/v1.2.3 'refs/tags/v1.2.3^{}'
 
 [Open the incident card](../cheatsheets/git.md#case-g407)
 
-</details>
+*References:* P1 · Original scenario · [G23](https://git-scm.com/docs/git-clone) · [G28](https://git-scm.com/docs/git-rev-parse) · [G34](https://git-scm.com/docs/git-ls-remote) · [G17](https://git-scm.com/docs/git-tag)
 
-[Scenarios ↑](#scenarios)
+**Tricky questions**
 
-## Tricky
+<a name="g503"></a>
+### 12. Does a clean git status prove that a build is reproducible?
 
-- [G501 · Why can ours and theirs look reversed during a rebase?](#g501)
-- [G502 · Can reflog recover everything after a hard reset?](#g502)
-- [G503 · Does a clean git status prove that a build is reproducible?](#g503)
-- [G504 · If I revert a merge, can I merge the same branch again to restore everything?](#g504)
-- [G505 · Is origin/main always the current state of GitHub’s main branch?](#g505)
-
-## G501
-
-**Why can ours and theirs look reversed during a rebase?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Documentation-based · [G6](https://git-scm.com/docs/git-rebase) · [G5](https://git-scm.com/docs/git-merge)
-
-**Say it aloud**
-
-During an ordinary merge, ours generally represents the current branch. During a rebase, Git is replaying commits onto another history, so ours is the rebased result so far and theirs is the commit being replayed. I check the operation and inspect each side before resolving.
-
-For a port change on the upstream branch and a feature change to the same line, picking one full side could discard a valid requirement. I’d reconstruct and test the combined setting.
-
-**Follow-up — Is stage 1 always present?**
-
-No. An add/add conflict may lack a common file version.
-
-</details>
-
-[Tricky ↑](#tricky)
-
-## G502
-
-**Can reflog recover everything after a hard reset?**
-
-<details><summary>Answer and follow-up</summary>
-
-P0 · Documentation-based · [G10](https://git-scm.com/docs/git-reflog) · [G7](https://git-scm.com/docs/git-reset)
-
-**Say it aloud**
-
-No. Reflogs record local reference movements, so they can often help recover a previously committed tip that still exists. They do not record every edit in a working directory, and entries expire. Unreachable objects can eventually be pruned.
-
-I’d protect the repository from cleanup, inspect candidate commits and create a recovery reference first. For uncommitted data I’d also check editor history and authorized backups.
-
-**Follow-up — Would a teammate have my reflog?**
-
-Normally no. Their local references may independently contain a shared commit.
-
-</details>
-
-[Tricky ↑](#tricky)
-
-## G503
-
-**Does a clean git status prove that a build is reproducible?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G12](https://git-scm.com/docs/git-stash) · [G2](https://git-scm.com/docs/git-status)
-
-**Say it aloud**
+**Interview answer**
 
 No. It describes tracked changes and visible untracked files relative to local state. Ignored files, tool versions, environment variables and external dependencies can still differ. I’d compare the exact revision and build inputs in a clean isolated checkout.
 
@@ -421,53 +394,7 @@ If a local build reads an ignored configuration file absent from CI, git status 
 
 Commit, dependency locks, builder version, parameters and artifact digest.
 
-</details>
-
-[Tricky ↑](#tricky)
-
-## G504
-
-**If I revert a merge, can I merge the same branch again to restore everything?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G8](https://git-scm.com/docs/git-revert) · [G5](https://git-scm.com/docs/git-merge)
-
-**Say it aloud**
-
-Usually that will not restore the reverted tree changes by itself. The original merge still belongs to the ancestry, even though a later commit reversed its effect. Git may therefore consider the previous commits already integrated.
-
-I’d inspect the history and decide whether to revert the revert or introduce a new corrected change. I’d test the intended final tree and later merges before release.
-
-**Follow-up — What if the branch gained new commits?**
-
-A later merge can bring in new changes while still omitting the previously reverted effects.
-
-</details>
-
-[Tricky ↑](#tricky)
-
-## G505
-
-**Is origin/main always the current state of GitHub’s main branch?**
-
-<details><summary>Answer and follow-up</summary>
-
-P1 · Documentation-based · [G13](https://git-scm.com/docs/git-fetch) · [G39](https://git-scm.com/docs/git-remote) · [G29](https://git-scm.com/docs/git-branch)
-
-**Say it aloud**
-
-No. It is a local remote-tracking reference reflecting what Git last learned under the fetch configuration. It can become stale immediately. I’d check which remote and upstream the branch actually uses, refresh the intended remote and compare again.
-
-If two developers both fetched a minute ago, another push can still make their views outdated. The server’s acceptance rules matter at update time.
-
-**Follow-up — Does origin have a special identity?**
-
-No. It is a conventional remote name and can point to different repositories across clones.
-
-</details>
-
-[Tricky ↑](#tricky)
+*References:* P1 · Documentation-based · [G12](https://git-scm.com/docs/git-stash) · [G2](https://git-scm.com/docs/git-status)
 
 ## Labs
 
