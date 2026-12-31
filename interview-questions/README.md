@@ -68,6 +68,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Log aggregation · 37** · [Read concepts](logging.md) · [Practice scenarios and tricky](logging-scenarios-and-tricky.md) · [Debug](../cheatsheets/logging.md)
 
+**SRE · 56** · [Read concepts](sre.md) · [Practice scenarios and tricky](sre-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -83,6 +85,5 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Availability and scalability](sre-availability.md)
 - [Incident management and RCA](sre-incidents.md)
 - [Backups and disaster recovery](sre-recovery.md)
-- [SRE](sre.md)
 - [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)

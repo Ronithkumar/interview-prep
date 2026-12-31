@@ -198,6 +198,12 @@
 
 3 learning topics · 2 incident areas · [2 labs](interview-questions/logging-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/logging.md#quick-revision).
 
+### 32. SRE · 56 questions
+
+[Read concepts](interview-questions/sre.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/sre-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/sre.md)
+
+4 learning topics · 2 incident areas · [4 labs](interview-questions/sre-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/sre.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -208,12 +214,13 @@
 
 - [Prometheus and Grafana](interview-questions/monitoring.md) · [OpenTelemetry](interview-questions/observability.md)
 - [DevSecOps](interview-questions/devsecops.md) · [Secrets and certificates](interview-questions/devsecops-secrets.md)
-- [SRE](interview-questions/sre.md) · [Incidents and RCA](interview-questions/sre-incidents.md) · [Recovery](interview-questions/sre-recovery.md) · [Availability](interview-questions/sre-availability.md)
+- [Incidents and RCA](interview-questions/sre-incidents.md) · [Recovery](interview-questions/sre-recovery.md) · [Availability](interview-questions/sre-availability.md)
 - [Databases](interview-questions/databases.md) · [Nginx](interview-questions/nginx.md) · [FinOps](interview-questions/cloud-cost.md) · [Python](interview-questions/python.md)
 - [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [SRE](cheatsheets/sre.md)
 - [Log aggregation](cheatsheets/logging.md)
 - [AWS delivery services](cheatsheets/aws-delivery.md)
 - [Grafana](cheatsheets/grafana.md)

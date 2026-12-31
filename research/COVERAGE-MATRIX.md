@@ -737,9 +737,24 @@ A renewal succeeds but clients report expiry. What next?
 
 ### 35. [SRE](../interview-questions/sre.md)
 
-Focused round · [Opening question](../interview-questions/sre.md#basic) · [Incident](../interview-questions/sre.md#scenario)
+Expanded · **56 primary questions** including 12 scenarios. [Operational runbooks](../cheatsheets/sre.md) · [4 labs](../interview-questions/sre-scenarios-and-tricky.md#labs).
 
-The service meets availability but users complain. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 17 |
+| Advanced | 7 |
+| Scenarios | 12 |
+| Tricky | 12 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| SRE purpose, service reliability and operating model | [Study](../interview-questions/sre.md#sr102) |
+| SLIs, SLOs and error-budget calculation | [Study](../interview-questions/sre.md#sr101) |
+| Golden signals, monitoring and alerts | [Study](../interview-questions/sre.md#sr106) |
+| Capacity, dependency health and release decisions | [Study](../interview-questions/sre.md#sr215) |
+
+[Technical audit](TECHNICAL-AUDIT.md#sre-expansion).
 
 ### 36. [Incident management and RCA](../interview-questions/sre-incidents.md)
 

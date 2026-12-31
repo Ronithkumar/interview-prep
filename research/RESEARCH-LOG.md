@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## SRE expansion · 2026-12-31
+
+24 unique official/primary documentation URLs verified during drafting (Google SRE Book and Workbook, Prometheus, DORA). Original X35 and X1 retained as SLO and DORA. All five public candidate reports opened; no gated reports or unsupported frequency claims.
+
+[References](../interview-questions/sre.md#references).
+
 ## Log aggregation expansion · 2026-12-31
 
 Twenty-one authoritative upstream destinations reviewed (20 direct successful HTTP retrievals and indexed web opening of OpenTelemetry troubleshooting). Grafana Loki docs explicitly confirm Promtail EOL March 2, 2026; Alloy or another supported client recommended. Original X31/X32 references retained. Existing [E1](INTERVIEW-EXPERIENCES.md#e1) gives broad ELK monitoring/logging interview topic context; additions independently authored.

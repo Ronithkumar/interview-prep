@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## SRE expansion
+
+Reviewed 2026-12-31 from main bdc28979b2361eea7ea92c26966c1afada3ac9f6. Preserved five prior prompts and legacy entry links. Added 51 primary prompts: 8 Basic, 17 Intermediate, 7 Advanced, 12 scenarios and 12 tricky.
+
+PASS: 56 unique IDs, complete groups, source key resolution, row schema; 12 bash syntax checks. PASS: event-budget boundaries, no-data and weighted aggregation (6); burn rates and time-based allowance (6); example multi-window alert (5); independent dependency model and toil arithmetic (2). Total 19 offline assertions. PromQL examples are illustrative and were not parsed or executed against a server. No production queries, load, alert modifications or deployments.
+
 ## Log aggregation expansion
 
 Reviewed 2026-12-31 from main 508285fd5bc70a8e97d4dc1164889dce8786d186. Preserved five prior prompts and legacy entry links. Added 32 primary prompts: 10 Basic, 9 Intermediate, 4 Advanced, 8 scenarios and 6 tricky.
