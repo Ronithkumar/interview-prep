@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · YAML and JSON expansion
+
+- Expanded the focused round to 32 primary questions: [20 concepts](interview-questions/build-tools-configuration.md) and [seven scenarios plus five tricky questions](interview-questions/build-tools-configuration-scenarios-and-tricky.md), with all five previous prompts retained.
+- Added [seven operational cards](cheatsheets/build-tools-configuration.md) and three synthetic parser/schema labs. Covered type resolution, duplicate keys, aliases, schema default annotations, safe parsing and target-aware validation.
+- Reviewed 12 primary references and ran PyYAML/jsonschema fixtures locally; no direct interview attribution or live target cluster testing.
+- Total: 877 primary prompts, 38 focused rounds remain queued.
+
 ## 2026-12-31 · Builds and artifacts expansion
 
 - Expanded the five-prompt round to 39 questions: [24 concepts](interview-questions/build-tools.md) and [nine scenarios plus six tricky questions](interview-questions/build-tools-scenarios-and-tricky.md).

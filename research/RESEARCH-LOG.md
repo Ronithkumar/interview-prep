@@ -10,6 +10,10 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## YAML and JSON expansion · 2026-12-31
+
+Reviewed 12 primary references: YAML 1.2.2 and legacy boolean resolution, RFC 8259 and RFC 7396, JSON Schema object and annotation docs, Python JSON, PyYAML and Kubernetes API/validation/secret guidance. Ten were retrieved directly and the two RFCs were opened through indexed web sources. No new candidate report of an exact scalar, schema or parser question was verified; these questions are therefore original documentation-based coverage, not attributed employer questions. [References](../interview-questions/build-tools-configuration.md#references).
+
 ## Builds and artifacts expansion · 2026-12-31
 
 Opened [E47](INTERVIEW-EXPERIENCES.md#e47), a candidate account from an adjacent SDET role covering Maven lifecycle. Reviewed the official Maven lifecycle, dependency management, POM, reactor, Surefire, Failsafe, repository settings and deployment documentation; npm CI and lockfile docs, Gradle dependency locking and cache docs, SLSA and CycloneDX. Retrieved 22 official source URLs successfully; excluded two unavailable initial links and replaced the Maven publishing source with the official Deploy Plugin page. [References](../interview-questions/build-tools.md#references).
