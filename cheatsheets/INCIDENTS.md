@@ -507,7 +507,25 @@
 - [A user reports API failure but EC2 CPU and checks are normal. How do you use AWS telemetry?](aws-observability.md#case-ao416)
 - [Monitoring shows normal aggregate across accounts, but one production account is silent. How do you check?](aws-observability.md#case-ao417)
 
-- [The build succeeds but deployment fails. What next?](../interview-questions/aws-delivery.md#scenario)
+### AWS delivery services incidents
+
+- [The build succeeds but deployment fails. What next?](aws-delivery.md#case-ad401)
+- [A push to GitHub does not start CodePipeline. How would you debug?](aws-delivery.md#case-ad402)
+- [A pipeline starts twice for the same commit. What do you check?](aws-delivery.md#case-ad403)
+- [CodeBuild fails before running your first build command. What next?](aws-delivery.md#case-ad404)
+- [CodeBuild fails at npm install after working previously. What do you inspect?](aws-delivery.md#case-ad405)
+- [CodeBuild cannot push a Docker image to ECR. How do you diagnose it?](aws-delivery.md#case-ad406)
+- [CodeBuild says artifact upload failed. What would you check?](aws-delivery.md#case-ad407)
+- [CodeDeploy reports no matching instances in a deployment group. What next?](aws-delivery.md#case-ad408)
+- [CodeDeploy agent is not responding on some EC2 instances. How do you debug?](aws-delivery.md#case-ad409)
+- [CodeDeploy fails on ApplicationStop even though the new code is fine. What do you check?](aws-delivery.md#case-ad410)
+- [A deployment hook fails after files were copied. How would you safely retry or rollback?](aws-delivery.md#case-ad411)
+- [ECS blue-green deployment fails to shift traffic. What next?](aws-delivery.md#case-ad412)
+- [Cross-account deployment gets S3 or KMS AccessDenied. How do you fix it?](aws-delivery.md#case-ad413)
+- [A regional deployment fails even though the same pipeline works in the primary Region. What do you check?](aws-delivery.md#case-ad414)
+- [Pipeline is stuck at a manual approval or disabled transition. What next?](aws-delivery.md#case-ad415)
+- [A new source fix was merged but retry still fails using old code. What do you do?](aws-delivery.md#case-ad416)
+- [A green pipeline released a version that breaks user requests. How do you recover?](aws-delivery.md#case-ad417)
 
 ## Infrastructure
 

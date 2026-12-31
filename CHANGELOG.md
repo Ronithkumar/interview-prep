@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS delivery services expansion
+
+- Expanded five focused prompts to 65 primary questions: [34 concepts](interview-questions/aws-delivery.md) and [17 scenarios plus 14 tricky questions](interview-questions/aws-delivery-scenarios-and-tricky.md).
+- Added [17 incident cards](cheatsheets/aws-delivery.md) and 4 labs. Retained the earlier prompts and legacy links.
+- Additive subject expansion: 34 conceptual questions, 17 original practice scenarios, 14 tricky questions, four offline labs. Preserve all original five questions/links; existing umbrella AWS cheatsheet remains intact.
+- Total: 2230 primary prompts; 15 focused rounds remain.
+
 ## 2026-12-31 · Grafana expansion
 
 - Expanded five focused prompts to 31 primary questions: [19 concepts](interview-questions/grafana.md) and [7 scenarios plus 5 tricky questions](interview-questions/grafana-scenarios-and-tricky.md).

@@ -186,6 +186,12 @@
 
 3 learning topics · 2 incident areas · [2 labs](interview-questions/grafana-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/grafana.md#quick-revision).
 
+### 30. AWS delivery services · 65 questions
+
+[Read concepts](interview-questions/aws-delivery.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-delivery-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-delivery.md)
+
+4 learning topics · 3 incident areas · [4 labs](interview-questions/aws-delivery-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-delivery.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -202,6 +208,7 @@
 
 ## Production cheatsheets
 
+- [AWS delivery services](cheatsheets/aws-delivery.md)
 - [Grafana](cheatsheets/grafana.md)
 - [AWS CloudWatch and CloudTrail](cheatsheets/aws-observability.md)
 - [Prometheus](cheatsheets/prometheus.md)

@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS delivery services expansion
+
+Reviewed 2026-12-31 from main 1f3f4cc374f362e8a38ae012460f4f9d21ebf3cc. Preserved five prior prompts and legacy entry links. Added 60 primary prompts: 8 Basic, 19 Intermediate, 7 Advanced, 17 scenarios and 14 tricky.
+
+PASS: unique IDs, complete topic groups, source key resolution and row schema (65); Bash syntax (17). PASS: EC2 archive root and hook path checks (3); ECS default provider artifact distinction (4); retry planning checks (6); failure boundary checks including post-deployment regression (5). Total 18 offline assertions. AWS CLI was unavailable; no AWS calls, hosts, real YAML parsing, deployment, billing or IAM tests were performed.
+
 ## Grafana expansion
 
 Reviewed 2026-12-31 from main 29aa4b9bb08e98cb341924408398fb8cac8d6030. Preserved five prior prompts and legacy entry links. Added 26 primary prompts: 8 Basic, 8 Intermediate, 3 Advanced, 7 scenarios and 5 tricky.

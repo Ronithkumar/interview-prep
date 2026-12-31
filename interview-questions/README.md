@@ -64,11 +64,12 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Grafana · 31** · [Read concepts](grafana.md) · [Practice scenarios and tricky](grafana-scenarios-and-tricky.md) · [Debug](../cheatsheets/grafana.md)
 
+**AWS delivery services · 65** · [Read concepts](aws-delivery.md) · [Practice scenarios and tricky](aws-delivery-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-delivery.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
 
-- [AWS delivery services](aws-delivery.md)
 - [FinOps](cloud-cost.md)
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)

@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [AWS delivery services](aws-delivery.md)
 - [Grafana](grafana.md)
 - [AWS CloudWatch and CloudTrail](aws-observability.md)
 - [Prometheus](prometheus.md)
@@ -73,6 +74,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [AWS delivery services](aws-delivery.md)
 - [Grafana](grafana.md)
 - [AWS CloudWatch and CloudTrail](aws-observability.md)
 - [Prometheus](prometheus.md)
