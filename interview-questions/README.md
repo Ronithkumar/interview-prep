@@ -18,6 +18,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Builds and artifacts · 39** · [Read concepts](build-tools.md) · [Practice scenarios and tricky](build-tools-scenarios-and-tricky.md) · [Debug](../cheatsheets/build-tools.md)
 
+**YAML and JSON · 32** · [Read concepts](build-tools-configuration.md) · [Practice scenarios and tricky](build-tools-configuration-scenarios-and-tricky.md) · [Debug](../cheatsheets/build-tools-configuration.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -34,7 +36,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [RDS](aws-rds.md)
 - [S3](aws-s3.md)
 - [VPC](aws-vpc.md)
-- [YAML and JSON](build-tools-configuration.md)
 - [CI/CD](cicd.md)
 - [FinOps](cloud-cost.md)
 - [Databases](databases.md)

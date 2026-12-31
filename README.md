@@ -48,9 +48,13 @@
 
 4 learning topics · 4 incident areas · [Three labs](interview-questions/build-tools-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/build-tools.md#quick-revision).
 
-## Delivery and cloud
+### 7. YAML and JSON · 32 questions
 
-- [YAML and JSON](interview-questions/build-tools-configuration.md)
+[Read concepts](interview-questions/build-tools-configuration.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/build-tools-configuration-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/build-tools-configuration.md)
+
+3 learning topics · 3 incident areas · [Three labs](interview-questions/build-tools-configuration-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/build-tools-configuration.md#quick-revision).
+
+## Delivery and cloud
 - [CI/CD](interview-questions/cicd.md) · [Jenkins](interview-questions/jenkins.md) · [GitHub Actions](interview-questions/github-actions.md)
 - [Docker](interview-questions/docker.md) · [Internals](interview-questions/docker-internals.md) · [Kubernetes](interview-questions/kubernetes.md) · [Helm](interview-questions/helm.md)
 - [AWS · 11 service rounds](interview-questions/aws.md) · [Terraform](interview-questions/terraform.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
@@ -65,6 +69,7 @@
 
 ## Production cheatsheets
 
+- [YAML and JSON](cheatsheets/build-tools-configuration.md)
 - [Builds and artifacts](cheatsheets/build-tools.md)
 - [DevOps and SDLC](cheatsheets/devops-fundamentals.md)
 - [Linux](cheatsheets/linux.md)

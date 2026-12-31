@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## YAML and JSON expansion
+
+Reviewed 2026-12-31 based on main c1e49b353ac69535b77aea3d5b0dcd3bdbe93c4f. Retained all five focused prompts, former filename and legacy section anchors. Added 27 original questions: resulting six Basic, eight Intermediate, six Advanced, seven scenarios and five tricky questions. Reviewed 12 primary references; no exact candidate question evidence was claimed.
+
+The synthetic fixture ran under PyYAML 6.0.3 and jsonschema 4.26.0. SafeLoader resolved plain yes to boolean true and 0012 to integer 10, while quoted 0012 remained a string. Literal/folded block scalars differed in newline structure. The sample strict loaders rejected duplicate keys and strict JSON rejected NaN. The Draft 2020-12 schema accepted an integer, rejected a string, null and an unexpected field and did not insert the optional default. The sample YAML loader intentionally assumes string-keyed configurations and does not implement denial-of-service mitigation or merge-key support. There were no real secrets, live cluster or external API calls in this fixture.
+
 ## Builds and artifacts expansion
 
 Reviewed 2026-12-31, starting from main 54f3d37003936a556dbb937b40dd777683059f46. Preserved the five original focused question prompts, former filename, and legacy section anchors with updated spoken answers. Added 34 new primary prompts, totaling eight Basic, nine Intermediate, seven Advanced, nine scenarios and six tricky questions.

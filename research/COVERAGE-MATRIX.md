@@ -178,9 +178,24 @@ Python ZIP and npm fixtures exercised locally; Maven and Gradle execution remain
 
 ### 7. [YAML and JSON](../interview-questions/build-tools-configuration.md)
 
-Focused round · [Opening question](../interview-questions/build-tools-configuration.md#basic) · [Incident](../interview-questions/build-tools-configuration.md#scenario)
+Expanded · **32 primary questions** including seven scenarios. [Operational runbooks](../cheatsheets/build-tools-configuration.md) · [Three labs](../interview-questions/build-tools-configuration-scenarios-and-tricky.md#labs).
 
-A feature flag changes after a parser upgrade. What do you check?
+| Study area | Questions |
+| --- | --- |
+| Basic | 6 |
+| Intermediate | 8 |
+| Advanced | 6 |
+| Scenarios | 7 |
+| Tricky | 5 |
+
+| Skill | Explain | Investigate |
+| --- | --- | --- |
+| Scalar resolution | [Parser schemas](../interview-questions/build-tools-configuration.md#yc302) | [Changed flag](../interview-questions/build-tools-configuration-scenarios-and-tricky.md#yc401) |
+| Duplicate keys | [Strict parser](../interview-questions/build-tools-configuration.md#yc206) | [Overwritten value](../interview-questions/build-tools-configuration-scenarios-and-tricky.md#yc403) |
+| Schema validation | [Validation levels](../interview-questions/build-tools-configuration.md#yc205) | [Wrong target type](../interview-questions/build-tools-configuration-scenarios-and-tricky.md#yc402) |
+| Manifest compatibility | [Server dry-run](../interview-questions/build-tools-configuration.md#yc306) | [Unknown target field](../interview-questions/build-tools-configuration-scenarios-and-tricky.md#yc405) |
+
+Local PyYAML and JSON Schema fixtures exercised; no live target API or admission validation. [Audit](TECHNICAL-AUDIT.md#yaml-and-json-expansion).
 
 ### 8. [CI/CD](../interview-questions/cicd.md)
 

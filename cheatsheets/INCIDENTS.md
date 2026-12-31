@@ -167,7 +167,15 @@
 - [The promoted binary digest differs from the tested binary digest. What next?](build-tools.md#case-bt408)
 - [A module passes locally but fails in a clean reactor build. What next?](build-tools.md#case-bt409)
 
-- [A feature flag changes after a parser upgrade. What do you check?](../interview-questions/build-tools-configuration.md#scenario)
+### Configuration parsing incidents
+
+- [A feature flag changes after a parser upgrade. What do you check?](build-tools-configuration.md#case-yc401)
+- [A valid YAML file is rejected by the API because a field is the wrong type. What next?](build-tools-configuration.md#case-yc402)
+- [A configuration has two identical-looking keys and the wrong value wins. How do you respond?](build-tools-configuration.md#case-yc403)
+- [A multi-line startup command behaves differently after a YAML edit. What next?](build-tools-configuration.md#case-yc404)
+- [A manifest validates locally but a different target rejects an unknown field. What do you do?](build-tools-configuration.md#case-yc405)
+- [The generated config accidentally includes a secret in a pipeline log. What action follows?](build-tools-configuration.md#case-yc406)
+- [A configuration update unexpectedly replaces an entire list. How do you investigate?](build-tools-configuration.md#case-yc407)
 
 - [Staging passed but production failed. Where do you start?](../interview-questions/cicd.md#scenario)
 
