@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Incident management and RCA](sre-incidents.md)
 - [Secrets and certificates](devsecops-secrets.md)
 - [OpenTelemetry](observability.md)
 - [DevSecOps](devsecops.md)
@@ -79,6 +80,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Incident management and RCA](sre-incidents.md)
 - [Secrets and certificates](devsecops-secrets.md)
 - [OpenTelemetry](observability.md)
 - [DevSecOps](devsecops.md)

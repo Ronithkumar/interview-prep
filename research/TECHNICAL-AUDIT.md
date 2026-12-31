@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Incident management and RCA expansion
+
+Reviewed 2026-12-31 from main 26daa236c409d193afcb7a55d15d83ffa345ce3f. Preserved five prior prompts and legacy entry links. Added 50 primary prompts: 8 Basic, 17 Intermediate, 6 Advanced, 12 scenarios and 12 tricky.
+
+PASS: 55 unique IDs, complete groups, source keys and row schema; 12 Bash syntax checks. PASS: synthetic timeline intervals (5), handoff checklist (4), closure criteria (6), corrective action checklist (3); 18 offline assertions. No production diagnosis, network, incident communications, rollback, recovery or security operations performed.
+
 ## Secrets and certificates expansion
 
 Reviewed 2026-12-31 from main 41e74b8e6e1f8f1dfb2260a01f8e3fb7a194975a. Preserved five prior prompts and legacy entry links. Added 40 primary prompts: 13 Basic, 12 Intermediate, 4 Advanced, 9 scenarios and 7 tricky.
