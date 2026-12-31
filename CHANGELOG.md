@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · CI/CD expansion
+
+- Expanded original five prompts to 49: [29 concepts](interview-questions/cicd.md), [12 scenarios and eight tricky questions](interview-questions/cicd-scenarios-and-tricky.md). Kept original chapter filename, prompts and legacy section links.
+- Added [12 operational cards](cheatsheets/cicd.md), four labs and synthetic release-gate assertions. Covers evidence handling, runner trust, pipeline design, canary and blue-green rollback, stale deployments and migration compatibility.
+- Reviewed 17 primary references and opened two candidate reports (one new). Local synthetic checks passed; no real release was performed.
+- Total: 921 primary prompts, 37 focused rounds remain queued.
+
 ## 2026-12-31 · YAML and JSON expansion
 
 - Expanded the focused round to 32 primary questions: [20 concepts](interview-questions/build-tools-configuration.md) and [seven scenarios plus five tricky questions](interview-questions/build-tools-configuration-scenarios-and-tricky.md), with all five previous prompts retained.

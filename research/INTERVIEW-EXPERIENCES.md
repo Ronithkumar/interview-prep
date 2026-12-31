@@ -289,3 +289,9 @@ First-person 2023 report describes DevOps purpose and why a declarative infrastr
 [GeeksforGeeks · JP Morgan SDET role, experienced](https://www.geeksforgeeks.org/interview-experiences/jp-morgan-interview-experience-sdet-role-for-experienced/)
 
 First-person report updated July 2021 describes a technical round with Maven lifecycle among other Java and testing subjects. This is an adjacent SDET role, not a DevOps candidate account. It motivates the lifecycle theme only; the questions and answers here are original.
+
+## E48
+
+[Glassdoor · Softobiz Technologies DevOps engineer interview](https://www.glassdoor.co.in/Interview/ow-would-you-design-a-CI-CD-pipeline-that-supports-blue-green-deployment-in-a-microservices-architecture-and-how-would-you-QTN_8076185.htm)
+
+Public anonymous candidate question/answer dated March 2025 discusses delivery design, blue-green traffic routing and rollback. The chapter's deployment trade-off questions and answers are independently written and do not assume rollback is always seamless.

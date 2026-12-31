@@ -54,8 +54,15 @@
 
 3 learning topics · 3 incident areas · [Three labs](interview-questions/build-tools-configuration-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/build-tools-configuration.md#quick-revision).
 
+### 8. CI/CD · 49 questions
+
+[Read concepts](interview-questions/cicd.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/cicd-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/cicd.md)
+
+3 learning topics · 3 incident areas · [Four labs](interview-questions/cicd-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/cicd.md#quick-revision).
+
 ## Delivery and cloud
-- [CI/CD](interview-questions/cicd.md) · [Jenkins](interview-questions/jenkins.md) · [GitHub Actions](interview-questions/github-actions.md)
+
+- [Jenkins](interview-questions/jenkins.md) · [GitHub Actions](interview-questions/github-actions.md)
 - [Docker](interview-questions/docker.md) · [Internals](interview-questions/docker-internals.md) · [Kubernetes](interview-questions/kubernetes.md) · [Helm](interview-questions/helm.md)
 - [AWS · 11 service rounds](interview-questions/aws.md) · [Terraform](interview-questions/terraform.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
 
@@ -69,6 +76,7 @@
 
 ## Production cheatsheets
 
+- [CI/CD](cheatsheets/cicd.md)
 - [YAML and JSON](cheatsheets/build-tools-configuration.md)
 - [Builds and artifacts](cheatsheets/build-tools.md)
 - [DevOps and SDLC](cheatsheets/devops-fundamentals.md)

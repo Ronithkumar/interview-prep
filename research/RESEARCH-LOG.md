@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## CI/CD expansion · 2026-12-31
+
+Opened the existing [E1](INTERVIEW-EXPERIENCES.md#e1) DevOps II account and one new [E48](INTERVIEW-EXPERIENCES.md#e48) candidate report. Themes include pipeline design, security, deployment problems and blue-green traffic handling; published answers are original and avoid guaranteeing zero downtime.
+
+Reviewed 17 primary sources, including DORA integration/delivery/test capabilities, Jenkins and GitHub workflow docs, Google SRE canarying, SLSA, NIST SSDF, OpenFeature and AWS deployment guidance. Fourteen were directly retrieved; three AWS sources were accessed through web index openings due to HTTP restrictions. [References](../interview-questions/cicd.md#references).
+
 ## YAML and JSON expansion · 2026-12-31
 
 Reviewed 12 primary references: YAML 1.2.2 and legacy boolean resolution, RFC 8259 and RFC 7396, JSON Schema object and annotation docs, Python JSON, PyYAML and Kubernetes API/validation/secret guidance. Ten were retrieved directly and the two RFCs were opened through indexed web sources. No new candidate report of an exact scalar, schema or parser question was verified; these questions are therefore original documentation-based coverage, not attributed employer questions. [References](../interview-questions/build-tools-configuration.md#references).

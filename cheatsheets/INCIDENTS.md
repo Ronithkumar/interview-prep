@@ -177,7 +177,20 @@
 - [The generated config accidentally includes a secret in a pipeline log. What action follows?](build-tools-configuration.md#case-yc406)
 - [A configuration update unexpectedly replaces an entire list. How do you investigate?](build-tools-configuration.md#case-yc407)
 
-- [Staging passed but production failed. Where do you start?](../interview-questions/cicd.md#scenario)
+### CI/CD and release incidents
+
+- [Staging passed but production failed. Where do you start?](cicd.md#case-cd401)
+- [A pipeline starts failing after a dependency update. How do you triage it?](cicd.md#case-cd402)
+- [A production deployment starts from an older commit while a newer one is already running. What do you do?](cicd.md#case-cd403)
+- [A canary has higher error rates but aggregate service metrics look fine. What next?](cicd.md#case-cd404)
+- [A required security scan fails or never returns results. What do you do?](cicd.md#case-cd405)
+- [Pipeline deploy job cannot authenticate to cloud but build succeeds. How do you respond?](cicd.md#case-cd406)
+- [A runner is compromised after executing untrusted code. What action follows?](cicd.md#case-cd407)
+- [A deployment script times out after partially applying changes. What would you do?](cicd.md#case-cd408)
+- [A flaky test has been retried until green for weeks. What should change?](cicd.md#case-cd409)
+- [The pipeline promoted a digest different from the signed approval. What next?](cicd.md#case-cd410)
+- [A migration completes but the new application fails. Is rollback safe?](cicd.md#case-cd411)
+- [There is an urgent production fix but the normal approval service is down. What do you do?](cicd.md#case-cd412)
 
 - [Jenkins times out before running Maven. What do you do?](../interview-questions/jenkins.md#scenario)
 
