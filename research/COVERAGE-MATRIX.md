@@ -963,9 +963,23 @@ Expanded · **43 primary questions** including 8 scenarios. [Operational runbook
 
 ### 44. [Deployment strategies](../interview-questions/system-design-deployments.md)
 
-Focused round · [Opening question](../interview-questions/system-design-deployments.md#basic) · [Incident](../interview-questions/system-design-deployments.md#scenario)
+Expanded · **46 primary questions** including 10 scenarios. [Operational runbooks](../cheatsheets/system-design-deployments.md) · [4 labs](../interview-questions/system-design-deployments-scenarios-and-tricky.md#labs).
 
-A canary doubles failures only for one route. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 12 |
+| Advanced | 6 |
+| Scenarios | 10 |
+| Tricky | 10 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Strategy selection and progressive release | [Study](../interview-questions/system-design-deployments.md#dp101) |
+| Capacity, readiness and graceful transition | [Study](../interview-questions/system-design-deployments.md#dp202) |
+| Compatibility, rollback and delivery performance | [Study](../interview-questions/system-design-deployments.md#dp212) |
+
+[Technical audit](TECHNICAL-AUDIT.md#deployment-strategies-expansion).
 
 ### 45. [Platform engineering](../interview-questions/platform-engineering.md)
 

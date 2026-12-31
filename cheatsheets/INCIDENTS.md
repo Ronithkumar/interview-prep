@@ -764,6 +764,17 @@
 - [An API returns accepted responses but asynchronous completion latency rises. What next?](system-design.md#case-sd407)
 - [A replica serves stale status after an operational update. What next?](system-design.md#case-sd408)
 
-- [A canary doubles failures only for one route. What next?](../interview-questions/system-design-deployments.md#scenario)
+### Deployment strategies incidents
+
+- [A canary doubles failures only for one route. What next?](system-design-deployments.md#case-dp401)
+- [A rolling update stays pending because there is no room for new pods. What next?](system-design-deployments.md#case-dp402)
+- [New pods become Ready but customer requests fail. What next?](system-design-deployments.md#case-dp403)
+- [Blue-green switch causes active sessions to disconnect. What next?](system-design-deployments.md#case-dp404)
+- [A canary receives far less traffic than the configured weight. What next?](system-design-deployments.md#case-dp405)
+- [A canary's metrics dashboard stops updating during promotion. What next?](system-design-deployments.md#case-dp406)
+- [A schema migration succeeds but the application release fails. What now?](system-design-deployments.md#case-dp407)
+- [Shadow traffic unexpectedly creates duplicate transactions. What next?](system-design-deployments.md#case-dp408)
+- [Rollback is triggered but the stable version cannot handle the restored traffic. What next?](system-design-deployments.md#case-dp409)
+- [A microservice rollout breaks older consumers. What next?](system-design-deployments.md#case-dp410)
 
 - [A template update breaks new services. What next?](../interview-questions/platform-engineering.md#scenario)
