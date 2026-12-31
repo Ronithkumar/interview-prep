@@ -24,6 +24,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Jenkins · 93** · [Read concepts](jenkins.md) · [Practice scenarios and tricky](jenkins-scenarios-and-tricky.md) · [Debug](../cheatsheets/jenkins.md)
 
+**GitHub Actions · 42** · [Read concepts](github-actions.md) · [Practice scenarios and tricky](github-actions-scenarios-and-tricky.md) · [Debug](../cheatsheets/github-actions.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -46,7 +48,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [DevSecOps](devsecops.md)
 - [Container internals](docker-internals.md)
 - [Docker](docker.md)
-- [GitHub Actions](github-actions.md)
 - [GitOps and Argo CD](gitops.md)
 - [Grafana](grafana.md)
 - [Helm](helm.md)
