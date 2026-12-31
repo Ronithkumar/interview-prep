@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Container internals expansion · 2026-12-31
+
+All 20 official or authoritative upstream Linux kernel, Docker, Linux manual page and OCI runtime references retrieved directly. Original X12/L14/L19 sources retained in the reference set. No specific candidate report for a cgroup internals question was verified; prompts are independently authored technical practice. Runtime and kernel versions affect available counters and features.
+
+[References](../interview-questions/docker-internals.md#references).
+
 ## AWS Route 53 and CloudFront expansion · 2026-12-31
 
 Directly opened 77 unique official reference destinations (78 source keys), including AWS Route 53/CloudFront and CLI references and curl reference. Current routing, VPC origins, OAC, health checks and cache behavior verified; original X21/X52/Y24/Y27 retained. Existing [E2](INTERVIEW-EXPERIENCES.md#e2) and new [E75](INTERVIEW-EXPERIENCES.md#e75)/[E76](INTERVIEW-EXPERIENCES.md#e76) describe broad candidate themes, not exact AWS questions. No real AWS or public DNS probes used.

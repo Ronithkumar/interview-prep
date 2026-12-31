@@ -289,9 +289,23 @@ Expanded · **92 primary questions** including 20 scenarios. [Operational runboo
 
 ### 12. [Container internals](../interview-questions/docker-internals.md)
 
-Focused round · [Opening question](../interview-questions/docker-internals.md#basic) · [Incident](../interview-questions/docker-internals.md#scenario)
+Expanded · **37 primary questions** including 8 scenarios. [Operational runbooks](../cheatsheets/docker-internals.md) · [2 labs](../interview-questions/docker-internals-scenarios-and-tricky.md#labs).
 
-Latency spikes every time workers scale. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 10 |
+| Advanced | 5 |
+| Scenarios | 8 |
+| Tricky | 6 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Namespaces and runtime isolation | [Study](../interview-questions/docker-internals.md#di101) |
+| Cgroups and resource control | [Study](../interview-questions/docker-internals.md#di103) |
+| Pressure and storage internals | [Study](../interview-questions/docker-internals.md#di208) |
+
+[Technical audit](TECHNICAL-AUDIT.md#container-internals-expansion).
 
 ### 13. [Kubernetes](../interview-questions/kubernetes.md)
 

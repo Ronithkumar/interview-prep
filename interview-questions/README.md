@@ -46,6 +46,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS Route 53 and CloudFront · 69** · [Read concepts](aws-dns-cdn.md) · [Practice scenarios and tricky](aws-dns-cdn-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-dns-cdn.md)
 
+**Container internals · 37** · [Read concepts](docker-internals.md) · [Practice scenarios and tricky](docker-internals-scenarios-and-tricky.md) · [Debug](../cheatsheets/docker-internals.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -59,7 +61,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)
 - [DevSecOps](devsecops.md)
-- [Container internals](docker-internals.md)
 - [GitOps and Argo CD](gitops.md)
 - [Grafana](grafana.md)
 - [Helm](helm.md)

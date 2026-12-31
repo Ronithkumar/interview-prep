@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Container internals expansion
+
+Reviewed 2026-12-31 from main b81ac88e0237b14336bb5b3828d5d996b91fbd1e. Preserved five prior prompts and legacy entry links. Added 32 primary prompts: 8 Basic, 10 Intermediate, 5 Advanced, 8 scenarios and 6 tricky.
+
+Ten local synthetic quota/counter/evidence assertions passed. Read /proc/self/cgroup, observed unified entry 0::/, and observed namespace links for self; /sys/fs/cgroup was unavailable, so no actual controller limit, usage, pressure or throttling was tested. Docker CLI absent in this workspace; no container, cgroup mutation, resource pressure or privileged operation executed.
+
 ## AWS Route 53 and CloudFront expansion
 
 Reviewed 2026-12-31 from main d5093ea121b8a6005d02efc1646ad2f86307c876. Preserved five prior prompts and legacy entry links. Added 64 primary prompts: 12 Basic, 15 Intermediate, 9 Advanced, 18 scenarios and 15 tricky.
