@@ -30,6 +30,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Kubernetes · 101** · [Read concepts](kubernetes.md) · [Practice scenarios and tricky](kubernetes-scenarios-and-tricky.md) · [Debug](../cheatsheets/kubernetes.md)
 
+**AWS IAM · 84** · [Read concepts](aws-iam.md) · [Practice scenarios and tricky](aws-iam-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-iam.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -40,7 +42,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Route 53 and CloudFront](aws-dns-cdn.md)
 - [EC2, EBS and AMIs](aws-ec2.md)
 - [AWS foundations](aws-foundations.md)
-- [IAM](aws-iam.md)
 - [Load balancing and Auto Scaling](aws-load-balancing.md)
 - [CloudWatch and CloudTrail](aws-observability.md)
 - [RDS](aws-rds.md)

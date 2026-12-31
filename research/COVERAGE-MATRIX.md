@@ -332,9 +332,24 @@ A resource suddenly looks missing. What next?
 
 ### 16. [IAM](../interview-questions/aws-iam.md)
 
-Focused round · [Opening question](../interview-questions/aws-iam.md#basic) · [Incident](../interview-questions/aws-iam.md#scenario)
+Expanded · **84 primary questions** including 18 scenarios. [Operational runbooks](../cheatsheets/aws-iam.md) · [2 labs](../interview-questions/aws-iam-scenarios-and-tricky.md#labs).
 
-A Jenkins deployment gets AccessDenied. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 19 |
+| Intermediate | 15 |
+| Advanced | 12 |
+| Scenarios | 18 |
+| Tricky | 20 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Identity fundamentals and credential choices | [Study](../interview-questions/aws-iam.md#iam101) |
+| Policy structure, boundaries and evaluation | [Study](../interview-questions/aws-iam.md#iam107) |
+| Roles, workload identity and cross-account access | [Study](../interview-questions/aws-iam.md#iam111) |
+| Analysis, least privilege and troubleshooting | [Study](../interview-questions/aws-iam.md#iam115) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-iam-expansion).
 
 ### 17. [EC2, EBS and AMIs](../interview-questions/aws-ec2.md)
 

@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS IAM expansion
+
+- Expanded five focused prompts to 84 primary questions: [46 concepts](interview-questions/aws-iam.md) and [18 scenarios plus 20 tricky questions](interview-questions/aws-iam-scenarios-and-tricky.md).
+- Added [18 incident cards](cheatsheets/aws-iam.md) and 2 labs. Retained the earlier prompts and legacy links.
+- Reviewed 47 distinct official AWS documentation URLs and three anecdotal candidate sources (one new); 18 offline synthetic decision and ARN-scope assertions passed. No AWS API/credential access or resource changes.
+- Total: 1308 primary prompts; 32 focused rounds remain.
+
 ## 2026-12-31 · Kubernetes expansion
 
 - Expanded five focused prompts to 101 primary questions: [57 concepts](interview-questions/kubernetes.md) and [23 scenarios plus 21 tricky questions](interview-questions/kubernetes-scenarios-and-tricky.md).

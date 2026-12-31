@@ -353,3 +353,9 @@ Directly opened. Candidate Dec 27 2025 mentions deployment reliability and failu
 ## E59
 
 [Reddit · platform engineering interview thread](https://www.reddit.com/r/kubernetes/comments/1twmuse/common_questions_youve_had_in_an_interview_for_a/) · accessed 2026-12-31. Includes a self-reported candidate/interviewer comment about manifest-to-Pod execution and comments reporting control plane, storage, Ingress/Service, rolling updates, failed Pods and etcd backup themes. No representative frequency or employer attribution; original questions based on themes.
+
+## E60
+
+[LeetCode · Workday Chennai interview account](https://leetcode.com/discuss/post/7071436/)
+
+Workday Chennai candidate reports discussion of Terraform, AWS IAM policies and security practices. Supports safe IAM-policy review topic IAM214, not exact wording or frequency. Opened public post 2026-12-31.

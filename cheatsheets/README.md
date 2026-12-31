@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [AWS IAM](aws-iam.md)
 - [GitHub Actions](github-actions.md)
 - [CI/CD](cicd.md)
 - [YAML and JSON](build-tools-configuration.md)
@@ -57,6 +58,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [AWS IAM](aws-iam.md)
 - [GitHub Actions](github-actions.md)
 - [CI/CD](cicd.md)
 - [YAML and JSON](build-tools-configuration.md)
