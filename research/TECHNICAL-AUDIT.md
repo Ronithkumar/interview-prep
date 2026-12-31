@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS RDS and Aurora expansion
+
+Reviewed 2026-12-31 from main 9fd438c60424040b8c4e267a8b8538e7805d64c8. Preserved five prior prompts and legacy entry links. Added 64 primary prompts: 12 Basic, 15 Intermediate, 9 Advanced, 18 scenarios and 15 tricky.
+
+Sixteen local synthetic assertions passed: deployment distinctions, connection pool budget, diagnostic driver error classification, replica consistency and eligible recovery timestamps. All 18 describe-only probe snippets syntax checked with bash -n; no CLI, database queries, AWS API calls or resource changes. The fixture is not a live AWS or database model. Two other paper labs were not independently executed.
+
 ## AWS ECR, ECS and EKS expansion
 
 Reviewed 2026-12-31 from main 1bc1e322af657518095685e0836ff63782c9065e. Preserved five prior prompts and legacy entry links. Added 62 primary prompts: 8 Basic, 21 Intermediate, 7 Advanced, 17 scenarios and 14 tricky.

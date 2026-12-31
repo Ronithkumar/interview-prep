@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## AWS RDS and Aurora expansion · 2026-12-31
+
+Reviewed 67 distinct primary AWS and PostgreSQL technical references (68 keys), including eight distinct AWS CLI references; original X22/Y13/Y15 retained. Current Database Insights guidance, traditional Multi-AZ instance versus Multi-AZ cluster, read replica and Aurora topology distinguished. New [E80–E82](INTERVIEW-EXPERIENCES.md#e80) are candidate themes, not verbatim prompts or frequency claims. No AWS or database operations.
+
+[References](../interview-questions/aws-rds.md#references).
+
 ## AWS ECR, ECS and EKS expansion · 2026-12-31
 
 Reviewed 2026-12-31. 82 official AWS ECR, ECS, EKS, pricing and AWS CLI and upstream Kubernetes source URLs reviewed; one obsolete capacity-provider URL replaced with the current comparison document. Three public LinkedIn self-reported interview recaps and one Reddit community interview discussion read and classified by reliability. Five exact original technical URLs X23, X49, X53, X65 and Y19 are retained as PULLERR, TROUBLE, AUTH, SERVICE and EXEC. Technical answers are original practice, and managed-service features/pricing change; check current supported compute configuration. Reused existing [E74](INTERVIEW-EXPERIENCES.md#e74) for broad ECS/EKS/Fargate decisions; three new LinkedIn evidence entries [E77–E79](INTERVIEW-EXPERIENCES.md#e77).

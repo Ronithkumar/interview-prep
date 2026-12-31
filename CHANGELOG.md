@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS RDS and Aurora expansion
+
+- Expanded five focused prompts to 69 primary questions: [36 concepts](interview-questions/aws-rds.md) and [18 scenarios plus 15 tricky questions](interview-questions/aws-rds-scenarios-and-tricky.md).
+- Added [18 incident cards](cheatsheets/aws-rds.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Adds 36 concepts, 18 operational scenarios and 15 tricky questions (69 primary, 64 new), 18 runbooks, one executed offline fixture plus two paper labs. All five original prompts and anchors preserved. Covers current CloudWatch Database Insights and AWS deployment-specific recovery/read scaling.
+- Total: 1975 primary prompts; 21 focused rounds remain.
+
 ## 2026-12-31 · AWS ECR, ECS and EKS expansion
 
 - Expanded five focused prompts to 67 primary questions: [36 concepts](interview-questions/aws-containers.md) and [17 scenarios plus 14 tricky questions](interview-questions/aws-containers-scenarios-and-tricky.md).

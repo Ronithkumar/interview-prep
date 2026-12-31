@@ -453,3 +453,21 @@ Directly opened. Candidate describes DNS resolver design with health checks and 
 ## E79
 
 [LinkedIn · Vishwanath R DevOps interview recap](https://www.linkedin.com/posts/vishwanath-rp_devops-kubernetes-aws-activity-7467920774490660864-ZOh-) · accessed 2026-12-31, public excerpt. Self-described three-plus years candidate reports EKS architecture, pending-Pod autoscaler behavior and regional recovery themes. CT107, CT304, CT307 and CT413 are original questions/incident variations on those themes.
+
+## E80
+
+[EPAM Senior Software Engineer, Hyderabad](https://leetcode.com/discuss/post/8559791/epam-sse-interview-experience-by-anonymo-qxft/)
+
+Directly opened. Candidate lists RDS in technical interview coverage but gives no exact RDS question. RD101 original introductory adaptation.
+
+## E81
+
+[Amazon System Development Engineer interview](https://www.geeksforgeeks.org/interview-experiences/amazon-interview-experience-for-system-development-engineer-exp-6-months/)
+
+Directly opened. Candidate reports troubleshooting website unable to retrieve SQL database data; RD402 adapts the generic database failure to AWS RDS, not exact question.
+
+## E82
+
+[Bloomberg SRE, March 2020](https://leetcode.com/discuss/post/589136/bloomberg-sre-nyc-march-2020-no-offer/)
+
+Directly opened. Candidate describes database fault tolerance and variable-load system design; RD105 adapts availability theme to RDS deployment models.
