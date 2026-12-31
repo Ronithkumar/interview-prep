@@ -678,7 +678,17 @@
 
 - [The backup succeeded but a restore fails. What next?](../interview-questions/sre-recovery.md#scenario)
 
-- [Traffic spikes while scaling is delayed. What next?](../interview-questions/sre-availability.md#scenario)
+### Availability and scalability incidents
+
+- [Traffic spikes while scaling is delayed. What next?](sre-availability.md#case-av401)
+- [A zone fails and remaining targets become overloaded. What would you do?](sre-availability.md#case-av402)
+- [A readiness check marks every pod unready after a shared DB outage. What next?](sre-availability.md#case-av403)
+- [The autoscaler adds replicas but throughput stays flat. Why?](sre-availability.md#case-av404)
+- [A downstream service times out and retries multiply traffic. What next?](sre-availability.md#case-av405)
+- [Users experience errors during rolling deployment. What next?](sre-availability.md#case-av406)
+- [Queue backlog increases although incoming requests are stable. What do you check?](sre-availability.md#case-av407)
+- [A service is reachable but p99 latency is very high. What next?](sre-availability.md#case-av408)
+- [Planned node maintenance leaves too few ready replicas. What next?](sre-availability.md#case-av409)
 
 ## Data and platform
 

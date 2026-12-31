@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Availability and scalability expansion
+
+- Expanded five focused prompts to 44 primary questions: [27 concepts](interview-questions/sre-availability.md) and [9 scenarios plus 8 tricky questions](interview-questions/sre-availability-scenarios-and-tricky.md).
+- Added [9 incident cards](cheatsheets/sre-availability.md) and 1 labs. Retained the earlier prompts and legacy links.
+- Availability and scalability focused round: 44 Q (27 concepts, 9 scenarios, 8 tricky), five passing offline fixtures; exact original five prompts.
+- Total: 2534 primary prompts; 8 focused rounds remain.
+
 ## 2026-12-31 · Incident management and RCA expansion
 
 - Expanded five focused prompts to 55 primary questions: [31 concepts](interview-questions/sre-incidents.md) and [12 scenarios plus 12 tricky questions](interview-questions/sre-incidents-scenarios-and-tricky.md).
