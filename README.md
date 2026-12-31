@@ -264,6 +264,12 @@
 
 3 learning topics · 2 incident areas · [2 labs](interview-questions/nginx-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/nginx.md#quick-revision).
 
+### 43. System design · 43 questions
+
+[Read concepts](interview-questions/system-design.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/system-design-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/system-design.md)
+
+3 learning topics · 2 incident areas · [1 labs](interview-questions/system-design-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/system-design.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -276,10 +282,11 @@
 
 
 
-- [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
+- [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [System design](cheatsheets/system-design.md)
 - [Nginx and reverse proxies](cheatsheets/nginx.md)
 - [Python for DevOps](cheatsheets/python.md)
 - [FinOps and cloud cost](cheatsheets/cloud-cost.md)

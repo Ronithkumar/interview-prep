@@ -943,9 +943,23 @@ Expanded · **62 primary questions** including 12 scenarios. [Operational runboo
 
 ### 43. [System design](../interview-questions/system-design.md)
 
-Focused round · [Opening question](../interview-questions/system-design.md#basic) · [Incident](../interview-questions/system-design.md#scenario)
+Expanded · **43 primary questions** including 8 scenarios. [Operational runbooks](../cheatsheets/system-design.md) · [1 labs](../interview-questions/system-design-scenarios-and-tricky.md#labs).
 
-Backlog grows while worker CPU stays low. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 12 |
+| Intermediate | 11 |
+| Advanced | 5 |
+| Scenarios | 8 |
+| Tricky | 7 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Operational architecture and infrastructure choices | [Study](../interview-questions/system-design.md#sd101) |
+| Queue, database and cache reliability | [Study](../interview-questions/system-design.md#sd201) |
+| Capacity, observability and design exercises | [Study](../interview-questions/system-design.md#sd209) |
+
+[Technical audit](TECHNICAL-AUDIT.md#system-design-expansion).
 
 ### 44. [Deployment strategies](../interview-questions/system-design-deployments.md)
 

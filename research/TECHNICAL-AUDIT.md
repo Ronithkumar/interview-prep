@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## System design expansion
+
+Reviewed 2026-12-31 from main 6e413af1d1c80dffa090c4a75f267400694e7b7e. Preserved five prior prompts and legacy entry links. Added 38 primary prompts: 12 Basic, 11 Intermediate, 5 Advanced, 8 scenarios and 7 tricky.
+
+Five local synthetic queue growth, drain and failure-domain capacity checks. No network, cloud resources, application implementation, external messages, payments, real data or load generation. Previous app-design fixture superseded by operational capacity-only fixture.
+
 ## Nginx and reverse proxies expansion
 
 Reviewed 2026-12-31 from main ad8687def1c035f90c755effff1879669260aa66. Preserved five prior prompts and legacy entry links. Added 27 primary prompts: 8 Basic, 8 Intermediate, 4 Advanced, 7 scenarios and 5 tricky.

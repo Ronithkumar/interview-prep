@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [System design](system-design.md)
 - [Nginx and reverse proxies](nginx.md)
 - [Python for DevOps](python.md)
 - [FinOps and cloud cost](cloud-cost.md)
@@ -86,6 +87,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [System design](system-design.md)
 - [Nginx and reverse proxies](nginx.md)
 - [Python for DevOps](python.md)
 - [FinOps and cloud cost](cloud-cost.md)
