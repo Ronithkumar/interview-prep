@@ -222,9 +222,25 @@ Synthetic release gates and canary classification exercised; real CI/CD controll
 
 ### 9. [Jenkins](../interview-questions/jenkins.md)
 
-Focused round · [Opening question](../interview-questions/jenkins.md#basic) · [Incident](../interview-questions/jenkins.md#scenario)
+Expanded · **93 primary questions** including 22 scenarios. [Operational runbooks](../cheatsheets/jenkins.md) · [3 labs](../interview-questions/jenkins-scenarios-and-tricky.md#labs).
 
-Jenkins times out before running Maven. What do you do?
+| Study area | Questions |
+| --- | --- |
+| Basic | 21 |
+| Intermediate | 19 |
+| Advanced | 12 |
+| Scenarios | 22 |
+| Tricky | 19 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Jenkins fundamentals, orchestration and jobs | [Study](../interview-questions/jenkins.md#jk101) |
+| Pipeline syntax, stages and safe control flow | [Study](../interview-questions/jenkins.md#jk108) |
+| Source control, triggers and branch trust | [Study](../interview-questions/jenkins.md#jk113) |
+| Builds, tests, artifacts and deployment | [Study](../interview-questions/jenkins.md#jk116) |
+| Credentials, controller security and operations | [Study](../interview-questions/jenkins.md#jk120) |
+
+[Technical audit](TECHNICAL-AUDIT.md#jenkins-expansion).
 
 ### 10. [GitHub Actions](../interview-questions/github-actions.md)
 

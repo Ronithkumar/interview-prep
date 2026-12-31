@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Jenkins expansion
+
+Reviewed 2026-12-31 from main 0bdd1c8dfb9c0493fa64c358339063a6f0f6f98b. Preserved five prior prompts and legacy entry links. Added 88 primary prompts: 21 Basic, 19 Intermediate, 12 Advanced, 22 scenarios and 19 tricky.
+
+10 synthetic checks executed: bash status 0 for false followed by successful printf, 1 with set -e; 4 synthetic queue classifiers; 4 synthetic digest/test-evidence release gates. Actual stdout: shell status: 0; shell status: 1; check label eligibility; inspect provisioning or remoting; check capacity or blocked executors; inspect additional queue constraints; eligible for further checks; blocked: digest mismatch; blocked: missing or failed test evidence; blocked: missing or failed test evidence; 10 synthetic checks passed; no real Jenkins behavior executed. No Jenkins CLI/controller present in workspace. Jenkins DSL and live agent/credential/deployment behavior reviewed against official docs; not executed. 93 unique IDs, grouped exactly once; every reference key exists; 39 unique official reference URLs.
+
 ## CI/CD expansion
 
 Reviewed 2026-12-31 from main 3d5e57822ee294a43dff9e2f51e55a44ffd0eae3. Retained all five former prompts, original chapter filename and former links. Added 44 original prompts, yielding ten Basic, 11 Intermediate, eight Advanced, 12 scenarios and eight tricky questions. Reviewed 17 official sources and opened candidate accounts [E1](INTERVIEW-EXPERIENCES.md#e1) and [E48](INTERVIEW-EXPERIENCES.md#e48).

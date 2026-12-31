@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Jenkins expansion · 2026-12-31
+
+Checked 39 unique official Jenkins, plugin and Maven URLs via public web search/open on 2026-12-31. The original X8/X9/Y9/Y28 references remain mapped. Official pages checked cover Pipeline syntax, Jenkinsfile, node management, credentials, SCM, durability, libraries, artifacts, Maven, controller isolation, plugin administration, JCasC and backup. Original 5 focused-round prompts preserved as JK101, JK201, JK301, JK401, JK501; original #basic, #intermediate, #advanced, #scenario, #tricky, #debugging and #references anchors should redirect to the appropriate new files/anchors using prior repo migration convention. Existing Jenkins cheat sheet Queue, Build, Deployment text and links must remain. Original scenario rollback/result wording and old references retained in expanded rows. Scenario evidence probes are diagnostic examples for authorized environments, not actually executed. No Jenkins runtime or controller was available. Plugins, permissions and exact behavior depend on installed versions. Candidate self-reports are themes, not employer-wide statistics. No gated pages or claimed company-specific exact questions. Candidate evidence: existing [E1](INTERVIEW-EXPERIENCES.md#e1), [E28](INTERVIEW-EXPERIENCES.md#e28), new [E49](INTERVIEW-EXPERIENCES.md#e49) and [E50](INTERVIEW-EXPERIENCES.md#e50). The latter two are anecdotal first-person Reddit reports.
+
+[References](../interview-questions/jenkins.md#references).
+
 ## CI/CD expansion · 2026-12-31
 
 Opened the existing [E1](INTERVIEW-EXPERIENCES.md#e1) DevOps II account and one new [E48](INTERVIEW-EXPERIENCES.md#e48) candidate report. Themes include pipeline design, security, deployment problems and blue-green traffic handling; published answers are original and avoid guaranteeing zero downtime.

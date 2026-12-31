@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Jenkins expansion
+
+- Expanded five focused prompts to 93 primary questions: [52 concepts](interview-questions/jenkins.md) and [22 scenarios plus 19 tricky questions](interview-questions/jenkins-scenarios-and-tricky.md).
+- Added [22 incident cards](cheatsheets/jenkins.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Reviewed 39 unique official reference destinations and candidate accounts; 10 local synthetic checks passed. Jenkins CLI/controller, live agents, credentials and deployment behavior were not executed.
+- Total: 1009 primary prompts; 36 focused rounds remain.
+
 ## 2026-12-31 · CI/CD expansion
 
 - Expanded original five prompts to 49: [29 concepts](interview-questions/cicd.md), [12 scenarios and eight tricky questions](interview-questions/cicd-scenarios-and-tricky.md). Kept original chapter filename, prompts and legacy section links.
