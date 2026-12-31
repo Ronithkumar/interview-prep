@@ -120,11 +120,17 @@
 
 4 learning topics · 3 incident areas · [3 labs](interview-questions/aws-load-balancing-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-load-balancing.md#quick-revision).
 
+### 19. Terraform · 74 questions
+
+[Read concepts](interview-questions/terraform.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/terraform-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/terraform.md)
+
+4 learning topics · 3 incident areas · [1 labs](interview-questions/terraform-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/terraform.md#quick-revision).
+
 ## Delivery and cloud
 
 
 - [Internals](interview-questions/docker-internals.md) · [Helm](interview-questions/helm.md)
-- [AWS · 11 service rounds](interview-questions/aws.md) · [Terraform](interview-questions/terraform.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
+- [AWS · 11 service rounds](interview-questions/aws.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
 
 ## Operations and design
 

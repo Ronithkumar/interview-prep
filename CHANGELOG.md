@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Terraform expansion
+
+- Expanded five focused prompts to 74 primary questions: [42 concepts](interview-questions/terraform.md) and [15 scenarios plus 17 tricky questions](interview-questions/terraform-scenarios-and-tricky.md).
+- Added [15 incident cards](cheatsheets/terraform.md) and 1 labs. Retained the earlier prompts and legacy links.
+- Terraform expanded from 5 to 74 questions: 42 concepts, 15 incidents and 17 tricky follow-ups. All five exact prior prompts preserved with 69 new, state-focused source preservation and modern version distinctions. Covers IaC workflow, modules, providers, variables, dependency graph, state, current S3 backend native locking, import/moves, lifecycle, drift, secrets, CI, safe state recovery and diagnostic decisions.
+- Total: 1693 primary prompts; 26 focused rounds remain.
+
 ## 2026-12-31 · AWS load balancing and Auto Scaling expansion
 
 - Expanded five focused prompts to 61 primary questions: [32 concepts](interview-questions/aws-load-balancing.md) and [15 scenarios plus 14 tricky questions](interview-questions/aws-load-balancing-scenarios-and-tricky.md).

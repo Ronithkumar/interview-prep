@@ -490,9 +490,24 @@ The build succeeds but deployment fails. What next?
 
 ### 26. [Terraform](../interview-questions/terraform.md)
 
-Focused round · [Opening question](../interview-questions/terraform.md#basic) · [Incident](../interview-questions/terraform.md#scenario)
+Expanded · **74 primary questions** including 15 scenarios. [Operational runbooks](../cheatsheets/terraform.md) · [1 labs](../interview-questions/terraform-scenarios-and-tricky.md#labs).
 
-A deployment stops on a state lock. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 16 |
+| Intermediate | 16 |
+| Advanced | 10 |
+| Scenarios | 15 |
+| Tricky | 17 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Terraform foundations and core configuration | [Study](../interview-questions/terraform.md#tf102) |
+| Module design and dependencies | [Study](../interview-questions/terraform.md#tf107) |
+| Lifecycle, state and recovery | [Study](../interview-questions/terraform.md#tf109) |
+| Environments, CI/CD, security and testing | [Study](../interview-questions/terraform.md#tf114) |
+
+[Technical audit](TECHNICAL-AUDIT.md#terraform-expansion).
 
 ### 27. [Ansible](../interview-questions/ansible.md)
 

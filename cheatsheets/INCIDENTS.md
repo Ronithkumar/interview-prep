@@ -414,7 +414,23 @@
 
 ## Infrastructure
 
-- [A deployment stops on a state lock. What next?](../interview-questions/terraform.md#scenario)
+### Terraform incidents
+
+- [A deployment stops on a state lock. What next?](terraform.md#case-tf401)
+- [Terraform state is missing or appears empty. What do you do?](terraform.md#case-tf402)
+- [A plan wants to destroy and recreate a production database. How do you react?](terraform.md#case-tf403)
+- [Someone changed a security group manually. How do you resolve drift?](terraform.md#case-tf404)
+- [An apply fails halfway through. Can you rerun directly?](terraform.md#case-tf405)
+- [A Terraform plan says the configuration has a dependency cycle. What next?](terraform.md#case-tf406)
+- [A provider upgrade introduces unexpected resource changes. What do you do?](terraform.md#case-tf407)
+- [S3 backend returns AccessDenied for a state or lock operation. How do you investigate?](terraform.md#case-tf408)
+- [Terraform import succeeds but the next plan proposes replacements. What next?](terraform.md#case-tf409)
+- [CI gets a different plan than a developer laptop. What do you compare?](terraform.md#case-tf410)
+- [A saved plan becomes stale before apply. What next?](terraform.md#case-tf411)
+- [A secret is accidentally visible in Terraform state or plan artifacts. What do you do?](terraform.md#case-tf412)
+- [A refactor from root resources into a module plans deletion and creation. What do you do?](terraform.md#case-tf413)
+- [A team wants to migrate from DynamoDB locks to S3 native lockfiles. What is your approach?](terraform.md#case-tf414)
+- [A Terraform test unexpectedly launches real resources. What do you do?](terraform.md#case-tf415)
 
 - [A role restarts a service on every run. What next?](../interview-questions/ansible.md#scenario)
 

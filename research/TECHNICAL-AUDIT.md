@@ -2,6 +2,24 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Terraform expansion
+
+Reviewed 2026-12-31 from main c7c3845878c3fb194abb2ccd8f9c2e46e2635737. Preserved five prior prompts and legacy entry links. Added 69 primary prompts: 16 Basic, 16 Intermediate, 10 Advanced, 15 scenarios and 17 tricky.
+
+12 offline synthetic assertions passed. Actual stdout:
+
+plan: eligible for review
+plan: eligible for review
+plan: hold: destructive action
+plan: hold: destructive action
+plan: eligible for review
+plan: hold: target
+plan: hold: stale state
+address migration: verified mapping, wrong identity, occupied destination, missing source, unchanged original
+12 synthetic assertions passed; no Terraform binary or cloud calls.
+
+Structural validation: 74 unique IDs, all grouped once, source keys resolve. Terraform binary not installed; no real Terraform plan execution, remote state, provider calls or cloud provisioning.
+
 ## AWS load balancing and Auto Scaling expansion
 
 Reviewed 2026-12-31 from main acbf753dd69cb9ec94a56a327a1ad8f80212d078. Preserved five prior prompts and legacy entry links. Added 56 primary prompts: 7 Basic, 17 Intermediate, 8 Advanced, 15 scenarios and 14 tricky.
