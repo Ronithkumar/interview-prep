@@ -820,9 +820,24 @@ Expanded · **55 primary questions** including 12 scenarios. [Operational runboo
 
 ### 37. [Backups and disaster recovery](../interview-questions/sre-recovery.md)
 
-Focused round · [Opening question](../interview-questions/sre-recovery.md#basic) · [Incident](../interview-questions/sre-recovery.md#scenario)
+Expanded · **42 primary questions** including 8 scenarios. [Operational runbooks](../cheatsheets/sre-recovery.md) · [4 labs](../interview-questions/sre-recovery-scenarios-and-tricky.md#labs).
 
-The backup succeeded but a restore fails. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 9 |
+| Intermediate | 11 |
+| Advanced | 5 |
+| Scenarios | 8 |
+| Tricky | 9 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Recovery objectives and service continuity | [Study](../interview-questions/sre-recovery.md#dr101) |
+| Backups, snapshots, retention and consistent restores | [Study](../interview-questions/sre-recovery.md#dr103) |
+| Replication, disaster recovery architecture and traffic handover | [Study](../interview-questions/sre-recovery.md#dr106) |
+| Backup security and independent recovery access | [Study](../interview-questions/sre-recovery.md#dr107) |
+
+[Technical audit](TECHNICAL-AUDIT.md#backups-and-disaster-recovery-expansion).
 
 ### 38. [Availability and scalability](../interview-questions/sre-availability.md)
 

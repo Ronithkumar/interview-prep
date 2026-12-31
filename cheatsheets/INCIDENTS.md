@@ -676,7 +676,16 @@
 - [The RCA says human error caused the incident. What would you improve?](sre-incidents.md#case-ir411)
 - [You suspect customer data was modified incorrectly during an outage. What now?](sre-incidents.md#case-ir412)
 
-- [The backup succeeded but a restore fails. What next?](../interview-questions/sre-recovery.md#scenario)
+### Backups and disaster recovery incidents
+
+- [The backup succeeded but a restore fails. What next?](sre-recovery.md#case-dr401)
+- [An accidental database update corrupted customer data. How do you recover without losing good transactions?](sre-recovery.md#case-dr402)
+- [A regional outage affects an RTO of 15 minutes and an RPO of 5 minutes. How would you respond?](sre-recovery.md#case-dr403)
+- [The primary site returns while the secondary is accepting writes. How do you fail back?](sre-recovery.md#case-dr404)
+- [A backup is encrypted but the restore role cannot decrypt it. What do you investigate?](sre-recovery.md#case-dr405)
+- [A suspected ransomware event affects application data. How would you recover safely?](sre-recovery.md#case-dr406)
+- [A recovery drill misses RTO even though data restored within RPO. What do you fix?](sre-recovery.md#case-dr407)
+- [The database backup is valid, but dependent object storage appears inconsistent. What next?](sre-recovery.md#case-dr408)
 
 ### Availability and scalability incidents
 

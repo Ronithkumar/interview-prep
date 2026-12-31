@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Backups and disaster recovery expansion
+
+- Expanded five focused prompts to 42 primary questions: [25 concepts](interview-questions/sre-recovery.md) and [8 scenarios plus 9 tricky questions](interview-questions/sre-recovery-scenarios-and-tricky.md).
+- Added [8 incident cards](cheatsheets/sre-recovery.md) and 4 labs. Retained the earlier prompts and legacy links.
+- Expand backups and disaster recovery with preserved original questions and references. Add topic-first concepts, operational scenarios, tricky distinctions and four deterministic offline practice exercises. Link incident/availability rounds; keep security recovery defensive and isolate all practice.
+- Total: 2571 primary prompts; 7 focused rounds remain.
+
 ## 2026-12-31 · Availability and scalability expansion
 
 - Expanded five focused prompts to 44 primary questions: [27 concepts](interview-questions/sre-availability.md) and [9 scenarios plus 8 tricky questions](interview-questions/sre-availability-scenarios-and-tricky.md).

@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Backups and disaster recovery](sre-recovery.md)
 - [Availability and scalability](sre-availability.md)
 - [Incident management and RCA](sre-incidents.md)
 - [Secrets and certificates](devsecops-secrets.md)
@@ -81,6 +82,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Backups and disaster recovery](sre-recovery.md)
 - [Availability and scalability](sre-availability.md)
 - [Incident management and RCA](sre-incidents.md)
 - [Secrets and certificates](devsecops-secrets.md)

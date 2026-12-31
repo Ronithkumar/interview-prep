@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Backups and disaster recovery expansion
+
+Reviewed 2026-12-31 from main 54b1e5f5ab4218d94f931b98c24f574bdc32d955. Preserved five prior prompts and legacy entry links. Added 37 primary prompts: 9 Basic, 11 Intermediate, 5 Advanced, 8 scenarios and 9 tricky.
+
+PASS: 42 unique IDs, 20 official source keys referenced, exact group allocation, row schema and source key resolution; eight bash syntax checks. PASS: Python 3 standard-library offline exercises: recovery time/point arithmetic (4), recovery point selection (4), SHA-256 fixture integrity (3), cross-store invariant checks (4): 15 assertions. No cloud or production command, actual service restore, failover, attack simulation, load testing or state change executed.
+
 ## Availability and scalability expansion
 
 Reviewed 2026-12-31 from main 9de51df524441f647d18b526490c160ca8ea79c6. Preserved five prior prompts and legacy entry links. Added 39 primary prompts: 11 Basic, 11 Intermediate, 5 Advanced, 9 scenarios and 8 tricky.

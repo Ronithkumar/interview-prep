@@ -80,6 +80,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Availability and scalability · 44** · [Read concepts](sre-availability.md) · [Practice scenarios and tricky](sre-availability-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre-availability.md)
 
+**Backups and disaster recovery · 42** · [Read concepts](sre-recovery.md) · [Practice scenarios and tricky](sre-recovery-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre-recovery.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -89,6 +91,5 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Nginx and reverse proxies](nginx.md)
 - [Platform engineering](platform-engineering.md)
 - [Python automation](python.md)
-- [Backups and disaster recovery](sre-recovery.md)
 - [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)

@@ -553,3 +553,17 @@ Anonymous r/sre discussion — participant's description of an interview trouble
 [Public candidate account](https://www.reddit.com/r/sre/comments/1byt7bi) · accessed 2026-12-31.
 
 No frequency estimates. Questions and practice incidents independently written, not actual incident ownership claims.
+
+## E101
+Abhishek Singh: public first-person report of an SRE interview process, including recovery objectives for critical systems. Used as a theme, not a verbatim or independently verified question list.
+https://www.linkedin.com/posts/abhishek-kumar-singh-02208a153_devopsengineer-sitereliabilityengineering-activity-7391715477108146177-QwqB
+
+## E102
+Manoj Sava: public second-hand report about a friend's DevOps interview, including DR strategy, RTO/RPO, failover and traffic redirection. Source is second-hand, not verified by the employer; adapted theme only.
+https://www.linkedin.com/posts/savamanoj_git-devops-platformengineering-activity-7481550336101507072-aVFU
+
+## E103
+Chandu Kuttuboina: public first-person report of an internal DevOps interview, mentioning HA and DR in cloud-native setups. Adapted theme only.
+https://www.linkedin.com/posts/chandu-kuttuboina-995544253_devops-terraform-aws-activity-7392446659479105536-IBIg
+
+Accessed 2026-12-31 through public search excerpts. Full posts may require sign-in and were not relied upon beyond the visible excerpts. No employer confirmed and no frequency claim is made. The AWS and PostgreSQL references are technical sources; the candidate posts are topic evidence, not technical authority.

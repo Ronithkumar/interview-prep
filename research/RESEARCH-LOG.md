@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Backups and disaster recovery expansion · 2026-12-31
+
+20 direct primary/official references discovered and checked in public search results 2026-12-31, including the original X37 (AWS disaster recovery options) and X57 (EBS snapshots). PostgreSQL illustrations refer to v18 documentation for physical backup and verification; pg_restore current page is cited for its stable archive listing interface. AWS capabilities vary by Region, resource type and engine. CISA guidance supports ransomware recovery hygiene only. Three publicly visible report excerpts corroborate themes; no candidate source represents a guaranteed interview question.
+
+[References](../interview-questions/sre-recovery.md#references).
+
 ## Availability and scalability expansion · 2026-12-31
 
 Verified official AWS health checks and retries/backoff, Google SRE SLO, overload, cascading failures and testing, Kubernetes topology spread, HPA, deployment and probe docs. Microsoft Architecture Center breaker/bulkhead pages opened with authorization banner but article content visible in indexed summary; Google cascading failure complements. E82 public candidate account on fault-tolerant database and variable-load design; original AV101 answer not quoted. 13 distinct primary references in the chapter. Existing [E82](INTERVIEW-EXPERIENCES.md#e82) is a broad candidate theme.
