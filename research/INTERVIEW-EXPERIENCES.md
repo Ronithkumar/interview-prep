@@ -489,3 +489,9 @@ Directly opened. Candidate describes database fault tolerance and variable-load 
 [Reddit · AWS debugging scenarios discussion](https://www.reddit.com/r/devops/comments/1fs9y2h) · accessed 2026-12-31. A commenter describing recent junior technical interviews recommends explaining CloudTrail versus CloudWatch and an example of using both to troubleshoot. AO302 is an original evidence-correlation exercise inspired by the reported advice.
 
 **Evidence limits:** public interview anecdotes and anonymous comments are not independently verified or frequency estimates. No gated content accessed. Technical answers and incidents are documentation-based expansions, not candidate claims of personal experience.
+
+### E87
+Pavan Reddy Cheedeti — self-reported candidate discussion of AWS CI/CD and deployment configuration files.
+Source: https://www.linkedin.com/posts/pavan-reddy-cheedeti-918237281_aws-devops-terraform-activity-7422651901051129857-gZua (accessed 2026-12-31). Questions and spoken answers here are independently written; original post wording is not reproduced.
+
+#

@@ -573,9 +573,24 @@ Expanded · **66 primary questions** including 17 scenarios. [Operational runboo
 
 ### 25. [AWS delivery services](../interview-questions/aws-delivery.md)
 
-Focused round · [Opening question](../interview-questions/aws-delivery.md#basic) · [Incident](../interview-questions/aws-delivery.md#scenario)
+Expanded · **65 primary questions** including 17 scenarios. [Operational runbooks](../cheatsheets/aws-delivery.md) · [4 labs](../interview-questions/aws-delivery-scenarios-and-tricky.md#labs).
 
-The build succeeds but deployment fails. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 19 |
+| Advanced | 7 |
+| Scenarios | 17 |
+| Tricky | 14 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| AWS pipeline architecture, source and execution | [Study](../interview-questions/aws-delivery.md#ad101) |
+| Build projects, artifacts, runtime and security | [Study](../interview-questions/aws-delivery.md#ad103) |
+| Deployment contracts, strategies and recovery | [Study](../interview-questions/aws-delivery.md#ad105) |
+| Cross-account and Region delivery, telemetry and costs | [Study](../interview-questions/aws-delivery.md#ad303) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-delivery-services-expansion).
 
 ## Infrastructure
 
