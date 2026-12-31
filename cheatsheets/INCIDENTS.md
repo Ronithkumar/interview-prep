@@ -230,7 +230,28 @@
 - [A workflow logs a credential even though masking was expected. What next?](github-actions.md#case-ga409)
 - [A workflow_run job downloads artifacts from an untrusted PR. What should happen?](github-actions.md#case-ga410)
 
-- [The final image exits but the builder works. What do you check?](../interview-questions/docker.md#scenario)
+### Docker incidents
+
+- [The final image exits but the builder works. What do you check?](docker.md#case-dk401)
+- [A container exits immediately with code 0. Is it broken?](docker.md#case-dk402)
+- [A container repeatedly restarts with exit 137. How do you diagnose it?](docker.md#case-dk403)
+- [A container is running but marked unhealthy. What do you investigate?](docker.md#case-dk404)
+- [A service stops slowly and is eventually killed. What should you inspect?](docker.md#case-dk405)
+- [CI can build an image, but the production host pulls an old revision. What would you verify?](docker.md#case-dk406)
+- [A private image cannot be pulled: unauthorized, denied or not found. What do you do?](docker.md#case-dk407)
+- [The build is slow after a small source change. Where do you start?](docker.md#case-dk408)
+- [A container adds hundreds of MB to the image despite deleting build files. What is the cause?](docker.md#case-dk409)
+- [A container works locally but fails on ARM production with exec format error. What next?](docker.md#case-dk410)
+- [An API is running but clients cannot reach host port 8080. How do you isolate it?](docker.md#case-dk411)
+- [An API can reach the database only through a hard-coded IP, then fails after recreation. Why?](docker.md#case-dk412)
+- [After deployment, the API starts with an empty database. What is your response?](docker.md#case-dk413)
+- [A bind mount makes the executable disappear or creates a permissions problem. What would you check?](docker.md#case-dk414)
+- [A Docker host unexpectedly runs out of disk. What is safe to check first?](docker.md#case-dk415)
+- [Compose starts the API before its database is ready. How do you fix it?](docker.md#case-dk416)
+- [A service logs nothing despite errors. What can explain it?](docker.md#case-dk417)
+- [A secret was accidentally included in a Docker image. What do you do?](docker.md#case-dk418)
+- [A container reports permission denied talking to the Docker daemon. What is appropriate?](docker.md#case-dk419)
+- [A production update needs rollback after container startup fails, but the database schema changed. What now?](docker.md#case-dk420)
 
 - [Latency spikes every time workers scale. What next?](../interview-questions/docker-internals.md#scenario)
 

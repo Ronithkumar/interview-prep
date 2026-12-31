@@ -264,9 +264,28 @@ Expanded · **42 primary questions** including 10 scenarios. [Operational runboo
 
 ### 11. [Docker](../interview-questions/docker.md)
 
-Focused round · [Opening question](../interview-questions/docker.md#basic) · [Incident](../interview-questions/docker.md#scenario)
+Expanded · **92 primary questions** including 20 scenarios. [Operational runbooks](../cheatsheets/docker.md) · [3 labs](../interview-questions/docker-scenarios-and-tricky.md#labs).
 
-The final image exits but the builder works. What do you check?
+| Study area | Questions |
+| --- | --- |
+| Basic | 25 |
+| Intermediate | 19 |
+| Advanced | 9 |
+| Scenarios | 20 |
+| Tricky | 19 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Container fundamentals, lifecycle and isolation | [Study](../interview-questions/docker.md#dk101) |
+| Images, layers, registries and artifact identity | [Study](../interview-questions/docker.md#dk106) |
+| Dockerfiles, builds and release artifacts | [Study](../interview-questions/docker.md#dk109) |
+| Network models, discovery and publishing | [Study](../interview-questions/docker.md#dk115) |
+| Storage, mounts and recovery | [Study](../interview-questions/docker.md#dk118) |
+| Compose and runtime configuration | [Study](../interview-questions/docker.md#dk121) |
+| Runtime health, lifecycle and operations | [Study](../interview-questions/docker.md#dk123) |
+| Security and trust boundary | [Study](../interview-questions/docker.md#dk125) |
+
+[Technical audit](TECHNICAL-AUDIT.md#docker-expansion).
 
 ### 12. [Container internals](../interview-questions/docker-internals.md)
 

@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Docker expansion
+
+- Expanded five focused prompts to 92 primary questions: [53 concepts](interview-questions/docker.md) and [20 scenarios plus 19 tricky questions](interview-questions/docker-scenarios-and-tricky.md).
+- Added [20 incident cards](cheatsheets/docker.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Reviewed 56 official URL destinations and candidate reports (five new). Thirteen offline synthetic assertions and shell syntax checks of all 20 probe blocks passed; Docker/Podman unavailable so no live container operations.
+- Total: 1133 primary prompts; 34 focused rounds remain.
+
 ## 2026-12-31 · GitHub Actions expansion
 
 - Expanded five focused prompts to 42 primary questions: [25 concepts](interview-questions/github-actions.md) and [10 scenarios plus 7 tricky questions](interview-questions/github-actions-scenarios-and-tricky.md).

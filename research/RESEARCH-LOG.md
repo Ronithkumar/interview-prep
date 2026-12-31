@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Docker expansion · 2026-12-31
+
+Directly opened 56 primary Docker, OCI and related official reference URLs, including original X11, Z21, X46, X61, Y1 and Y2 sources. Existing candidate references [E1](INTERVIEW-EXPERIENCES.md#e1), [E8](INTERVIEW-EXPERIENCES.md#e8), [E22](INTERVIEW-EXPERIENCES.md#e22) retained; new [E51–E55](INTERVIEW-EXPERIENCES.md#e51) are separately indexed first-person themes. Candidate reports are anecdotal and actual questions/scenarios here are original. Docker features vary by operating system, daemon, Compose and BuildKit version.
+
+[References](../interview-questions/docker.md#references).
+
 ## GitHub Actions expansion · 2026-12-31
 
 Retrieved 22 official GitHub documentation destinations successfully; redirected links updated to observed canonical targets. Opened current concurrency documentation, including default single pending behavior, optional queue: max and incompatibility with cancel-in-progress: true. Existing [E48](INTERVIEW-EXPERIENCES.md#e48) supports the tool/pipeline theme, not a claim of exact question wording. The new prompts are documentation-based or original on a reported broad topic.

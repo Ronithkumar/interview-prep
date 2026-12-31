@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Docker expansion
+
+Reviewed 2026-12-31 from main 46cd0b09ac93b228d0fd97268bf1c9512f101e44. Preserved five prior prompts and legacy entry links. Added 87 primary prompts: 25 Basic, 19 Intermediate, 9 Advanced, 20 scenarios and 19 tricky.
+
+Re-ran the supplied Python fixture: 13 synthetic assertions for exits/OOM evidence, artifact digest, mounted dataset and publish mappings. All 20 incident probe command blocks passed bash -n (syntax check only; no Docker CLI calls). No Docker or Podman executable was installed; live Engine/BuildKit/Compose labs not executed. Prior Docker production guide and anchors remain unchanged; new incident cards appended. No AWS, registry, production host or real application operations.
+
 ## GitHub Actions expansion
 
 Reviewed 2026-12-31 from main 2f71dd6fa51be0ceb22e79bdbf59b4d350734f8b. Preserved five prior prompts and legacy entry links. Added 37 primary prompts: 8 Basic, 10 Intermediate, 7 Advanced, 10 scenarios and 7 tricky.
