@@ -882,9 +882,23 @@ Expanded · **50 primary questions** including 12 scenarios. [Operational runboo
 
 ### 40. [Nginx and reverse proxies](../interview-questions/nginx.md)
 
-Focused round · [Opening question](../interview-questions/nginx.md#basic) · [Incident](../interview-questions/nginx.md#scenario)
+Expanded · **32 primary questions** including 7 scenarios. [Operational runbooks](../cheatsheets/nginx.md) · [2 labs](../interview-questions/nginx-scenarios-and-tricky.md#labs).
 
-Nginx starts returning 504. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 8 |
+| Advanced | 4 |
+| Scenarios | 7 |
+| Tricky | 5 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Proxy foundations and request flow | [Study](../interview-questions/nginx.md#ng101) |
+| Routing, connections and traffic behavior | [Study](../interview-questions/nginx.md#ng201) |
+| Retries, caching and diagnostic timing | [Study](../interview-questions/nginx.md#ng301) |
+
+[Technical audit](TECHNICAL-AUDIT.md#nginx-and-reverse-proxies-expansion).
 
 ### 41. [FinOps](../interview-questions/cloud-cost.md)
 

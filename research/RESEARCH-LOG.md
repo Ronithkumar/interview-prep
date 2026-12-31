@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Nginx and reverse proxies expansion · 2026-12-31
+
+Reviewed 18 official primary reference destinations: 17 retrieved directly and RFC 9110 opened via public web index. Prior X40/N5/N18 retained; contemporary Nginx 1.27.3 dynamic DNS support and 1.29.7 keepalive/default proxy changes checked against official module docs. No new exact candidate question evidence verified.
+
+[References](../interview-questions/nginx.md#references).
+
 ## Python for DevOps expansion · 2026-12-31
 
 38 official Python, GNU/Linux manual, Requests, urllib3, PyYAML, AWS SDK and IETF sources verified by opening. Original X42 SUB and B18 TIMEOUT preserved. Five candidate/community reports opened and separately attributed.

@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Nginx and reverse proxies expansion
+
+Reviewed 2026-12-31 from main ad8687def1c035f90c755effff1879669260aa66. Preserved five prior prompts and legacy entry links. Added 27 primary prompts: 8 Basic, 8 Intermediate, 4 Advanced, 7 scenarios and 5 tricky.
+
+Nine local synthetic URI-prefix, timeout classification and retry-contract assertions passed. Nginx binary unavailable; no real proxy routing, TLS, backend request, application mutation or live upstream tested. The simplified arithmetic/decisions are not server implementation tests.
+
 ## Python for DevOps expansion
 
 Reviewed 2026-12-31 from main 956fcba5bb3378d785cfe1b1738b123a5fc21339. Preserved five prior prompts and legacy entry links. Added 57 primary prompts: 10 Basic, 20 Intermediate, 7 Advanced, 12 scenarios and 13 tricky.

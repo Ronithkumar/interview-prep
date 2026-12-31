@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Nginx and reverse proxies](nginx.md)
 - [Python for DevOps](python.md)
 - [FinOps and cloud cost](cloud-cost.md)
 - [Databases](databases.md)
@@ -85,6 +86,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Nginx and reverse proxies](nginx.md)
 - [Python for DevOps](python.md)
 - [FinOps and cloud cost](cloud-cost.md)
 - [Databases](databases.md)

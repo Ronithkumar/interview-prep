@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Nginx and reverse proxies expansion
+
+- Expanded five focused prompts to 32 primary questions: [20 concepts](interview-questions/nginx.md) and [7 scenarios plus 5 tricky questions](interview-questions/nginx-scenarios-and-tricky.md).
+- Added [7 incident cards](cheatsheets/nginx.md) and 2 labs. Retained the earlier prompts and legacy links.
+- Reviewed 18 official source destinations and passed nine local synthetic URI/timeout/retry checks; no Nginx binary or live proxy operations.
+- Total: 2738 primary prompts; 3 focused rounds remain.
+
 ## 2026-12-31 · Python for DevOps expansion
 
 - Expanded five focused prompts to 62 primary questions: [37 concepts](interview-questions/python.md) and [12 scenarios plus 13 tricky questions](interview-questions/python-scenarios-and-tricky.md).

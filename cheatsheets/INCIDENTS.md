@@ -716,7 +716,15 @@
 - [A release doubles database connections even though traffic is flat. What do you check?](databases.md#case-db411)
 - [Database deadlocks increase after introducing parallel workers. How do you respond?](databases.md#case-db412)
 
-- [Nginx starts returning 504. What next?](../interview-questions/nginx.md#scenario)
+### Nginx and reverse proxies incidents
+
+- [Nginx starts returning 504. What next?](nginx.md#case-ng401)
+- [Nginx returns 502 immediately after deploying a new backend. How do you respond?](nginx.md#case-ng402)
+- [A new location rule causes only /api paths to return 404. What next?](nginx.md#case-ng403)
+- [WebSocket connects but disconnects regularly after idle time. What do you inspect?](nginx.md#case-ng404)
+- [A new certificate was installed but clients still see the old one. What do you check?](nginx.md#case-ng405)
+- [Users behind a proxy all hit a request-rate limit. What do you investigate?](nginx.md#case-ng406)
+- [Clients receive stale cached HTML after release. How do you respond?](nginx.md#case-ng407)
 
 ### FinOps and cloud cost incidents
 
