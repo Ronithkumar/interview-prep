@@ -800,9 +800,23 @@ Expanded · **56 primary questions** including 12 scenarios. [Operational runboo
 
 ### 36. [Incident management and RCA](../interview-questions/sre-incidents.md)
 
-Focused round · [Opening question](../interview-questions/sre-incidents.md#basic) · [Incident](../interview-questions/sre-incidents.md#scenario)
+Expanded · **55 primary questions** including 12 scenarios. [Operational runbooks](../cheatsheets/sre-incidents.md) · [4 labs](../interview-questions/sre-incidents-scenarios-and-tricky.md#labs).
 
-Several engineers want to change production at once. What do you do?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 17 |
+| Advanced | 6 |
+| Scenarios | 12 |
+| Tricky | 12 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Incident roles, severity and coordination | [Study](../interview-questions/sre-incidents.md#ir101) |
+| Evidence, diagnosis and safe service recovery | [Study](../interview-questions/sre-incidents.md#ir107) |
+| Postmortems, causal analysis and follow-up | [Study](../interview-questions/sre-incidents.md#ir106) |
+
+[Technical audit](TECHNICAL-AUDIT.md#incident-management-and-rca-expansion).
 
 ### 37. [Backups and disaster recovery](../interview-questions/sre-recovery.md)
 

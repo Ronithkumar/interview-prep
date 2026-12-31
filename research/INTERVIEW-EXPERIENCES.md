@@ -531,3 +531,25 @@ Arunkumar P — self-reported summary of multiple DevOps/SRE interviews, highlig
 [Public candidate account](https://www.linkedin.com/posts/arunkumar-p-935b291aa_devops-sre-observability-activity-7402277553098399745-ov68) · accessed 2026-12-31.
 
 Original practice prompts and answers independently written; no frequency or employer claims.
+
+## E96
+Sachin Kumar Merugune — self-reported SRE interview with incident management, operational decision-making and RCA.
+[Public candidate account](https://www.linkedin.com/posts/sachin-merugune_sre-devops-kubernetes-activity-7468134491794898944-tODA) · accessed 2026-12-31.
+
+## E97
+Unnam Charanchowdary — self-reported proactive monitoring interview with missed alerts, downtime, latency and incident analysis.
+[Public candidate account](https://www.linkedin.com/posts/unnam-charanchowdary-181151247_salesforce-sre-devops-activity-7462732889823023107-B_ca) · accessed 2026-12-31.
+
+## E98
+Venkata Ramana — self-reported platform engineering interview discussing peak-hour application latency, incident lifecycle and RCA.
+[Public candidate account](https://www.linkedin.com/posts/drvenky9_platformengineering-sre-devops-activity-7472585025641873410-awZf) · accessed 2026-12-31.
+
+## E99
+Sudheer Medaramettla — self-reported SRE interview discussing incident, problem and change management, RCA and impact.
+[Public candidate account](https://www.linkedin.com/posts/sudheer-medaramettla-073556117_devops-sitereliabilityengineer-sre-activity-7351230477812293634-4VH7) · accessed 2026-12-31.
+
+## E100
+Anonymous r/sre discussion — participant's description of an interview troubleshooting roleplay; not employer-confirmed.
+[Public candidate account](https://www.reddit.com/r/sre/comments/1byt7bi) · accessed 2026-12-31.
+
+No frequency estimates. Questions and practice incidents independently written, not actual incident ownership claims.

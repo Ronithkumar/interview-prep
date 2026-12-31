@@ -661,7 +661,20 @@
 - [A teammate suggests excluding failed requests from the denominator. What would you say?](sre.md#case-sr411)
 - [The same alert keeps firing after an incident is marked resolved. What next?](sre.md#case-sr412)
 
-- [Several engineers want to change production at once. What do you do?](../interview-questions/sre-incidents.md#scenario)
+### Incident management and RCA incidents
+
+- [Several engineers want to change production at once. What do you do?](sre-incidents.md#case-ir401)
+- [An API begins returning widespread 5xx errors. How do you lead the investigation?](sre-incidents.md#case-ir402)
+- [Users report latency during peak hours but no alert has fired. What next?](sre-incidents.md#case-ir403)
+- [A recent deployment is suspected, but database migrations are irreversible. What now?](sre-incidents.md#case-ir404)
+- [Your shift is ending while a severe outage is still active. What do you do?](sre-incidents.md#case-ir405)
+- [Two alerts appear in different services at the same time. How do you decide if they are connected?](sre-incidents.md#case-ir406)
+- [A dependency team says its dashboard is green but your users still fail. What do you do?](sre-incidents.md#case-ir407)
+- [A recurring incident recovers after restarting a service every week. How do you stop recurrence?](sre-incidents.md#case-ir408)
+- [A manager asks for an exact restoration ETA before the cause is known. What do you say?](sre-incidents.md#case-ir409)
+- [A dashboard seems recovered but backlog and failed transactions remain. Can you close the incident?](sre-incidents.md#case-ir410)
+- [The RCA says human error caused the incident. What would you improve?](sre-incidents.md#case-ir411)
+- [You suspect customer data was modified incorrectly during an outage. What now?](sre-incidents.md#case-ir412)
 
 - [The backup succeeded but a restore fails. What next?](../interview-questions/sre-recovery.md#scenario)
 

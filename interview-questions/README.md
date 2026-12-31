@@ -76,6 +76,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Secrets and certificates · 45** · [Read concepts](devsecops-secrets.md) · [Practice scenarios and tricky](devsecops-secrets-scenarios-and-tricky.md) · [Debug](../cheatsheets/devsecops-secrets.md)
 
+**Incident management and RCA · 55** · [Read concepts](sre-incidents.md) · [Practice scenarios and tricky](sre-incidents-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre-incidents.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -86,7 +88,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Platform engineering](platform-engineering.md)
 - [Python automation](python.md)
 - [Availability and scalability](sre-availability.md)
-- [Incident management and RCA](sre-incidents.md)
 - [Backups and disaster recovery](sre-recovery.md)
 - [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)

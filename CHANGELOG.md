@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Incident management and RCA expansion
+
+- Expanded five focused prompts to 55 primary questions: [31 concepts](interview-questions/sre-incidents.md) and [12 scenarios plus 12 tricky questions](interview-questions/sre-incidents-scenarios-and-tricky.md).
+- Added [12 incident cards](cheatsheets/sre-incidents.md) and 4 labs. Retained the earlier prompts and legacy links.
+- Preserve original five prompts and links plus related chapters. Supplement SRE fundamentals instead of duplicating objective formulas.
+- Total: 2495 primary prompts; 9 focused rounds remain.
+
 ## 2026-12-31 · Secrets and certificates expansion
 
 - Expanded five focused prompts to 45 primary questions: [29 concepts](interview-questions/devsecops-secrets.md) and [9 scenarios plus 7 tricky questions](interview-questions/devsecops-secrets-scenarios-and-tricky.md).

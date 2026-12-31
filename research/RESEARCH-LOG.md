@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Incident management and RCA expansion · 2026-12-31
+
+21 distinct official or primary authoritative sources checked during drafting. Original X36=INC, X35=SLO, E11=TRO (technical reading, not a candidate theme). Five public candidate accounts opened. No frequency claims.
+
+[References](../interview-questions/sre-incidents.md#references).
+
 ## Secrets and certificates expansion · 2026-12-31
 
 Opened OWASP secrets guidance, RFC 9525 service identity, OpenSSL 3.0 s_client/verify/x509, AWS Secrets Manager/rotation and SSM Parameter Store, Kubernetes Secret/good practices, External Secrets Operator, cert-manager Certificate docs and GitHub secure use. Current IETF RFC 9846 (July 2026) obsoletes RFC 8446; cite latest. Candidate E29 includes TLS handshake in reported CSA preparation syllabus, not exact interview prompting. 14 distinct official technical sources reviewed. Existing [E29](INTERVIEW-EXPERIENCES.md#e29) gives a broad TLS interview theme.
