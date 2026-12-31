@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## CI/CD expansion
+
+Reviewed 2026-12-31 from main 3d5e57822ee294a43dff9e2f51e55a44ffd0eae3. Retained all five former prompts, original chapter filename and former links. Added 44 original prompts, yielding ten Basic, 11 Intermediate, eight Advanced, 12 scenarios and eight tricky questions. Reviewed 17 official sources and opened candidate accounts [E1](INTERVIEW-EXPERIENCES.md#e1) and [E48](INTERVIEW-EXPERIENCES.md#e48).
+
+The synthetic fixture passed 11 assertions: one eligible gate, and blocks for mismatched digest, stale target, missing approval, skipped test and missing required check. Canary examples halted on excessive errors, allowed further checks in the passing example, held on sparse or absent samples and rejected invalid counts. These are illustrative policy mechanics; they are not a live deployment controller, atomic update or statistical model. No hosted CI, real credential use, production traffic, migration or rollback was executed. The fourth lab is a tabletop not independently facilitated.
+
 ## YAML and JSON expansion
 
 Reviewed 2026-12-31 based on main c1e49b353ac69535b77aea3d5b0dcd3bdbe93c4f. Retained all five focused prompts, former filename and legacy section anchors. Added 27 original questions: resulting six Basic, eight Intermediate, six Advanced, seven scenarios and five tricky questions. Reviewed 12 primary references; no exact candidate question evidence was claimed.

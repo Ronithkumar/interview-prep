@@ -199,9 +199,26 @@ Local PyYAML and JSON Schema fixtures exercised; no live target API or admission
 
 ### 8. [CI/CD](../interview-questions/cicd.md)
 
-Focused round · [Opening question](../interview-questions/cicd.md#basic) · [Incident](../interview-questions/cicd.md#scenario)
+Expanded · **49 primary questions** including 12 scenarios. [Operational runbooks](../cheatsheets/cicd.md) · [Four labs](../interview-questions/cicd-scenarios-and-tricky.md#labs).
 
-Staging passed but production failed. Where do you start?
+| Study area | Questions |
+| --- | --- |
+| Basic | 10 |
+| Intermediate | 11 |
+| Advanced | 8 |
+| Scenarios | 12 |
+| Tricky | 8 |
+
+| Skill | Explain | Investigate |
+| --- | --- | --- |
+| Pipeline design | [End to end](../interview-questions/cicd.md#cd101) | [First failed stage](../interview-questions/cicd-scenarios-and-tricky.md#cd402) |
+| Test evidence | [Quality gate](../interview-questions/cicd.md#cd110) | [Flaky tests](../interview-questions/cicd-scenarios-and-tricky.md#cd409) |
+| Identity | [Federation](../interview-questions/cicd.md#cd204) | [Authentication failure](../interview-questions/cicd-scenarios-and-tricky.md#cd406) |
+| Progressive release | [Canary criteria](../interview-questions/cicd.md#cd302) | [Candidate errors](../interview-questions/cicd-scenarios-and-tricky.md#cd404) |
+| Artifact integrity | [Provenance](../interview-questions/cicd.md#cd304) | [Digest discrepancy](../interview-questions/cicd-scenarios-and-tricky.md#cd410) |
+| Concurrency | [Stale promotion](../interview-questions/cicd.md#cd301) | [Older deployment](../interview-questions/cicd-scenarios-and-tricky.md#cd403) |
+
+Synthetic release gates and canary classification exercised; real CI/CD controller behavior and failure tabletop remain unverified. [Audit](TECHNICAL-AUDIT.md#cicd-expansion).
 
 ### 9. [Jenkins](../interview-questions/jenkins.md)
 

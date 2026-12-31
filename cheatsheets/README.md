@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [CI/CD](cicd.md)
 - [YAML and JSON](build-tools-configuration.md)
 - [Builds and artifacts](build-tools.md)
 - [DevOps and SDLC](devops-fundamentals.md)
@@ -55,6 +56,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [CI/CD](cicd.md)
 - [YAML and JSON](build-tools-configuration.md)
 - [Builds and artifacts](build-tools.md)
 - [DevOps and SDLC](devops-fundamentals.md)
