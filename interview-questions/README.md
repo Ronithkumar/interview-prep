@@ -82,12 +82,13 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Backups and disaster recovery · 42** · [Read concepts](sre-recovery.md) · [Practice scenarios and tricky](sre-recovery-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre-recovery.md)
 
+**Databases · 50** · [Read concepts](databases.md) · [Practice scenarios and tricky](databases-scenarios-and-tricky.md) · [Debug](../cheatsheets/databases.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
 
 - [FinOps](cloud-cost.md)
-- [Databases](databases.md)
 - [Nginx and reverse proxies](nginx.md)
 - [Platform engineering](platform-engineering.md)
 - [Python automation](python.md)

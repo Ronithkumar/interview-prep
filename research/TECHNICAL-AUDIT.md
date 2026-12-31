@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Databases expansion
+
+Reviewed 2026-12-31 from main fc17c2b77672c6c08abd5865ca8e73ce24602dcb. Preserved five prior prompts and legacy entry links. Added 45 primary prompts: 10 Basic, 12 Intermediate, 6 Advanced, 12 scenarios and 10 tricky.
+
+PASS: 14 offline fixture assertions across four labs. PASS: 12 bash syntax checks for print-only SQL probes. PASS: unique IDs, row schema, group coverage, original five prompts and source key resolution. SQLite in-memory only; PostgreSQL probes are illustrative, checked for documented semantics but not executed. No external databases, credentials, production data, DDL, live queries or GitHub writes.
+
 ## Backups and disaster recovery expansion
 
 Reviewed 2026-12-31 from main 54b1e5f5ab4218d94f931b98c24f574bdc32d955. Preserved five prior prompts and legacy entry links. Added 37 primary prompts: 9 Basic, 11 Intermediate, 5 Advanced, 8 scenarios and 9 tricky.

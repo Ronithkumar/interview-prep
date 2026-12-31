@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Databases expansion
+
+- Expanded five focused prompts to 50 primary questions: [28 concepts](interview-questions/databases.md) and [12 scenarios plus 10 tricky questions](interview-questions/databases-scenarios-and-tricky.md).
+- Added [12 incident cards](cheatsheets/databases.md) and 4 labs. Retained the earlier prompts and legacy links.
+- Additive database fundamentals expansion, retaining original five prompts and original official references. Covers engine-neutral decision-making and PostgreSQL-specific read-only probes; avoids duplicating AWS RDS and detailed recovery coverage.
+- Total: 2616 primary prompts; 6 focused rounds remain.
+
 ## 2026-12-31 · Backups and disaster recovery expansion
 
 - Expanded five focused prompts to 42 primary questions: [25 concepts](interview-questions/sre-recovery.md) and [8 scenarios plus 9 tricky questions](interview-questions/sre-recovery-scenarios-and-tricky.md).

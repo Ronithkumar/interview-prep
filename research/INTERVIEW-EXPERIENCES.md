@@ -567,3 +567,11 @@ Chandu Kuttuboina: public first-person report of an internal DevOps interview, m
 https://www.linkedin.com/posts/chandu-kuttuboina-995544253_devops-terraform-aws-activity-7392446659479105536-IBIg
 
 Accessed 2026-12-31 through public search excerpts. Full posts may require sign-in and were not relied upon beyond the visible excerpts. No employer confirmed and no frequency claim is made. The AWS and PostgreSQL references are technical sources; the candidate posts are topic evidence, not technical authority.
+
+## E104
+A public related-post section on LinkedIn reports a Brillio DevOps interview round about database CPU, capacity, connection interruption, failover and read scaling. Used as theme evidence for original database-engine-neutral questions. [Public page containing report](https://www.linkedin.com/posts/amankg1_deloitte-interview-experience-position-activity-7359091611995160576-OIFW) · accessed 2026-12-31.
+
+## E105
+A visible Chaitanya Kumar Reddy comment describes a Happiest Minds DevOps/application-support interview including SQL joins, database connectivity and monitoring. Used as a broad interview theme, not an exact question reproduction or independent employer verification. [Public page containing report](https://www.linkedin.com/posts/abhishek-kumar-singh-02208a153_devops-cloudcomputing-aws-activity-7379380115954257920-J-Sk) · accessed 2026-12-31.
+
+Candidate reports describe anecdotal themes and not frequency statistics; technical answers rely on official documentation.

@@ -240,6 +240,12 @@
 
 4 learning topics · 3 incident areas · [4 labs](interview-questions/sre-recovery-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/sre-recovery.md#quick-revision).
 
+### 39. Databases · 50 questions
+
+[Read concepts](interview-questions/databases.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/databases-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/databases.md)
+
+4 learning topics · 3 incident areas · [4 labs](interview-questions/databases-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/databases.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -251,11 +257,12 @@
 - [Prometheus and Grafana](interview-questions/monitoring.md)
 
 
-- [Databases](interview-questions/databases.md) · [Nginx](interview-questions/nginx.md) · [FinOps](interview-questions/cloud-cost.md) · [Python](interview-questions/python.md)
+- [Nginx](interview-questions/nginx.md) · [FinOps](interview-questions/cloud-cost.md) · [Python](interview-questions/python.md)
 - [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [Databases](cheatsheets/databases.md)
 - [Backups and disaster recovery](cheatsheets/sre-recovery.md)
 - [Availability and scalability](cheatsheets/sre-availability.md)
 - [Incident management and RCA](cheatsheets/sre-incidents.md)
