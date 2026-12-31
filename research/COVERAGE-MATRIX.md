@@ -725,9 +725,23 @@ The Collector runs but traces disappear. What next?
 
 ### 33. [DevSecOps](../interview-questions/devsecops.md)
 
-Focused round · [Opening question](../interview-questions/devsecops.md#basic) · [Incident](../interview-questions/devsecops.md#scenario)
+Expanded · **45 primary questions** including 9 scenarios. [Operational runbooks](../cheatsheets/devsecops.md) · [1 labs](../interview-questions/devsecops-scenarios-and-tricky.md#labs).
 
-A dependency gate blocks an urgent fix. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 12 |
+| Intermediate | 12 |
+| Advanced | 4 |
+| Scenarios | 9 |
+| Tricky | 8 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Secure delivery and testing fundamentals | [Study](../interview-questions/devsecops.md#ds101) |
+| Vulnerability management and policy | [Study](../interview-questions/devsecops.md#ds201) |
+| Artifact integrity and CI runtime security | [Study](../interview-questions/devsecops.md#ds205) |
+
+[Technical audit](TECHNICAL-AUDIT.md#devsecops-expansion).
 
 ### 34. [Secrets and certificates](../interview-questions/devsecops-secrets.md)
 

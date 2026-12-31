@@ -204,6 +204,12 @@
 
 4 learning topics · 2 incident areas · [4 labs](interview-questions/sre-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/sre.md#quick-revision).
 
+### 33. DevSecOps · 45 questions
+
+[Read concepts](interview-questions/devsecops.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/devsecops-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/devsecops.md)
+
+3 learning topics · 2 incident areas · [1 labs](interview-questions/devsecops-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/devsecops.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -213,13 +219,14 @@
 ## Operations and design
 
 - [Prometheus and Grafana](interview-questions/monitoring.md) · [OpenTelemetry](interview-questions/observability.md)
-- [DevSecOps](interview-questions/devsecops.md) · [Secrets and certificates](interview-questions/devsecops-secrets.md)
+- [Secrets and certificates](interview-questions/devsecops-secrets.md)
 - [Incidents and RCA](interview-questions/sre-incidents.md) · [Recovery](interview-questions/sre-recovery.md) · [Availability](interview-questions/sre-availability.md)
 - [Databases](interview-questions/databases.md) · [Nginx](interview-questions/nginx.md) · [FinOps](interview-questions/cloud-cost.md) · [Python](interview-questions/python.md)
 - [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [DevSecOps](cheatsheets/devsecops.md)
 - [SRE](cheatsheets/sre.md)
 - [Log aggregation](cheatsheets/logging.md)
 - [AWS delivery services](cheatsheets/aws-delivery.md)

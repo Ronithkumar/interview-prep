@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## DevSecOps expansion · 2026-12-31
+
+Opened NIST SSDF SP800-218 final v1.1, OWASP DevSecOps and secrets guidance, GitHub secure-use reference, SLSA approved v1.2, Sigstore verification, Trivy vulnerability and misconfiguration, CycloneDX SBOM, FIRST CVSS v4.0. CISA KEV catalog itself inaccessible to web tool; checked publicly indexed official CISA CPG checklist and VEX guidance. E60 candidate self-report evidence only. Security examples are original and defensive. 12 primary reference destinations reviewed (CISA catalog itself unavailable; source guidance used instead). Existing [E60](INTERVIEW-EXPERIENCES.md#e60) is broad candidate evidence.
+
+[References](../interview-questions/devsecops.md#references).
+
 ## SRE expansion · 2026-12-31
 
 24 unique official/primary documentation URLs verified during drafting (Google SRE Book and Workbook, Prometheus, DORA). Original X35 and X1 retained as SLO and DORA. All five public candidate reports opened; no gated reports or unsupported frequency claims.

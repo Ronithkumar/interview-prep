@@ -70,6 +70,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **SRE · 56** · [Read concepts](sre.md) · [Practice scenarios and tricky](sre-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre.md)
 
+**DevSecOps · 45** · [Read concepts](devsecops.md) · [Practice scenarios and tricky](devsecops-scenarios-and-tricky.md) · [Debug](../cheatsheets/devsecops.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -77,7 +79,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [FinOps](cloud-cost.md)
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)
-- [DevSecOps](devsecops.md)
 - [Nginx and reverse proxies](nginx.md)
 - [OpenTelemetry](observability.md)
 - [Platform engineering](platform-engineering.md)

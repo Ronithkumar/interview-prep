@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [DevSecOps](devsecops.md)
 - [SRE](sre.md)
 - [Log aggregation](logging.md)
 - [AWS delivery services](aws-delivery.md)
@@ -76,6 +77,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [DevSecOps](devsecops.md)
 - [SRE](sre.md)
 - [Log aggregation](logging.md)
 - [AWS delivery services](aws-delivery.md)

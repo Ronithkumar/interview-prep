@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · DevSecOps expansion
+
+- Expanded five focused prompts to 45 primary questions: [28 concepts](interview-questions/devsecops.md) and [9 scenarios plus 8 tricky questions](interview-questions/devsecops-scenarios-and-tricky.md).
+- Added [9 incident cards](cheatsheets/devsecops.md) and 1 labs. Retained the earlier prompts and legacy links.
+- DevSecOps focused round: 45 Q (28 concepts, 9 scenarios, 8 tricky), four synthetic offline checks; retained exact original five prompts.
+- Total: 2353 primary prompts; 12 focused rounds remain.
+
 ## 2026-12-31 · SRE expansion
 
 - Expanded five focused prompts to 56 primary questions: [32 concepts](interview-questions/sre.md) and [12 scenarios plus 12 tricky questions](interview-questions/sre-scenarios-and-tricky.md).
