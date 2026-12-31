@@ -144,6 +144,12 @@
 
 4 learning topics · 3 incident areas · [1 labs](interview-questions/helm-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/helm.md#quick-revision).
 
+### 23. AWS ECR, ECS and EKS · 67 questions
+
+[Read concepts](interview-questions/aws-containers.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-containers-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-containers.md)
+
+4 learning topics · 3 incident areas · [3 labs](interview-questions/aws-containers-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-containers.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -160,6 +166,7 @@
 
 ## Production cheatsheets
 
+- [AWS ECR, ECS and EKS](cheatsheets/aws-containers.md)
 - [Helm](cheatsheets/helm.md)
 - [Container internals](cheatsheets/docker-internals.md)
 - [AWS Route 53 and CloudFront](cheatsheets/aws-dns-cdn.md)

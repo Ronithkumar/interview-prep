@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS ECR, ECS and EKS expansion
+
+Reviewed 2026-12-31 from main 1bc1e322af657518095685e0836ff63782c9065e. Preserved five prior prompts and legacy entry links. Added 62 primary prompts: 8 Basic, 21 Intermediate, 7 Advanced, 17 scenarios and 14 tricky.
+
+Python 3 fixture: 17 synthetic assertions across three labs. All 17 scenario command sequences parsed with bash -n syntax-only. AWS CLI and kubectl not available in this environment; no AWS account, images, tasks, Pods, workloads, endpoints, credentials or infrastructure accessed or modified. No actual AWS IAM evaluation, image pull, deployment, routing or network test was performed. CLI/kubectl examples are documentation-based and not runtime tested.
+
 ## Helm expansion
 
 Reviewed 2026-12-31 from main 60bd3c7b6f9684317e3ac50a48182af23ca55540. Preserved five prior prompts and legacy entry links. Added 60 primary prompts: 15 Basic, 15 Intermediate, 8 Advanced, 13 scenarios and 14 tricky.
