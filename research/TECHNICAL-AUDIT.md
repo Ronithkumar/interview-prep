@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS EC2, EBS and AMIs expansion
+
+Reviewed 2026-12-31 from main 59f6d958d8055c11da289d42808d525d4f8a2790. Preserved five prior prompts and legacy entry links. Added 78 primary prompts: 12 Basic, 24 Intermediate, 10 Advanced, 19 scenarios and 18 tricky.
+
+Python 3 fixture: 15 synthetic assertions across three offline labs. All 19 incident command sequences parsed using bash -n (syntax-only, never executed). AWS CLI unavailable and no AWS account/instances/volumes were accessed, provisioned or modified. All AWS outputs and cloud operations remain documentation-based and untested in a real environment. The fixture models limited diagnosis gates only, not actual AWS service behavior.
+
 ## AWS VPC expansion
 
 Reviewed 2026-12-31 from main b7fd08c536c93069429f1382a6ca96605a7c4d77. Preserved five prior prompts and legacy entry links. Added 61 primary prompts: 13 Basic, 14 Intermediate, 8 Advanced, 17 scenarios and 14 tricky.

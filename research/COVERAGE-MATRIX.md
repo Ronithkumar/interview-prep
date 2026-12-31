@@ -353,9 +353,26 @@ Expanded · **84 primary questions** including 18 scenarios. [Operational runboo
 
 ### 17. [EC2, EBS and AMIs](../interview-questions/aws-ec2.md)
 
-Focused round · [Opening question](../interview-questions/aws-ec2.md#basic) · [Incident](../interview-questions/aws-ec2.md#scenario)
+Expanded · **83 primary questions** including 19 scenarios. [Operational runbooks](../cheatsheets/aws-ec2.md) · [3 labs](../interview-questions/aws-ec2-scenarios-and-tricky.md#labs).
 
-An instance is unreachable after a kernel update. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 12 |
+| Intermediate | 24 |
+| Advanced | 10 |
+| Scenarios | 19 |
+| Tricky | 18 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| EC2 fundamentals, machine identity and lifecycle | [Study](../interview-questions/aws-ec2.md#ec101) |
+| Secure guest access, IAM and metadata | [Study](../interview-questions/aws-ec2.md#ec109) |
+| Block storage, performance and expansion | [Study](../interview-questions/aws-ec2.md#ec107) |
+| Images, snapshots, encryption and recovery | [Study](../interview-questions/aws-ec2.md#ec111) |
+| Health, telemetry and burstable compute | [Study](../interview-questions/aws-ec2.md#ec201) |
+| Capacity, purchase models and cost decisions | [Study](../interview-questions/aws-ec2.md#ec221) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-ec2-ebs-and-amis-expansion).
 
 ### 18. [VPC](../interview-questions/aws-vpc.md)
 

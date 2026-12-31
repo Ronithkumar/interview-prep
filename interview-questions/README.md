@@ -34,6 +34,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS VPC · 66** · [Read concepts](aws-vpc.md) · [Practice scenarios and tricky](aws-vpc-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-vpc.md)
 
+**AWS EC2, EBS and AMIs · 83** · [Read concepts](aws-ec2.md) · [Practice scenarios and tricky](aws-ec2-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-ec2.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -42,7 +44,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [ECR, ECS and EKS](aws-containers.md)
 - [AWS delivery services](aws-delivery.md)
 - [Route 53 and CloudFront](aws-dns-cdn.md)
-- [EC2, EBS and AMIs](aws-ec2.md)
 - [AWS foundations](aws-foundations.md)
 - [Load balancing and Auto Scaling](aws-load-balancing.md)
 - [CloudWatch and CloudTrail](aws-observability.md)

@@ -96,6 +96,12 @@
 
 6 learning topics · 5 incident areas · [3 labs](interview-questions/aws-vpc-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-vpc.md#quick-revision).
 
+### 15. AWS EC2, EBS and AMIs · 83 questions
+
+[Read concepts](interview-questions/aws-ec2.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-ec2-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-ec2.md)
+
+6 learning topics · 4 incident areas · [3 labs](interview-questions/aws-ec2-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-ec2.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -112,6 +118,7 @@
 
 ## Production cheatsheets
 
+- [AWS EC2, EBS and AMIs](cheatsheets/aws-ec2.md)
 - [AWS VPC](cheatsheets/aws-vpc.md)
 - [AWS IAM](cheatsheets/aws-iam.md)
 - [GitHub Actions](cheatsheets/github-actions.md)

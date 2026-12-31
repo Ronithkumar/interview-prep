@@ -5,9 +5,9 @@
 Content baseline reviewed 2026-12-29. Reading-layout revision published and Git expansion reviewed 2026-12-31.
 
 - [x] Initial remote inspection. GitHub showed an empty repository. The first commit created a README on main.
-- [x] 14 expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165, Git 114, DevOps/SDLC 52, builds/artifacts 39, YAML/JSON 32, CI/CD 49, Jenkins 93, GitHub Actions 42, Docker 92, Kubernetes 101, AWS IAM 84 and AWS VPC 66. Their 1214 prompts include 268 incidents.
-- [x] 31 focused rounds with five prompts each. These add 155 prompts including 31 incidents.
-- [x] 16 production cheatsheets, a symptom index, three original SadServers-style drills, 61 core lab exercises and twelve mock rounds.
+- [x] 15 expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165, Git 114, DevOps/SDLC 52, builds/artifacts 39, YAML/JSON 32, CI/CD 49, Jenkins 93, GitHub Actions 42, Docker 92, Kubernetes 101, AWS IAM 84, AWS VPC 66 and AWS EC2, EBS and AMIs 83. Their 1297 prompts include 287 incidents.
+- [x] 30 focused rounds with five prompts each. These add 150 prompts including 30 incidents.
+- [x] 17 production cheatsheets, a symptom index, three original SadServers-style drills, 64 core lab exercises and twelve mock rounds.
 - [x] Technical source review, local documentation validation and selected isolated tests.
 - [x] Reorganized the existing Linux, Bash, Networking and Git pages into a topic-first reading pattern without adding or dropping questions during that layout revision. Each topic has visible answers, stable old anchors and direct difficulty links.
 - [ ] Promote focused rounds to full chapters with dedicated labs, expanded questions and independent review.
@@ -15,7 +15,7 @@ Content baseline reviewed 2026-12-29. Reading-layout revision published and Git 
 
 ## Expansion queue
 
-Expand and migrate **one subject at a time**. Use topic-first learning order with difficulty levels inside topics. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The 14 expanded chapters use this layout; former focused-round concept filenames may be retained for stable links. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
+Expand and migrate **one subject at a time**. Use topic-first learning order with difficulty levels inside topics. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The 15 expanded chapters use this layout; former focused-round concept filenames may be retained for stable links. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
 
 1. [x] **Linux** · [85 concepts](interview-questions/linux-concepts.md) · [30 scenarios and 25 tricky questions](interview-questions/linux-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/linux.md). All 34 prior IDs retained.
 2. [x] **Bash** · [85 concepts](interview-questions/bash-concepts.md) · [30 scenarios and 30 tricky questions](interview-questions/bash-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/bash.md). All 31 prior IDs retained. Eight labs and 49 new runnable examples.
@@ -31,10 +31,11 @@ Expand and migrate **one subject at a time**. Use topic-first learning order wit
 12. [x] **Kubernetes** · [57 concepts](interview-questions/kubernetes.md) · [23 scenarios and 21 tricky questions](interview-questions/kubernetes-scenarios-and-tricky.md) · [23 incident cards](cheatsheets/kubernetes.md). Five earlier prompts retained; 3 labs.
 13. [x] **AWS IAM** · [46 concepts](interview-questions/aws-iam.md) · [18 scenarios and 20 tricky questions](interview-questions/aws-iam-scenarios-and-tricky.md) · [18 incident cards](cheatsheets/aws-iam.md). Five earlier prompts retained; 2 labs.
 14. [x] **AWS VPC** · [35 concepts](interview-questions/aws-vpc.md) · [17 scenarios and 14 tricky questions](interview-questions/aws-vpc-scenarios-and-tricky.md) · [17 incident cards](cheatsheets/aws-vpc.md). Five earlier prompts retained; 3 labs.
-15. [ ] Continue through the [remaining 31 rounds](research/COVERAGE-MATRIX.md) individually, prioritizing core delivery and cloud topics. Track remaining coverage and lab validation.
+15. [x] **AWS EC2, EBS and AMIs** · [46 concepts](interview-questions/aws-ec2.md) · [19 scenarios and 18 tricky questions](interview-questions/aws-ec2-scenarios-and-tricky.md) · [19 incident cards](cheatsheets/aws-ec2.md). Five earlier prompts retained; 3 labs.
+16. [ ] Continue through the [remaining 30 rounds](research/COVERAGE-MATRIX.md) individually, prioritizing core delivery and cloud topics. Track remaining coverage and lab validation.
 
 For each subject retain IDs, audit overlap, verify technical citations, exercise safe examples and publish a reviewed revision before advancing.
 
-**Counting rule.** The 1369 primary prompts include 299 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
+**Counting rule.** The 1447 primary prompts include 317 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
 
 [Coverage and gaps](research/COVERAGE-MATRIX.md) · [Audit](research/TECHNICAL-AUDIT.md)

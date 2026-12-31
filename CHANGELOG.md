@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS EC2, EBS and AMIs expansion
+
+- Expanded five focused prompts to 83 primary questions: [46 concepts](interview-questions/aws-ec2.md) and [19 scenarios plus 18 tricky questions](interview-questions/aws-ec2-scenarios-and-tricky.md).
+- Added [19 incident cards](cheatsheets/aws-ec2.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Added topic-first EC2 lifecycle, access, image and storage fundamentals, health, backup/recovery, KMS access and cost decisions. Three offline fixtures passed. Existing general AWS production guide is retained; dedicated EC2 cards are additive.
+- Total: 1447 primary prompts; 30 focused rounds remain.
+
 ## 2026-12-31 · AWS VPC expansion
 
 - Expanded five focused prompts to 66 primary questions: [35 concepts](interview-questions/aws-vpc.md) and [17 scenarios plus 14 tricky questions](interview-questions/aws-vpc-scenarios-and-tricky.md).

@@ -377,3 +377,19 @@ Directly opened: subnet calculations, general troubleshooting and DNS. Author de
 [AWS campus interview report](https://www.geeksforgeeks.org/interview-experiences/amazon-web-servicesaws-interview-experience-on-campus/)
 
 Directly opened; public/private addressing and DNS as topics. Candidate experience, no specific named VPC services.
+
+## E64
+
+[LinkedIn · Vishal S., AWS Cloud Engineer interview recap](https://www.linkedin.com/posts/vishal-surse-a89987148_aws-awscloud-cloudengineer-activity-7506324005247762432-RkdG) · accessed 2026-12-31, publicly readable excerpt. The author self-reported interviews involving an unreachable EC2 instance and CPU, memory, disk and application failure diagnosis. Original practice questions follow these themes. No employer or frequency inferred; official AWS documentation supports technical answers.
+
+## E65
+
+[Reddit · thoughts on AWS live interview](https://www.reddit.com/r/devops/comments/11kc7gz/thoughts_on_awslive_coding_interview/) · accessed 2026-12-31. A commenter described a practical interview where EC2 outbound connectivity was the troubleshooting task. The chapter uses this only as a theme for evidence-first connectivity, not as a technical source or employer attribution.
+
+## E66
+
+[OpsAndCloud · curated interview reports, experience #5](https://www.opsandcloud.com/real-devops-interview-experiences-and-questions-5/) · accessed 2026-12-31, secondary candidate-report compilation, entry dated July 17, 2025. Relevant themes: inaccessible EC2 despite public addressing and shared AMI launch failure. The source's suggested answer incorrectly generalizes separate EBS snapshot sharing as mandatory for launching a shared AMI. AWS [direct AMI sharing documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/sharingamis-explicit.html) explicitly distinguishes normal shared AMI launch from separate snapshot access and key permissions. Exercises are original and technically grounded in AWS docs.
+
+## E67
+
+[Reddit · junior cloud engineer interview discussion](https://www.reddit.com/r/Cloud/comments/18ccdhk/aws_cloud_experiencesinterview_q/) · accessed 2026-12-31. The author reported being asked to describe a previous incident, its resolution and learning; not an EC2-specific question report. Useful only as context for honest situational answer structure.

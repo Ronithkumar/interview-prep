@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## AWS EC2, EBS and AMIs expansion · 2026-12-31
+
+Reviewed 2026-12-31. Official AWS EC2, EBS, Systems Manager, CloudWatch, KMS, pricing, Savings Plans and CLI documentation URLs retrieved (79 final distinct URLs; two initial dead paths replaced by verified current official paths). Four public interview-related accounts/collections: E64 candidate excerpt, E65 firsthand commenter, E66 curated secondary compilation (corrected its AMI/snapshot-sharing claim against AWS), E67 behavioral discussion only. These are topic signals and not frequency/employer claims. All chapter incidents are original. Exact features, pricing and service limits vary by Region, account, instance generation and version; no fixed pricing quoted. No gated sources used.
+
+[References](../interview-questions/aws-ec2.md#references).
+
 ## AWS VPC expansion · 2026-12-31
 
 Opened 53 official AWS documentation/CLI destinations, retaining original reference IDs X18/Y20/N19/N20. Reviewed contemporary regional public NAT gateway and zonal/private NAT distinctions. Existing [E28](INTERVIEW-EXPERIENCES.md#e28) and [E29](INTERVIEW-EXPERIENCES.md#e29) and new [E61–E63](INTERVIEW-EXPERIENCES.md#e61) support general networking interview themes, not verbatim questions. Worker source log included retrieved primary sources. No AWS API calls.
