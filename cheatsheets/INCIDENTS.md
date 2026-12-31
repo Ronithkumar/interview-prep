@@ -287,7 +287,26 @@
 
 - [A resource suddenly looks missing. What next?](../interview-questions/aws-foundations.md#scenario)
 
-- [A Jenkins deployment gets AccessDenied. What next?](../interview-questions/aws-iam.md#scenario)
+### AWS IAM incidents
+
+- [A Jenkins deployment gets AccessDenied. What next?](aws-iam.md#case-iam401)
+- [An EC2 application cannot access S3, although a role appears attached. What do you check?](aws-iam.md#case-iam402)
+- [A cross-account AssumeRole call fails. What is your approach?](aws-iam.md#case-iam403)
+- [S3 ListBucket works, but GetObject on the expected object fails. What next?](aws-iam.md#case-iam404)
+- [A policy allows an action, but an organization SCP still blocks it. How do you respond?](aws-iam.md#case-iam405)
+- [A role can read a resource but not after session-policy narrowing. What do you inspect?](aws-iam.md#case-iam406)
+- [A long deployment starts failing with ExpiredToken after an hour. How do you handle it?](aws-iam.md#case-iam407)
+- [An engineer gets iam:PassRole denied while launching an instance or Lambda. Where do you look?](aws-iam.md#case-iam408)
+- [A repository's OIDC assume role works on main but not on a pull request. What should you do?](aws-iam.md#case-iam409)
+- [An IAM key is accidentally committed to a public repository. What do you do?](aws-iam.md#case-iam410)
+- [An Access Analyzer finding says a resource is accessible outside your account. How do you assess it?](aws-iam.md#case-iam411)
+- [An assumed role can delete an object even though its permissions boundary does not allow DeleteObject. How do you investigate?](aws-iam.md#case-iam412)
+- [A newly attached IAM policy appears ineffective just after deployment. What next?](aws-iam.md#case-iam413)
+- [A service-to-service role trust is unexpectedly too broad. How do you tighten it?](aws-iam.md#case-iam414)
+- [A KMS-encrypted artifact deployment fails even with an S3 read policy. How should you debug?](aws-iam.md#case-iam415)
+- [An EKS pod can unexpectedly use the broad node role. What is your response?](aws-iam.md#case-iam416)
+- [A security tag condition unexpectedly allows or denies requests with missing tags. How do you investigate?](aws-iam.md#case-iam417)
+- [A third-party integration reports AccessDenied after rotating its AssumeRole external ID. What do you check?](aws-iam.md#case-iam418)
 
 - [An instance is unreachable after a kernel update. What next?](../interview-questions/aws-ec2.md#scenario)
 

@@ -2,6 +2,30 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS IAM expansion
+
+Reviewed 2026-12-31 from main e8348e394465467e3e8ecc5184b37da335990598. Preserved five prior prompts and legacy entry links. Added 79 primary prompts: 19 Basic, 15 Intermediate, 12 Advanced, 18 scenarios and 20 tricky.
+
+18 local synthetic fixtures passed (13 decision-flag cases + five exact action/ARN-pattern cases). No AWS calls and no full IAM simulator. Actual stdout: identity allow: allow
+no grant: deny
+boundary is not grant: deny
+explicit deny wins: deny
+organization excludes: deny
+identity grant exceeds boundary: deny
+session restriction: deny
+direct session grant: allow
+direct session explicit deny: deny
+grant to role instead of session: deny
+cross account only source allows: deny
+cross account only destination allows: deny
+cross account both allow: allow
+s3:ListBucket scope check: True
+s3:ListBucket scope check: False
+s3:GetObject scope check: True
+s3:GetObject scope check: False
+s3:DeleteObject scope check: False
+18 synthetic checks passed; no AWS calls made 84 unique IDs, each grouped once; all source keys resolve; 47 unique official AWS URLs checked.
+
 ## Kubernetes expansion
 
 Reviewed 2026-12-31 from main f4faa9eeebe932bb2ca4b6e9fe3d14abbd7ef4d5. Preserved five prior prompts and legacy entry links. Added 96 primary prompts: 12 Basic, 31 Intermediate, 14 Advanced, 23 scenarios and 21 tricky.

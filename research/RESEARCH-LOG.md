@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## AWS IAM expansion · 2026-12-31
+
+Checked 47 distinct official AWS documentation URLs for IAM, STS, Organizations, EC2, EKS, KMS, S3, CloudTrail, CLI and IAM Identity Center on 2026-12-31; original X16/X50/X59 retained. Exact counts verified by distinct URL set; redirects to AWS canonical pages recorded. No AWS API calls. Original five focused prompts unchanged as IAM101, IAM201, IAM301, IAM401 and IAM501. Preserve #basic/#intermediate/#advanced/#scenario/#tricky/#debugging/#references compatibility; original AccessDenied scenario's action, rollback and verify text retained. Existing general AWS Identity cheatsheet remains; add separate IAM cards/cheatsheet and cross-link. Every CLI diagnostic in incident cards is illustrative authorized read/access only. Use designated lab/diagnostic identity and protect ARNs, outputs, policy details, access tokens and key material. Any mutation or credential revocation must follow owner-approved process. No cloud resources were created, no credentials accessed, no costs incurred. Existing [E1](INTERVIEW-EXPERIENCES.md#e1) and [E37](INTERVIEW-EXPERIENCES.md#e37), plus newly indexed [E60](INTERVIEW-EXPERIENCES.md#e60), indicate IAM/security interview themes only.
+
+[References](../interview-questions/aws-iam.md#references).
+
 ## Kubernetes expansion · 2026-12-31
 
 Reviewed 2026-12-31: four publicly readable self-reported Reddit candidate/interviewer accounts (E56–E59) establish topic signals only, not employers or frequencies. All practice scenarios are original. Technical references are upstream Kubernetes documentation; retrieved 60 distinct URLs including the old round's ten direct sources. Docs current version may change; check version/add-on support, CNI, CSI, provider, controller, and metrics API availability. No gated pages were used. References identify technical authority separately from reported themes.

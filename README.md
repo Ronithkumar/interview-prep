@@ -84,6 +84,12 @@
 
 6 learning topics · 4 incident areas · [3 labs](interview-questions/kubernetes-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/kubernetes.md#quick-revision).
 
+### 13. AWS IAM · 84 questions
+
+[Read concepts](interview-questions/aws-iam.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-iam-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-iam.md)
+
+4 learning topics · 3 incident areas · [2 labs](interview-questions/aws-iam-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-iam.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -100,6 +106,7 @@
 
 ## Production cheatsheets
 
+- [AWS IAM](cheatsheets/aws-iam.md)
 - [GitHub Actions](cheatsheets/github-actions.md)
 - [CI/CD](cheatsheets/cicd.md)
 - [YAML and JSON](cheatsheets/build-tools-configuration.md)
