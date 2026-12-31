@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · GitOps and Argo CD expansion
+
+- Expanded five focused prompts to 39 primary questions: [25 concepts](interview-questions/gitops.md) and [8 scenarios plus 6 tricky questions](interview-questions/gitops-scenarios-and-tricky.md).
+- Added [8 incident cards](cheatsheets/gitops.md) and 2 labs. Retained the earlier prompts and legacy links.
+- Reviewed 23 official upstream reference destinations. Ten local synthetic desired/live, deletion and distinct readiness/authorization assertions passed; no actual controller, cluster or deployment testing.
+- Total: 2047 primary prompts; 19 focused rounds remain.
+
 ## 2026-12-31 · Ansible expansion
 
 - Expanded five focused prompts to 43 primary questions: [27 concepts](interview-questions/ansible.md) and [9 scenarios plus 7 tricky questions](interview-questions/ansible-scenarios-and-tricky.md).

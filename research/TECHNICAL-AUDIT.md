@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## GitOps and Argo CD expansion
+
+Reviewed 2026-12-31 from main fffca12c232e7df9fc5d8746b0bbd2f3a842048f. Preserved five prior prompts and legacy entry links. Added 34 primary prompts: 9 Basic, 10 Intermediate, 6 Advanced, 8 scenarios and 6 tricky.
+
+Ten synthetic Python assertions passed for desired/live comparison, deletion candidates restricted to fictional tracked resources and independent sync/health/smoke/authorization gates. This is an illustrative local model, not the Argo CD controller or Kubernetes API. Argo CD and kubectl binaries unavailable; no live clusters, repo credentials, sync, prune, rollout or resource changes exercised.
+
 ## Ansible expansion
 
 Reviewed 2026-12-31 from main b891f87379f980db6f6a740913e3ad6e72f0d0a0. Preserved five prior prompts and legacy entry links. Added 38 primary prompts: 10 Basic, 11 Intermediate, 6 Advanced, 9 scenarios and 7 tricky.

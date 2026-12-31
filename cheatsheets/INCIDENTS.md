@@ -523,7 +523,16 @@
 - [A secret appeared in the rendered diff or CI logs. How do you respond?](ansible.md#case-an408)
 - [A one-time database operation runs once for each serial batch. What do you do?](ansible.md#case-an409)
 
-- [A hotfix keeps disappearing. What next?](../interview-questions/gitops.md#scenario)
+### GitOps and Argo CD incidents
+
+- [A hotfix keeps disappearing. What next?](gitops.md#case-go401)
+- [Argo CD shows Synced but the service is unavailable. What do you do?](gitops.md#case-go402)
+- [An application stays OutOfSync because replicas keep changing. What next?](gitops.md#case-go403)
+- [A new sync is blocked because a custom resource type is unknown. What do you check?](gitops.md#case-go404)
+- [Prune preview includes a shared namespace or persistent resource. What action follows?](gitops.md#case-go405)
+- [Argo CD cannot generate manifests after a Helm chart dependency update. What next?](gitops.md#case-go406)
+- [An ApplicationSet unexpectedly generates applications in extra clusters. What next?](gitops.md#case-go407)
+- [An approved sync cannot start during an incident. What do you check?](gitops.md#case-go408)
 
 ## Observability and security
 
