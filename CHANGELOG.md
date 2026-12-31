@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Helm expansion
+
+- Expanded five focused prompts to 65 primary questions: [38 concepts](interview-questions/helm.md) and [13 scenarios plus 14 tricky questions](interview-questions/helm-scenarios-and-tricky.md).
+- Added [13 incident cards](cheatsheets/helm.md) and 1 labs. Retained the earlier prompts and legacy links.
+- Helm chapter expanded from 5 to 65 questions: 38 concepts, 13 incidents and 14 tricky follow-ups (60 new). Original five prompts preserved. Topic-first coverage spans chart design, release scope, values, dependency/OCI workflow, upgrade/rollback/Helm 4 changes, hooks/CRDs, secrets, GitOps, ownership and realistic incident recovery. 12 offline checks executed; live Helm testing is outside local tooling.
+- Total: 1849 primary prompts; 23 focused rounds remain.
+
 ## 2026-12-31 · Container internals expansion
 
 - Expanded five focused prompts to 37 primary questions: [23 concepts](interview-questions/docker-internals.md) and [8 scenarios plus 6 tricky questions](interview-questions/docker-internals-scenarios-and-tricky.md).

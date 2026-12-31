@@ -290,7 +290,21 @@
 - [kubectl logs shows nothing for a Pod that never became Ready. What next?](kubernetes.md#case-kb422)
 - [A service has intermittent errors during rolling updates. How do you investigate?](kubernetes.md#case-kb423)
 
-- [An upgrade times out. Where do you start?](../interview-questions/helm.md#scenario)
+### Helm incidents
+
+- [An upgrade times out. Where do you start?](helm.md#case-hm401)
+- [A release is stuck in pending-upgrade. How do you recover?](helm.md#case-hm402)
+- [A rendered chart fails installation with an ownership metadata error. What do you do?](helm.md#case-hm403)
+- [A previously working chart now deploys Pods with ImagePullBackOff. How do you investigate?](helm.md#case-hm404)
+- [A chart upgrade causes CrashLoopBackOff. What do you do?](helm.md#case-hm405)
+- [An upgrade's database migration hook failed. What next?](helm.md#case-hm406)
+- [A release suddenly uses unexpected old configuration after upgrade. What do you check?](helm.md#case-hm407)
+- [A Helm template works locally but Kubernetes rejects the deployment. How do you troubleshoot?](helm.md#case-hm408)
+- [A chart upgrade includes a new CRD schema but old CRD remains installed. What do you do?](helm.md#case-hm409)
+- [An OCI chart download or dependency build fails in CI. What do you inspect?](helm.md#case-hm410)
+- [A GitOps controller repeatedly reverses your manual Helm change. What next?](helm.md#case-hm411)
+- [A Helm 4 upgrade reports a server-side apply field conflict. What next?](helm.md#case-hm412)
+- [A failed install leaves resources behind. How do you clean up?](helm.md#case-hm413)
 
 ## AWS
 

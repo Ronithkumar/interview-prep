@@ -2,6 +2,28 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Helm expansion
+
+Reviewed 2026-12-31 from main 60bd3c7b6f9684317e3ac50a48182af23ca55540. Preserved five prior prompts and legacy entry links. Added 60 primary prompts: 15 Basic, 15 Intermediate, 8 Advanced, 13 scenarios and 14 tricky.
+
+12 offline synthetic checks passed. Actual stdout:
+
+replicas: 2
+replicas: 3
+replicas: 4
+replicas: 3
+replicas: 5
+review: eligible for further review
+review: hold: context
+review: hold: namespace
+review: hold: release
+review: hold: active writer
+review: hold: data compatibility
+review: hold: hooks
+12 synthetic assertions passed; no Helm, kubectl or cluster calls.
+
+Structural validation: 65 unique question IDs, all grouped once, every source key resolves. Helm and kubectl absent; no real rendering, hooks, Kubernetes API or cluster testing.
+
 ## Container internals expansion
 
 Reviewed 2026-12-31 from main b81ac88e0237b14336bb5b3828d5d996b91fbd1e. Preserved five prior prompts and legacy entry links. Added 32 primary prompts: 8 Basic, 10 Intermediate, 5 Advanced, 8 scenarios and 6 tricky.

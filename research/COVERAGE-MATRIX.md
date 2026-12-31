@@ -332,15 +332,30 @@ Expanded · **101 primary questions** including 23 scenarios. [Operational runbo
 
 ### 14. [Helm](../interview-questions/helm.md)
 
-Focused round · [Opening question](../interview-questions/helm.md#basic) · [Incident](../interview-questions/helm.md#scenario)
+Expanded · **65 primary questions** including 13 scenarios. [Operational runbooks](../cheatsheets/helm.md) · [1 lab](../interview-questions/helm-scenarios-and-tricky.md#labs).
 
-An upgrade times out. Where do you start?
+| Study area | Questions |
+| --- | --- |
+| Basic | 15 |
+| Intermediate | 15 |
+| Advanced | 8 |
+| Scenarios | 13 |
+| Tricky | 14 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Chart, release and Kubernetes foundations | [Study](../interview-questions/helm.md#hm101) |
+| Values, rendering, dependencies and repository | [Study](../interview-questions/helm.md#hm106) |
+| Release operations, testing and version behavior | [Study](../interview-questions/helm.md#hm112) |
+| Secure ownership and delivery workflow | [Study](../interview-questions/helm.md#hm212) |
+
+[Technical audit](TECHNICAL-AUDIT.md#helm-expansion).
 
 ## AWS
 
 ### 15. [AWS foundations](../interview-questions/aws-foundations.md)
 
-Expanded · **61 primary questions** including 12 scenarios. [Operational runbooks](../cheatsheets/aws-foundations.md) · [1 labs](../interview-questions/aws-foundations-scenarios-and-tricky.md#labs).
+Expanded · **61 primary questions** including 12 scenarios. [Operational runbooks](../cheatsheets/aws-foundations.md) · [1 lab](../interview-questions/aws-foundations-scenarios-and-tricky.md#labs).
 
 | Study area | Questions |
 | --- | --- |
@@ -520,7 +535,7 @@ The build succeeds but deployment fails. What next?
 
 ### 26. [Terraform](../interview-questions/terraform.md)
 
-Expanded · **74 primary questions** including 15 scenarios. [Operational runbooks](../cheatsheets/terraform.md) · [1 labs](../interview-questions/terraform-scenarios-and-tricky.md#labs).
+Expanded · **74 primary questions** including 15 scenarios. [Operational runbooks](../cheatsheets/terraform.md) · [1 lab](../interview-questions/terraform-scenarios-and-tricky.md#labs).
 
 | Study area | Questions |
 | --- | --- |
