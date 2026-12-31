@@ -36,6 +36,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS EC2, EBS and AMIs · 83** · [Read concepts](aws-ec2.md) · [Practice scenarios and tricky](aws-ec2-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-ec2.md)
 
+**AWS foundations · 61** · [Read concepts](aws-foundations.md) · [Practice scenarios and tricky](aws-foundations-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-foundations.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -44,7 +46,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [ECR, ECS and EKS](aws-containers.md)
 - [AWS delivery services](aws-delivery.md)
 - [Route 53 and CloudFront](aws-dns-cdn.md)
-- [AWS foundations](aws-foundations.md)
 - [Load balancing and Auto Scaling](aws-load-balancing.md)
 - [CloudWatch and CloudTrail](aws-observability.md)
 - [RDS](aws-rds.md)
