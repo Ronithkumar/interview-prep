@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Git and GitHub expansion
+
+- Preserved all 32 earlier Git prompts and added 82 new prompts, for [69 concepts](interview-questions/git-concepts.md), 24 scenarios and 21 tricky questions in the same topic-first reading layout.
+- Added 17 incident cards to the [Git debugging guide](cheatsheets/git.md), plus five new disposable labs. Topics include worktrees, sparse and shallow clones, submodules, required-check and merge-queue failures, safe history recovery, signing and artifact provenance.
+- Opened four public interview reports (three new evidence entries), retrieved all new technical source URLs, and passed 18 isolated Git fixture checks. No hosted CI, production deployment or real credential handling was tested.
+- Coverage now contains 769 primary prompts. The 41 focused rounds are still queued for individual depth expansion.
+
 ## 2026-12-31 · Topic-first reading layout (review draft)
 
 - Restructured the four existing chapters into coherent learning topics with difficulty progression inside each topic, visible answers and compact source footers.

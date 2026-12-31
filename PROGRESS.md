@@ -2,14 +2,14 @@
 
 [Home](README.md)
 
-Content baseline reviewed 2026-12-29. Reading-layout revision prepared 2026-12-31.
+Content baseline reviewed 2026-12-29. Reading-layout revision published and Git expansion reviewed 2026-12-31.
 
 - [x] Initial remote inspection. GitHub showed an empty repository. The first commit created a README on main.
-- [x] Four expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165 and Git 32. Their 482 prompts include 102 incidents.
+- [x] Four expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165 and Git 114. Their 564 prompts include 119 incidents.
 - [x] Forty-one focused rounds with five prompts each. These add 205 prompts including 41 incidents.
-- [x] Nine production cheatsheets, a symptom index, three original SadServers-style drills, twenty-six core lab exercises and twelve mock rounds.
+- [x] Nine production cheatsheets, a symptom index, three original SadServers-style drills, thirty-one core lab exercises and twelve mock rounds.
 - [x] Technical source review, local documentation validation and selected isolated tests.
-- [x] Reorganized the existing Linux, Bash, Networking and Git pages into 34 learning topics and 21 incident areas, without adding or dropping questions. Each topic has visible answers, stable old anchors and direct difficulty links.
+- [x] Reorganized the existing Linux, Bash, Networking and Git pages into a topic-first reading pattern without adding or dropping questions during that layout revision. Each topic has visible answers, stable old anchors and direct difficulty links.
 - [ ] Promote focused rounds to full chapters with dedicated labs, expanded questions and independent review.
 - [ ] Exercise cloud, orchestrator, service-manager and deployment procedures in authorized disposable environments.
 
@@ -20,11 +20,11 @@ Expand and migrate **one subject at a time**. Use topic-first learning order wit
 1. [x] **Linux** · [85 concepts](interview-questions/linux-concepts.md) · [30 scenarios and 25 tricky questions](interview-questions/linux-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/linux.md). All 34 prior IDs retained.
 2. [x] **Bash** · [85 concepts](interview-questions/bash-concepts.md) · [30 scenarios and 30 tricky questions](interview-questions/bash-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/bash.md). All 31 prior IDs retained. Eight labs and 49 new runnable examples.
 3. [x] **Networking** · [100 concepts](interview-questions/networking-concepts.md) · [35 scenarios and 30 tricky questions](interview-questions/networking-scenarios-and-tricky.md) · [35 incident cards](cheatsheets/networking.md). All 34 earlier IDs retained. Nine labs and 35 local checks.
-4. [ ] **Git and GitHub** · next · start from [32 prompts](interview-questions/git-concepts.md). Expand history, safe recovery, collaboration, review, remote access and CI.
+4. [x] **Git and GitHub** · [69 concepts](interview-questions/git-concepts.md) · [24 scenarios and 21 tricky questions](interview-questions/git-scenarios-and-tricky.md) · [24 incident cards](cheatsheets/git.md). All 32 prior IDs retained. Eight labs; 18 isolated checks.
 5. [ ] Continue through the [remaining 41 rounds](research/COVERAGE-MATRIX.md) individually, starting with delivery and containers. Track remaining coverage and lab validation.
 
 For each subject retain IDs, audit overlap, verify technical citations, exercise safe examples and publish a reviewed revision before advancing.
 
-**Counting rule.** The 687 primary prompts include 143 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
+**Counting rule.** The 769 primary prompts include 160 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
 
 [Coverage and gaps](research/COVERAGE-MATRIX.md) · [Audit](research/TECHNICAL-AUDIT.md)

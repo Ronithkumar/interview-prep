@@ -4,7 +4,7 @@
 
 ## Full study chapters
 
-Start with a topic guide. Each topic moves through Basic, Intermediate and Advanced questions where available. Answers are visible; case questions and tricky output puzzles remain in a separate practice file. The Git depth expansion is still pending.
+Start with a topic guide. Each topic moves through Basic, Intermediate and Advanced questions where available. Answers are visible; case questions and tricky output puzzles remain in a separate practice file.
 
 **Linux · 140** · [Read concepts](linux-concepts.md) · [Practice scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
 
@@ -12,7 +12,7 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Networking · 165** · [Read concepts](networking-concepts.md) · [Practice scenarios and tricky](networking-scenarios-and-tricky.md) · [Debug](../cheatsheets/networking.md)
 
-**Git and GitHub · 32** · [Read concepts](git-concepts.md) · [Practice scenarios and tricky](git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md)
+**Git and GitHub · 114** · [Read concepts](git-concepts.md) · [Practice scenarios and tricky](git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md)
 
 ## Focused rounds
 
