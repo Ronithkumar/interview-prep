@@ -40,6 +40,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS S3 · 70** · [Read concepts](aws-s3.md) · [Practice scenarios and tricky](aws-s3-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-s3.md)
 
+**AWS load balancing and Auto Scaling · 61** · [Read concepts](aws-load-balancing.md) · [Practice scenarios and tricky](aws-load-balancing-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-load-balancing.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -48,7 +50,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [ECR, ECS and EKS](aws-containers.md)
 - [AWS delivery services](aws-delivery.md)
 - [Route 53 and CloudFront](aws-dns-cdn.md)
-- [Load balancing and Auto Scaling](aws-load-balancing.md)
 - [CloudWatch and CloudTrail](aws-observability.md)
 - [RDS](aws-rds.md)
 - [FinOps](cloud-cost.md)

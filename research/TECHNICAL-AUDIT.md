@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS load balancing and Auto Scaling expansion
+
+Reviewed 2026-12-31 from main acbf753dd69cb9ec94a56a327a1ad8f80212d078. Preserved five prior prompts and legacy entry links. Added 56 primary prompts: 7 Basic, 17 Intermediate, 8 Advanced, 15 scenarios and 14 tricky.
+
+Python 3 fixture: 15 synthetic assertions across three labs. All 15 incident command sequences parsed with bash -n (syntax-only; no command execution). AWS CLI unavailable and no AWS account, resources, credentials or endpoints accessed. No live AWS behavior, permissions, deployment, network paths, performance or costs tested; model checks limited reasoning branches only.
+
 ## AWS S3 expansion
 
 Reviewed 2026-12-31 from main 2fd0941c66ee27cfe0e76727da8f97e7dafb2c97. Preserved five prior prompts and legacy entry links. Added 65 primary prompts: 14 Basic, 15 Intermediate, 8 Advanced, 18 scenarios and 15 tricky.

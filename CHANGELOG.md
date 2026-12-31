@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS load balancing and Auto Scaling expansion
+
+- Expanded five focused prompts to 61 primary questions: [32 concepts](interview-questions/aws-load-balancing.md) and [15 scenarios plus 14 tricky questions](interview-questions/aws-load-balancing-scenarios-and-tricky.md).
+- Added [15 incident cards](cheatsheets/aws-load-balancing.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Expanded ELB and EC2 Auto Scaling topic-first interview coverage, application and network load balancers, target routing, availability, scaling metrics, lifecycle hooks, gradual rollout and operations. Preserved original questions and all four technical references; new dedicated cheatsheet is additive to existing AWS guide.
+- Total: 1624 primary prompts; 27 focused rounds remain.
+
 ## 2026-12-31 · AWS S3 expansion
 
 - Expanded five focused prompts to 70 primary questions: [37 concepts](interview-questions/aws-s3.md) and [18 scenarios plus 15 tricky questions](interview-questions/aws-s3-scenarios-and-tricky.md).

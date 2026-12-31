@@ -384,7 +384,23 @@
 - [A storage cost spike follows a deployment change.](aws-s3.md#case-st417)
 - [An uploaded file has an unexpected integrity checksum.](aws-s3.md#case-st418)
 
-- [A new rollout leaves no healthy targets. What next?](../interview-questions/aws-load-balancing.md#scenario)
+### AWS load balancing and Auto Scaling incidents
+
+- [A new rollout leaves no healthy targets. What next?](aws-load-balancing.md#case-lb401)
+- [ALB returns HTTP 503 to users. How would you debug?](aws-load-balancing.md#case-lb402)
+- [ALB returns 502 after a backend deployment. What do you check?](aws-load-balancing.md#case-lb403)
+- [ALB shows 504 errors during peak traffic. How do you isolate the bottleneck?](aws-load-balancing.md#case-lb404)
+- [Targets fail with a response-code mismatch. What next?](aws-load-balancing.md#case-lb405)
+- [Targets time out but applications work on localhost. What do you inspect?](aws-load-balancing.md#case-lb406)
+- [A valid domain reaches the wrong backend service. How do you narrow it down?](aws-load-balancing.md#case-lb407)
+- [A certificate renewal leaves some HTTPS clients unable to connect. What do you check?](aws-load-balancing.md#case-lb408)
+- [One zone has worse latency although the remaining zones are healthy. What next?](aws-load-balancing.md#case-lb409)
+- [Auto Scaling repeatedly launches instances that never enter service. How do you investigate?](aws-load-balancing.md#case-lb410)
+- [Traffic doubles but no new EC2 instances launch. What would you check?](aws-load-balancing.md#case-lb411)
+- [The ASG scales out then immediately scales in repeatedly. How do you stop the oscillation?](aws-load-balancing.md#case-lb412)
+- [Scale-in interrupts long-running user requests. How do you handle it?](aws-load-balancing.md#case-lb413)
+- [A rolling instance refresh stops halfway. How do you recover without losing healthy capacity?](aws-load-balancing.md#case-lb414)
+- [The scaling bill jumps while traffic remains unchanged. How do you investigate?](aws-load-balancing.md#case-lb415)
 
 - [A new release serves old JavaScript. What next?](../interview-questions/aws-dns-cdn.md#scenario)
 

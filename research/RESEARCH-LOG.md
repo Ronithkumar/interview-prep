@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## AWS load balancing and Auto Scaling expansion · 2026-12-31
+
+Reviewed 2026-12-31. 68 official AWS ELB, Auto Scaling, EC2/CLI and pricing URLs retrieved. Three public LinkedIn interview-related accounts (two self-described, one secondhand) and a Reddit interview discussion were read and classified by evidence quality. A misleading viral post was excluded after reviewing its disclaimer. The existing four technical reference URLs (X20, X38, Y21, Y22) are preserved as HEALTH, AHEALTH, TROUBLE and ACTIVITY. Original answers and scenarios are documentation-based expansions, not candidate recollections.
+
+[References](../interview-questions/aws-load-balancing.md#references).
+
 ## AWS S3 expansion · 2026-12-31
 
 Directly opened 69 official AWS and CLI technical references; redirects to canonical AWS sources observed and original X19/Y18/Z22/X16 retained. Includes current S3 multipart maximum and namespace behavior, current lifecycle transition constraints and official authorization/consistency guidance. New [E68–E70](INTERVIEW-EXPERIENCES.md#e68) are independently authored candidate topic signals, not verbatim employer questions. No AWS operations.
