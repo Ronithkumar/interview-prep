@@ -2,15 +2,17 @@
 
 [Home](../README.md) · [Debugging](../cheatsheets/README.md) · [Rapid revision](../practice/quick-revision.md) · [Practice interviews](../practice/mock-interviews.md)
 
-## Expanded subjects
+## Full study chapters
 
-**Linux · 140** · [Basic to Advanced](linux-concepts.md) · [Scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
+Start with a topic guide. Each topic moves through Basic, Intermediate and Advanced questions where available. Answers are visible; case questions and tricky output puzzles remain in a separate practice file. The Git depth expansion is still pending.
 
-**Bash · 145** · [Basic to Advanced](bash-concepts.md) · [Scenarios and tricky](bash-scenarios-and-tricky.md) · [Debug](../cheatsheets/bash.md)
+**Linux · 140** · [Read concepts](linux-concepts.md) · [Practice scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
 
-**Networking · 165** · [Basic to Advanced](networking-concepts.md) · [Scenarios and tricky](networking-scenarios-and-tricky.md) · [Debug](../cheatsheets/networking.md)
+**Bash · 145** · [Read concepts](bash-concepts.md) · [Practice scenarios and tricky](bash-scenarios-and-tricky.md) · [Debug](../cheatsheets/bash.md)
 
-**Git and GitHub** · [Basic to Advanced](git-concepts.md) · [Scenarios and tricky](git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md)
+**Networking · 165** · [Read concepts](networking-concepts.md) · [Practice scenarios and tricky](networking-scenarios-and-tricky.md) · [Debug](../cheatsheets/networking.md)
+
+**Git and GitHub · 32** · [Read concepts](git-concepts.md) · [Practice scenarios and tricky](git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md)
 
 ## Focused rounds
 

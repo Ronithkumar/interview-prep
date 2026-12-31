@@ -22,7 +22,7 @@
 
 ## Practise in three passes
 
-1. Read only the question and record one uninterrupted answer.
+1. Read only the question (cover the visible answer or stop scrolling) and record one uninterrupted answer.
 2. Read the example and identify one missing mechanism or decision. Explain your reasoning without the page.
 3. Ask a partner to change one fact. If your answer stays identical, revisit what the evidence actually tells you.
 

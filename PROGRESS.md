@@ -2,19 +2,20 @@
 
 [Home](README.md)
 
-Reviewed 2026-12-29.
+Content baseline reviewed 2026-12-29. Reading-layout revision prepared 2026-12-31.
 
 - [x] Initial remote inspection. GitHub showed an empty repository. The first commit created a README on main.
 - [x] Four expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165 and Git 32. Their 482 prompts include 102 incidents.
 - [x] Forty-one focused rounds with five prompts each. These add 205 prompts including 41 incidents.
 - [x] Nine production cheatsheets, a symptom index, three original SadServers-style drills, twenty-six core lab exercises and twelve mock rounds.
 - [x] Technical source review, local documentation validation and selected isolated tests.
+- [x] Reorganized the existing Linux, Bash, Networking and Git pages into 34 learning topics and 21 incident areas, without adding or dropping questions. Each topic has visible answers, stable old anchors and direct difficulty links.
 - [ ] Promote focused rounds to full chapters with dedicated labs, expanded questions and independent review.
 - [ ] Exercise cloud, orchestrator, service-manager and deployment procedures in authorized disposable environments.
 
 ## Expansion queue
 
-Expand and migrate **one subject at a time**. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The four expanded chapters use this layout. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
+Expand and migrate **one subject at a time**. Use topic-first learning order with difficulty levels inside topics. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The four expanded chapters use this layout. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
 
 1. [x] **Linux** · [85 concepts](interview-questions/linux-concepts.md) · [30 scenarios and 25 tricky questions](interview-questions/linux-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/linux.md). All 34 prior IDs retained.
 2. [x] **Bash** · [85 concepts](interview-questions/bash-concepts.md) · [30 scenarios and 30 tricky questions](interview-questions/bash-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/bash.md). All 31 prior IDs retained. Eight labs and 49 new runnable examples.

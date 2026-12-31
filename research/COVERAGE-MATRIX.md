@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Progress](../PROGRESS.md) · [Evidence](INTERVIEW-EXPERIENCES.md)
 
-**Expanded** chapters cover all three difficulty levels, tricky questions, incident cards, P0 revision, labs and references. **Focused** rounds each contain an opening answer, two deeper follow-ups, an incident, a misconception and a debugging check. Focused rounds need further case variety, dedicated labs and subject-level review before they reach expanded depth.
+**Expanded** chapters cover all three difficulty levels, tricky questions, incident cards, P0 revision, labs and references. Expanded study pages now use a topic guide with difficulty-specific jumps inside each topic; legacy level links land at that guide. **Focused** rounds each contain an opening answer, two deeper follow-ups, an incident, a misconception and a debugging check. Focused rounds need further case variety, dedicated labs and subject-level review before they reach expanded depth.
 
 [Core](#core) · [Delivery](#delivery) · [AWS](#aws) · [Infrastructure](#infrastructure) · [Operations](#operations)
 
