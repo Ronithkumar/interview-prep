@@ -72,6 +72,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **DevSecOps · 45** · [Read concepts](devsecops.md) · [Practice scenarios and tricky](devsecops-scenarios-and-tricky.md) · [Debug](../cheatsheets/devsecops.md)
 
+**OpenTelemetry · 57** · [Read concepts](observability.md) · [Practice scenarios and tricky](observability-scenarios-and-tricky.md) · [Debug](../cheatsheets/observability.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -80,7 +82,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)
 - [Nginx and reverse proxies](nginx.md)
-- [OpenTelemetry](observability.md)
 - [Platform engineering](platform-engineering.md)
 - [Python automation](python.md)
 - [Availability and scalability](sre-availability.md)

@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## OpenTelemetry expansion
+
+Reviewed 2026-12-31 from main fb0180bffc7712ccc4f3e88f97fbe89884a63e5f. Preserved five prior prompts and legacy entry links. Added 52 primary prompts: 8 Basic, 18 Intermediate, 7 Advanced, 12 scenarios and 12 tricky.
+
+PASS: 57 unique IDs, complete groups/source keys/row schema; 12 Bash syntax checks. PASS: W3C v00 basic traceparent (4), synthetic pipeline activation (4), routing/cardinality/allowlist (5), bounded queue (4). 17 offline assertions. No real SDK, Collector, OTLP transport, backend, privacy processor or networking tested. Internal metrics and config validation commands were syntax-checked only.
+
 ## DevSecOps expansion
 
 Reviewed 2026-12-31 from main 73179828587922900795d523f8fb2396f578d1f8. Preserved five prior prompts and legacy entry links. Added 40 primary prompts: 12 Basic, 12 Intermediate, 4 Advanced, 9 scenarios and 8 tricky.

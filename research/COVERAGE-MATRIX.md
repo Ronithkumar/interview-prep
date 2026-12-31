@@ -719,9 +719,24 @@ Expanded · **37 primary questions** including 8 scenarios. [Operational runbook
 
 ### 32. [OpenTelemetry](../interview-questions/observability.md)
 
-Focused round · [Opening question](../interview-questions/observability.md#basic) · [Incident](../interview-questions/observability.md#scenario)
+Expanded · **57 primary questions** including 12 scenarios. [Operational runbooks](../cheatsheets/observability.md) · [4 labs](../interview-questions/observability-scenarios-and-tricky.md#labs).
 
-The Collector runs but traces disappear. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 18 |
+| Advanced | 7 |
+| Scenarios | 12 |
+| Tricky | 12 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| OpenTelemetry signals and instrumentation | [Study](../interview-questions/observability.md#ot101) |
+| Context propagation and sampling | [Study](../interview-questions/observability.md#ot108) |
+| Collector pipelines and transport | [Study](../interview-questions/observability.md#ot105) |
+| Collector capacity, delivery and privacy | [Study](../interview-questions/observability.md#ot214) |
+
+[Technical audit](TECHNICAL-AUDIT.md#opentelemetry-expansion).
 
 ### 33. [DevSecOps](../interview-questions/devsecops.md)
 

@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [OpenTelemetry](observability.md)
 - [DevSecOps](devsecops.md)
 - [SRE](sre.md)
 - [Log aggregation](logging.md)
@@ -77,6 +78,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [OpenTelemetry](observability.md)
 - [DevSecOps](devsecops.md)
 - [SRE](sre.md)
 - [Log aggregation](logging.md)

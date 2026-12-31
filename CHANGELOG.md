@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · OpenTelemetry expansion
+
+- Expanded five focused prompts to 57 primary questions: [33 concepts](interview-questions/observability.md) and [12 scenarios plus 12 tricky questions](interview-questions/observability-scenarios-and-tricky.md).
+- Added [12 incident cards](cheatsheets/observability.md) and 4 labs. Retained the earlier prompts and legacy links.
+- Preserve original five prompts, legacy section anchors, source X32 and related chapters; add subject-specific runbook/labs without overwriting existing observability content.
+- Total: 2405 primary prompts; 11 focused rounds remain.
+
 ## 2026-12-31 · DevSecOps expansion
 
 - Expanded five focused prompts to 45 primary questions: [28 concepts](interview-questions/devsecops.md) and [9 scenarios plus 8 tricky questions](interview-questions/devsecops-scenarios-and-tricky.md).
