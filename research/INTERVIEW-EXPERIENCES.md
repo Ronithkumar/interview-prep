@@ -393,3 +393,21 @@ Directly opened; public/private addressing and DNS as topics. Candidate experien
 ## E67
 
 [Reddit · junior cloud engineer interview discussion](https://www.reddit.com/r/Cloud/comments/18ccdhk/aws_cloud_experiencesinterview_q/) · accessed 2026-12-31. The author reported being asked to describe a previous incident, its resolution and learning; not an EC2-specific question report. Useful only as context for honest situational answer structure.
+
+## E68
+
+[Amazon SDE-1, Hyderabad, Oct 2025](https://leetcode.com/discuss/post/7259721/amazon-sde-1-l4-interview-experience-202-knns/)
+
+Directly opened. Candidate reports S3 copy API, bucket/key/object and distinction from NoSQL DB. Original chapter adaptations ST102, ST114, ST214.
+
+## E69
+
+[Akamai, July 2025](https://leetcode.com/discuss/post/7007373/)
+
+Directly opened. Candidate describes design discussion covering S3 public vs private and signed vs unsigned URLs; used ST105, ST112.
+
+## E70
+
+[Amazon SDE-2, AWS Seattle, Sep 2024](https://leetcode.com/discuss/post/5733774/Amazon-SDE-2-Interview-Experience-or-Seattle-or-AWS/)
+
+Directly opened. Candidate recounts discussion about regional versus global S3 during fault-tolerance design; exact question not reproduced and newer naming model independently verified in AWS documentation.

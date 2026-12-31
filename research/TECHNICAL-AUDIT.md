@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS S3 expansion
+
+Reviewed 2026-12-31 from main 2fd0941c66ee27cfe0e76727da8f97e7dafb2c97. Preserved five prior prompts and legacy entry links. Added 65 primary prompts: 14 Basic, 15 Intermediate, 8 Advanced, 18 scenarios and 15 tricky.
+
+Seventeen offline synthetic assertions passed: object read authorization/status examples, prefix match and case sensitivity, version deletion and prior version hints, archive restore, presigned credential time and same-key event ordering. The fixture does not implement full IAM policy evaluation or live S3 behavior. All 18 metadata-only command snippets passed bash -n (syntax only). No AWS CLI/API, credentials, persistent resources, access changes or billing operations. Two additional tabletop labs described, not live-tested.
+
 ## AWS foundations expansion
 
 Reviewed 2026-12-31 from main 32fc020506cd401e5faf0cc7050194a4878cf9d6. Preserved five prior prompts and legacy entry links. Added 56 primary prompts: 13 Basic, 14 Intermediate, 8 Advanced, 12 scenarios and 14 tricky.
