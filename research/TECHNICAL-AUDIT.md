@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS CloudWatch and CloudTrail expansion
+
+Reviewed 2026-12-31 from main 1a671ad15d7b575cf4da6d90a4d8428ae867e842. Preserved five prior prompts and legacy entry links. Added 61 primary prompts: 8 Basic, 20 Intermediate, 7 Advanced, 17 scenarios and 14 tricky.
+
+Python 3 fixture: 16 synthetic assertions across 4 labs. All 17 scenario command sequences parsed with bash -n (syntax-only; never executed). AWS CLI and CloudWatch agent unavailable in this environment; no AWS account, metrics, alarms, log groups, audit trails, SNS topics or resources accessed or modified. No live AWS behavior, query execution, permissions or deliveries tested. Synthetic fixtures intentionally do not emulate AWS algorithms or APIs.
+
 ## Prometheus expansion
 
 Reviewed 2026-12-31 from main 2c6418ffd3e4b03efa02cffbe0e678306e638bdd. Preserved five prior prompts and legacy entry links. Added 36 primary prompts: 10 Basic, 10 Intermediate, 6 Advanced, 9 scenarios and 6 tricky.

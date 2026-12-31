@@ -487,7 +487,25 @@
 - [An EKS add-on update causes DNS or Pod networking failures. What next?](aws-containers.md#case-ct416)
 - [A deployment rollback fails because the previous image disappeared from ECR. How do you recover?](aws-containers.md#case-ct417)
 
-- [An outage produced no alarm. What next?](../interview-questions/aws-observability.md#scenario)
+### AWS CloudWatch and CloudTrail incidents
+
+- [An outage produced no alarm. What next?](aws-observability.md#case-ao401)
+- [The EC2 dashboard shows no memory metric after installing the agent. What do you check?](aws-observability.md#case-ao402)
+- [A log group stopped receiving production logs. How would you investigate?](aws-observability.md#case-ao403)
+- [An application logs ERROR but a metric filter alarm never triggers. What next?](aws-observability.md#case-ao404)
+- [A CloudWatch alarm transitions to ALARM but no SNS email arrives. What do you inspect?](aws-observability.md#case-ao405)
+- [Your dashboard shows a flat line but users report intermittent slow responses. How do you investigate?](aws-observability.md#case-ao406)
+- [An error-rate alarm fires when there are almost no requests. What next?](aws-observability.md#case-ao407)
+- [An alarm flips between OK, ALARM and INSUFFICIENT_DATA after a telemetry change. What do you do?](aws-observability.md#case-ao408)
+- [A service outage starts just after a security group change. How do you investigate safely?](aws-observability.md#case-ao409)
+- [You suspect an EC2 instance was terminated unintentionally. How do you find out?](aws-observability.md#case-ao410)
+- [An S3 object disappeared but CloudTrail Event history has no object delete. What next?](aws-observability.md#case-ao411)
+- [CloudTrail stopped writing to the expected S3 archive. What do you investigate?](aws-observability.md#case-ao412)
+- [An audit-based alert does not detect a selected IAM policy change. What do you inspect?](aws-observability.md#case-ao413)
+- [CloudWatch log costs suddenly increase while request volume is steady. What do you do?](aws-observability.md#case-ao414)
+- [A new custom metric appears on one host but not on another. How do you isolate the difference?](aws-observability.md#case-ao415)
+- [A user reports API failure but EC2 CPU and checks are normal. How do you use AWS telemetry?](aws-observability.md#case-ao416)
+- [Monitoring shows normal aggregate across accounts, but one production account is silent. How do you check?](aws-observability.md#case-ao417)
 
 - [The build succeeds but deployment fails. What next?](../interview-questions/aws-delivery.md#scenario)
 

@@ -174,6 +174,12 @@
 
 3 learning topics · 2 incident areas · [2 labs](interview-questions/prometheus-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/prometheus.md#quick-revision).
 
+### 28. AWS CloudWatch and CloudTrail · 66 questions
+
+[Read concepts](interview-questions/aws-observability.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-observability-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-observability.md)
+
+4 learning topics · 3 incident areas · [4 labs](interview-questions/aws-observability-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-observability.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -190,6 +196,7 @@
 
 ## Production cheatsheets
 
+- [AWS CloudWatch and CloudTrail](cheatsheets/aws-observability.md)
 - [Prometheus](cheatsheets/prometheus.md)
 - [GitOps and Argo CD](cheatsheets/gitops.md)
 - [Ansible](cheatsheets/ansible.md)

@@ -552,9 +552,24 @@ Expanded · **67 primary questions** including 17 scenarios. [Operational runboo
 
 ### 24. [CloudWatch and CloudTrail](../interview-questions/aws-observability.md)
 
-Focused round · [Opening question](../interview-questions/aws-observability.md#basic) · [Incident](../interview-questions/aws-observability.md#scenario)
+Expanded · **66 primary questions** including 17 scenarios. [Operational runbooks](../cheatsheets/aws-observability.md) · [4 labs](../interview-questions/aws-observability-scenarios-and-tricky.md#labs).
 
-An outage produced no alarm. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 20 |
+| Advanced | 7 |
+| Scenarios | 17 |
+| Tricky | 14 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Metrics, host and application telemetry | [Study](../interview-questions/aws-observability.md#ao101) |
+| Alarm design, evaluation and incident notification | [Study](../interview-questions/aws-observability.md#ao105) |
+| Log collection, querying and retention | [Study](../interview-questions/aws-observability.md#ao104) |
+| API audit, event scope and governance | [Study](../interview-questions/aws-observability.md#ao107) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-cloudwatch-and-cloudtrail-expansion).
 
 ### 25. [AWS delivery services](../interview-questions/aws-delivery.md)
 

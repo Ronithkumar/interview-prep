@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## AWS CloudWatch and CloudTrail expansion · 2026-12-31
+
+Reviewed 2026-12-31. 83 official AWS CloudWatch, Logs, CloudTrail, SNS, EventBridge, Config, EC2, pricing and CLI source URLs retrieved; obsolete agent prerequisite and metric query paths replaced with current docs, old alarm link retained and confirmed redirect. Original three technical URLs X24, X50 and Y14 are retained as ALARM, HIST and AGENTMET. CloudTrail Lake eligibility verified in AWS documentation: closed to new customers starting 2026-05-31. Three public LinkedIn self-reports and an anonymous Reddit interviewer comment were read and classified. No claims of interview frequency or copied interview answer bank.
+
+[References](../interview-questions/aws-observability.md#references).
+
 ## Prometheus expansion · 2026-12-31
 
 Reviewed 22 primary Prometheus documentation destinations. Twenty-one direct HTTP retrievals confirmed, metric types opened via public web index when direct retrieval remained unavailable. Original X29/Y16 retained. Existing [E1](INTERVIEW-EXPERIENCES.md#e1) lists Prometheus among interview topics; individual questions and incident cases authored independently.

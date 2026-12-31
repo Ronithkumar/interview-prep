@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS CloudWatch and CloudTrail expansion
+
+- Expanded five focused prompts to 66 primary questions: [35 concepts](interview-questions/aws-observability.md) and [17 scenarios plus 14 tricky questions](interview-questions/aws-observability-scenarios-and-tricky.md).
+- Added [17 incident cards](cheatsheets/aws-observability.md) and 4 labs. Retained the earlier prompts and legacy links.
+- Expanded CloudWatch metrics, dashboards and guest agent, alarms including missing data, SNS delivery, Logs Insights and retention, CloudTrail event classes, audit trail and correlation, cross-account visibility, protection and cost. Four offline fixtures passed; original AWS umbrella guide retained, dedicated observability runbooks additive.
+- Total: 2144 primary prompts; 17 focused rounds remain.
+
 ## 2026-12-31 · Prometheus expansion
 
 - Expanded five focused prompts to 41 primary questions: [26 concepts](interview-questions/prometheus.md) and [9 scenarios plus 6 tricky questions](interview-questions/prometheus-scenarios-and-tricky.md).

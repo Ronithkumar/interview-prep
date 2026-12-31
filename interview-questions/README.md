@@ -60,12 +60,13 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Prometheus · 41** · [Read concepts](prometheus.md) · [Practice scenarios and tricky](prometheus-scenarios-and-tricky.md) · [Debug](../cheatsheets/prometheus.md)
 
+**AWS CloudWatch and CloudTrail · 66** · [Read concepts](aws-observability.md) · [Practice scenarios and tricky](aws-observability-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-observability.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
 
 - [AWS delivery services](aws-delivery.md)
-- [CloudWatch and CloudTrail](aws-observability.md)
 - [FinOps](cloud-cost.md)
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)

@@ -471,3 +471,21 @@ Directly opened. Candidate reports troubleshooting website unable to retrieve SQ
 [Bloomberg SRE, March 2020](https://leetcode.com/discuss/post/589136/bloomberg-sre-nyc-march-2020-no-offer/)
 
 Directly opened. Candidate describes database fault tolerance and variable-load system design; RD105 adapts availability theme to RDS deployment models.
+
+## E83
+
+[LinkedIn · Challa Parthasaradi AWS DevOps interview recap](https://www.linkedin.com/posts/challa-parthasaradi-5636662a0_aws-devops-linux-activity-7374070446780198912-NYpy) · accessed 2026-12-31, public excerpt. Candidate self-reports questions on CloudWatch versus CloudTrail, audit and application log retention, and notification delivery. AO101, AO107, AO108 and AO208 use those themes; answers are original and technical claims checked against AWS references.
+
+## E84
+
+[LinkedIn · Keti Pradeep AWS Cloud/DevOps interview recap](https://www.linkedin.com/posts/pradeep-k-264kp_hi-everyone-this-is-pradeep-i-have-16-activity-7379008845924413440-LHqK) · accessed 2026-12-31, public excerpt. Candidate self-reports a junior-cloud interview discussing monitoring tools, metrics/alarms/logs, server and intermittent application failures. AO202, AO306 and AO416 are original design and practical incident variations on those themes.
+
+## E85
+
+[LinkedIn · Soumya Ranjan Nayak DevOps interview recap](https://www.linkedin.com/posts/soumya-ranjan-nayak-954a18162_devops-devopsinterview-aws-activity-7508245249471995904-E0Ft) · accessed 2026-12-31, public excerpt. Candidate mentions AWS resource monitoring and CloudWatch in a broader DevOps interview. AO106 is original dashboard practice linked to the general monitoring theme.
+
+## E86
+
+[Reddit · AWS debugging scenarios discussion](https://www.reddit.com/r/devops/comments/1fs9y2h) · accessed 2026-12-31. A commenter describing recent junior technical interviews recommends explaining CloudTrail versus CloudWatch and an example of using both to troubleshoot. AO302 is an original evidence-correlation exercise inspired by the reported advice.
+
+**Evidence limits:** public interview anecdotes and anonymous comments are not independently verified or frequency estimates. No gated content accessed. Technical answers and incidents are documentation-based expansions, not candidate claims of personal experience.
