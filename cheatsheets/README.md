@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Platform engineering](platform-engineering.md)
 - [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)
 - [Nginx and reverse proxies](nginx.md)
@@ -88,6 +89,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Platform engineering](platform-engineering.md)
 - [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)
 - [Nginx and reverse proxies](nginx.md)

@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Platform engineering expansion · 2026-12-31
+
+19 source keys: CNCF Platforms and Maturity Model, DORA platform engineering and delivery metrics, Backstage catalog/template documentation, Kubernetes tenancy and policy, OpenGitOps, Crossplane v2 composition APIs, NIST SSDF, Google SRE and the legacy platformengineering.org reference. Checked public results 2026-12-31. Legacy X45, X33 and X35 preserved. Examples are conceptual and version-dependent; check installed Backstage, Kubernetes and Crossplane capabilities. Candidate reports are public excerpts, not employer-verified.
+
+[References](../interview-questions/platform-engineering.md#references).
+
 ## Deployment strategies expansion · 2026-12-31
 
 27 official or primary upstream sources verified, including Kubernetes, AWS, Google SRE, Argo Rollouts, Gateway API, Istio, GitLab database migration practices, OpenFeature and DORA. Original X44=KDEP, X20=ALBHEALTH, X35=SLO retained. Three full public candidate accounts opened.

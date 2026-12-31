@@ -276,6 +276,12 @@
 
 3 learning topics · 2 incident areas · [4 labs](interview-questions/system-design-deployments-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/system-design-deployments.md#quick-revision).
 
+### 45. Platform engineering · 40 questions
+
+[Read concepts](interview-questions/platform-engineering.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/platform-engineering-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/platform-engineering.md)
+
+3 learning topics · 3 incident areas · [4 labs](interview-questions/platform-engineering-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/platform-engineering.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -288,10 +294,11 @@
 
 
 
-- [Platforms](interview-questions/platform-engineering.md)
+
 
 ## Production cheatsheets
 
+- [Platform engineering](cheatsheets/platform-engineering.md)
 - [Deployment strategies](cheatsheets/system-design-deployments.md)
 - [System design](cheatsheets/system-design.md)
 - [Nginx and reverse proxies](cheatsheets/nginx.md)

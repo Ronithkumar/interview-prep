@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Platform engineering expansion
+
+Reviewed 2026-12-31 from main 9d621996733420ceffab06647ece558e6526c6f6. Preserved five prior prompts and legacy entry links. Added 35 primary prompts: 8 Basic, 11 Intermediate, 5 Advanced, 8 scenarios and 8 tricky.
+
+PASS: 40 unique IDs, all 19 source keys resolved and used, complete topic grouping and row schemas, eight bash syntax checks. PASS: four offline synthetic labs (16 checks): stable retry identity, tenant scope/quota, outcome interpretation, and preservation of consumer customization. No cloud, Backstage, Kubernetes, Crossplane, real authorization, actual provisioning or deployment was executed.
+
 ## Deployment strategies expansion
 
 Reviewed 2026-12-31 from main feb1c3fd2f28d85374d023438b296af29634a304. Preserved five prior prompts and legacy entry links. Added 41 primary prompts: 8 Basic, 12 Intermediate, 6 Advanced, 10 scenarios and 10 tricky.

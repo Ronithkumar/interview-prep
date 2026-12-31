@@ -777,4 +777,13 @@
 - [Rollback is triggered but the stable version cannot handle the restored traffic. What next?](system-design-deployments.md#case-dp409)
 - [A microservice rollout breaks older consumers. What next?](system-design-deployments.md#case-dp410)
 
-- [A template update breaks new services. What next?](../interview-questions/platform-engineering.md#scenario)
+### Platform engineering incidents
+
+- [A template update breaks new services. What next?](platform-engineering.md#case-pe401)
+- [A self-service request timed out after creating a repository. How do you avoid duplicate resources?](platform-engineering.md#case-pe402)
+- [Developers can see a provisioning form but requests fail with Forbidden. What next?](platform-engineering.md#case-pe403)
+- [A new service can't schedule its pods even though the template pipeline passed. What do you check?](platform-engineering.md#case-pe404)
+- [Developer adoption rises but production delivery gets slower. How do you investigate?](platform-engineering.md#case-pe405)
+- [A new standard admission rule unexpectedly blocks deployments for several teams. What next?](platform-engineering.md#case-pe406)
+- [A deployment dashboard reports green but an internal customer cannot reach its service. What do you check?](platform-engineering.md#case-pe407)
+- [A team needs a configuration that the golden path doesn't allow. How do you handle it?](platform-engineering.md#case-pe408)

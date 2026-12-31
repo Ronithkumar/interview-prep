@@ -623,3 +623,17 @@ Vishal Gupta — self-reported DevOps interview on Kubernetes deployment strateg
 [Public candidate account](https://www.linkedin.com/posts/vishal-gupta-aab60a165_ey-devops-kubernetes-activity-7435305449312346112-oW3o) · accessed 2026-12-31.
 
 Separate inaccessible candidate report excluded rather than relying on incomplete text. Interview prompts and incident scenarios independently written; no frequency claims.
+
+## E116
+Ramagiri Jithendar, public first-person Platform Engineer interview report, mentions shared Jenkins pipelines/auth, cloud infrastructure, state management and deployment strategy. Adapted topic evidence only.
+https://www.linkedin.com/posts/jithendarramagiri_devops-platformengineer-automationengineer-activity-7374126945040494592-wpCR
+
+## E117
+Chandra Kanth, public Cloud Platform Engineer interview experience, mentions Terraform module/state governance, Kubernetes access, scaling and production troubleshooting. Adapted topic evidence only.
+https://www.linkedin.com/posts/chandra-kanth-a40b5111b_cloudplatform-devops-sre-activity-7487492120245694464-WsQe
+
+## E118
+Public Reddit thread: candidate describes an impending final technical team interview; respondents discuss automation, developer efficiency and reliability trade-offs. This is interview advice/community experience, not a transcript or a confirmed question asked of this poster.
+https://www.reddit.com/r/devops/comments/1ne1460
+
+Accessed 2026-12-31 through public search excerpts. Some posts may be gated; no employer corroboration, independent verification of the experiences, or question frequency claimed. Official documentation is separate from candidate-report themes.
