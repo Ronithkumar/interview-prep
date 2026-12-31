@@ -16,6 +16,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **DevOps and SDLC · 52** · [Read concepts](devops-fundamentals.md) · [Practice scenarios and tricky](devops-fundamentals-scenarios-and-tricky.md) · [Debug](../cheatsheets/devops-fundamentals.md)
 
+**Builds and artifacts · 39** · [Read concepts](build-tools.md) · [Practice scenarios and tricky](build-tools-scenarios-and-tricky.md) · [Debug](../cheatsheets/build-tools.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -33,7 +35,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [S3](aws-s3.md)
 - [VPC](aws-vpc.md)
 - [YAML and JSON](build-tools-configuration.md)
-- [Builds and artifacts](build-tools.md)
 - [CI/CD](cicd.md)
 - [FinOps](cloud-cost.md)
 - [Databases](databases.md)

@@ -283,3 +283,9 @@ Aggregate listing with a March 2025 account asking candidates to discuss the Dev
 [GeeksforGeeks · Crest Data Systems DevOps campus interview](https://www.geeksforgeeks.org/interview-experiences/crest-data-systems-interview-experience-for-devops-on-campus/)
 
 First-person 2023 report describes DevOps purpose and why a declarative infrastructure tool may be preferable to scripts. Supports introductory infrastructure-as-code discussion.
+
+## E47
+
+[GeeksforGeeks · JP Morgan SDET role, experienced](https://www.geeksforgeeks.org/interview-experiences/jp-morgan-interview-experience-sdet-role-for-experienced/)
+
+First-person report updated July 2021 describes a technical round with Maven lifecycle among other Java and testing subjects. This is an adjacent SDET role, not a DevOps candidate account. It motivates the lifecycle theme only; the questions and answers here are original.

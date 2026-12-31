@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Builds and artifacts expansion
+
+- Expanded the five-prompt round to 39 questions: [24 concepts](interview-questions/build-tools.md) and [nine scenarios plus six tricky questions](interview-questions/build-tools-scenarios-and-tricky.md).
+- Added [nine operational cards](cheatsheets/build-tools.md), three labs, and local archive/digest and npm lockfile fixtures. Kept all five prior prompts and existing entry links.
+- Reviewed 22 official source destinations and an adjacent-role candidate account. Local fixtures passed; Maven, Gradle and registry publishing were not executed.
+- Total: 850 primary prompts, with 39 focused rounds queued.
+
 ## 2026-12-31 · DevOps fundamentals and SDLC expansion
 
 - Promoted the original five-prompt focused round to 52 questions: [33 concepts](interview-questions/devops-fundamentals.md) and [11 scenarios plus eight tricky questions](interview-questions/devops-fundamentals-scenarios-and-tricky.md). Kept the original concept filename and former section links, and retained all five question prompts.

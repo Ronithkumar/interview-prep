@@ -156,9 +156,25 @@ Open validation includes a controlled GitHub merge queue, hosted runner, real si
 
 ### 6. [Builds and artifacts](../interview-questions/build-tools.md)
 
-Focused round · [Opening question](../interview-questions/build-tools.md#basic) · [Incident](../interview-questions/build-tools.md#scenario)
+Expanded · **39 primary questions** including nine scenarios. [Operational runbooks](../cheatsheets/build-tools.md) · [Three labs](../interview-questions/build-tools-scenarios-and-tricky.md#labs).
 
-The build is green but no integration tests ran. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 9 |
+| Advanced | 7 |
+| Scenarios | 9 |
+| Tricky | 6 |
+
+| Skill | Explain | Investigate |
+| --- | --- | --- |
+| Maven lifecycle | [Verify](../interview-questions/build-tools.md#bt101) | [Missing integration tests](../interview-questions/build-tools-scenarios-and-tricky.md#bt401) |
+| Dependency graph | [Version conflict](../interview-questions/build-tools.md#bt203) | [Runtime linkage error](../interview-questions/build-tools-scenarios-and-tricky.md#bt403) |
+| Artifact integrity | [Provenance](../interview-questions/build-tools.md#bt304) | [Digest mismatch](../interview-questions/build-tools-scenarios-and-tricky.md#bt408) |
+| Reproducible builds | [Rebuild and compare](../interview-questions/build-tools.md#bt302) | [Different checksums](../interview-questions/build-tools-scenarios-and-tricky.md#bt404) |
+| npm and Gradle | [Strict CI](../interview-questions/build-tools.md#bt209) | [Manifest change](../interview-questions/build-tools-scenarios-and-tricky.md#bt407) |
+
+Python ZIP and npm fixtures exercised locally; Maven and Gradle execution remains open. [Audit](TECHNICAL-AUDIT.md#builds-and-artifacts-expansion).
 
 ### 7. [YAML and JSON](../interview-questions/build-tools-configuration.md)
 

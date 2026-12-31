@@ -10,6 +10,10 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Builds and artifacts expansion · 2026-12-31
+
+Opened [E47](INTERVIEW-EXPERIENCES.md#e47), a candidate account from an adjacent SDET role covering Maven lifecycle. Reviewed the official Maven lifecycle, dependency management, POM, reactor, Surefire, Failsafe, repository settings and deployment documentation; npm CI and lockfile docs, Gradle dependency locking and cache docs, SLSA and CycloneDX. Retrieved 22 official source URLs successfully; excluded two unavailable initial links and replaced the Maven publishing source with the official Deploy Plugin page. [References](../interview-questions/build-tools.md#references).
+
 ## DevOps fundamentals/SDLC expansion · 2026-12-31
 
 Opened four additional candidate-account pages [E43–E46](INTERVIEW-EXPERIENCES.md#e43), including a campus role, a hiring-manager report and an aggregate listing. Confirmed themes of DevOps responsibilities, lifecycle, Agile, CI/CD and infrastructure as code, without reproducing an employer answer bank or inferring frequency.
