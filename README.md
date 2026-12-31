@@ -156,11 +156,17 @@
 
 5 learning topics · 4 incident areas · [3 labs](interview-questions/aws-rds-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-rds.md#quick-revision).
 
+### 25. Ansible · 43 questions
+
+[Read concepts](interview-questions/ansible.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/ansible-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/ansible.md)
+
+3 learning topics · 2 incident areas · [2 labs](interview-questions/ansible-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/ansible.md#quick-revision).
+
 ## Delivery and cloud
 
 
 
-- [AWS · 11 service rounds](interview-questions/aws.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
+- [AWS · 11 service rounds](interview-questions/aws.md) · [Argo CD](interview-questions/gitops.md)
 
 ## Operations and design
 
@@ -172,6 +178,7 @@
 
 ## Production cheatsheets
 
+- [Ansible](cheatsheets/ansible.md)
 - [AWS RDS and Aurora](cheatsheets/aws-rds.md)
 - [AWS ECR, ECS and EKS](cheatsheets/aws-containers.md)
 - [Helm](cheatsheets/helm.md)

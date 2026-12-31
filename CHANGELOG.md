@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Ansible expansion
+
+- Expanded five focused prompts to 43 primary questions: [27 concepts](interview-questions/ansible.md) and [9 scenarios plus 7 tricky questions](interview-questions/ansible-scenarios-and-tricky.md).
+- Added [9 incident cards](cheatsheets/ansible.md) and 2 labs. Retained the earlier prompts and legacy links.
+- Retrieved 25 official sources and reviewed existing candidate theme. Nine local synthetic convergence, inventory and batch checks passed; no actual Ansible runtime or SSH/remote operations.
+- Total: 2013 primary prompts; 20 focused rounds remain.
+
 ## 2026-12-31 · AWS RDS and Aurora expansion
 
 - Expanded five focused prompts to 69 primary questions: [36 concepts](interview-questions/aws-rds.md) and [18 scenarios plus 15 tricky questions](interview-questions/aws-rds-scenarios-and-tricky.md).

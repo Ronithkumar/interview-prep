@@ -511,7 +511,17 @@
 - [A team wants to migrate from DynamoDB locks to S3 native lockfiles. What is your approach?](terraform.md#case-tf414)
 - [A Terraform test unexpectedly launches real resources. What do you do?](terraform.md#case-tf415)
 
-- [A role restarts a service on every run. What next?](../interview-questions/ansible.md#scenario)
+### Ansible incidents
+
+- [A role restarts a service on every run. What next?](ansible.md#case-an401)
+- [Ansible reports UNREACHABLE for only one host. How do you start?](ansible.md#case-an402)
+- [A playbook modifies the wrong environment. What should you do?](ansible.md#case-an403)
+- [A configuration file changed but the service did not reload after a later task failed. What next?](ansible.md#case-an404)
+- [A playbook succeeds in check mode but fails during the real run. What next?](ansible.md#case-an405)
+- [A role's file permission differs between Debian and RHEL targets. How do you triage?](ansible.md#case-an406)
+- [A rolling update takes several web servers offline at once. What next?](ansible.md#case-an407)
+- [A secret appeared in the rendered diff or CI logs. How do you respond?](ansible.md#case-an408)
+- [A one-time database operation runs once for each serial batch. What do you do?](ansible.md#case-an409)
 
 - [A hotfix keeps disappearing. What next?](../interview-questions/gitops.md#scenario)
 

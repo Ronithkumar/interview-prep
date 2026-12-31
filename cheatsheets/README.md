@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Ansible](ansible.md)
 - [AWS RDS and Aurora](aws-rds.md)
 - [AWS ECR, ECS and EKS](aws-containers.md)
 - [Helm](helm.md)
@@ -68,6 +69,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Ansible](ansible.md)
 - [AWS RDS and Aurora](aws-rds.md)
 - [AWS ECR, ECS and EKS](aws-containers.md)
 - [Helm](helm.md)

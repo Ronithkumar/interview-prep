@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Ansible expansion · 2026-12-31
+
+All 25 official Ansible documentation destinations retrieved directly, redirecting to current official docs. Original X27/Z20 retained; previously indexed [E54](INTERVIEW-EXPERIENCES.md#e54) gives broad Ansible/Terraform practical round context, not a verbatim question. No new candidate report of an exact Ansible question was verified.
+
+[References](../interview-questions/ansible.md#references).
+
 ## AWS RDS and Aurora expansion · 2026-12-31
 
 Reviewed 67 distinct primary AWS and PostgreSQL technical references (68 keys), including eight distinct AWS CLI references; original X22/Y13/Y15 retained. Current Database Insights guidance, traditional Multi-AZ instance versus Multi-AZ cluster, read replica and Aurora topology distinguished. New [E80–E82](INTERVIEW-EXPERIENCES.md#e80) are candidate themes, not verbatim prompts or frequency claims. No AWS or database operations.
