@@ -515,9 +515,24 @@ Connections time out after a failover. What next?
 
 ### 23. [ECR, ECS and EKS](../interview-questions/aws-containers.md)
 
-Focused round · [Opening question](../interview-questions/aws-containers.md#basic) · [Incident](../interview-questions/aws-containers.md#scenario)
+Expanded · **67 primary questions** including 17 scenarios. [Operational runbooks](../cheatsheets/aws-containers.md) · [3 labs](../interview-questions/aws-containers-scenarios-and-tricky.md#labs).
 
-An ECS deployment reports CannotPullContainerError. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 8 |
+| Intermediate | 21 |
+| Advanced | 7 |
+| Scenarios | 17 |
+| Tricky | 14 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Registry and immutable software supply chain | [Study](../interview-questions/aws-containers.md#ct101) |
+| ECS scheduling, deployment and operations | [Study](../interview-questions/aws-containers.md#ct102) |
+| Managed Kubernetes on AWS | [Study](../interview-questions/aws-containers.md#ct107) |
+| Identity, lifecycle and cost decisions | [Study](../interview-questions/aws-containers.md#ct201) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-ecr-ecs-and-eks-expansion).
 
 ### 24. [CloudWatch and CloudTrail](../interview-questions/aws-observability.md)
 

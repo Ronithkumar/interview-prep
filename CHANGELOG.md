@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS ECR, ECS and EKS expansion
+
+- Expanded five focused prompts to 67 primary questions: [36 concepts](interview-questions/aws-containers.md) and [17 scenarios plus 14 tricky questions](interview-questions/aws-containers-scenarios-and-tricky.md).
+- Added [17 incident cards](cheatsheets/aws-containers.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Added ECR identity, immutable release and retention, ECS service/task lifecycle, capacity/rollout/back-end integration and EKS control plane/compute/add-on/workload identity operations. Three synthetic labs passed. Existing AWS production guide remains intact; dedicated container cards are additive.
+- Total: 1911 primary prompts; 22 focused rounds remain.
+
 ## 2026-12-31 · Helm expansion
 
 - Expanded five focused prompts to 65 primary questions: [38 concepts](interview-questions/helm.md) and [13 scenarios plus 14 tricky questions](interview-questions/helm-scenarios-and-tricky.md).

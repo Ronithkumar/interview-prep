@@ -448,7 +448,25 @@
 
 - [Connections time out after a failover. What next?](../interview-questions/aws-rds.md#scenario)
 
-- [An ECS deployment reports CannotPullContainerError. What next?](../interview-questions/aws-containers.md#scenario)
+### AWS ECR, ECS and EKS incidents
+
+- [An ECS deployment reports CannotPullContainerError. What next?](aws-containers.md#case-ct401)
+- [The CI pipeline receives ECR push AccessDenied although Docker login succeeded. What do you check?](aws-containers.md#case-ct402)
+- [A release tag already exists in ECR and the pipeline cannot overwrite it. What next?](aws-containers.md#case-ct403)
+- [ECS tasks cannot pull images in private subnets but public test tasks succeed. How do you investigate?](aws-containers.md#case-ct404)
+- [An ECS service deployment remains pending and desired count is not met. What do you inspect?](aws-containers.md#case-ct405)
+- [An ECS service starts its tasks then replaces them repeatedly. How do you isolate failure?](aws-containers.md#case-ct406)
+- [ECS application gets AccessDenied on S3 but image pulls successfully. What next?](aws-containers.md#case-ct407)
+- [The ECS rollout is blocked after a new task definition with higher CPU and memory. What do you do?](aws-containers.md#case-ct408)
+- [ECS tasks are running but ALB returns errors. How do you investigate?](aws-containers.md#case-ct409)
+- [A new ECS task cannot initialize logging or a referenced secret. What do you inspect?](aws-containers.md#case-ct410)
+- [EKS Pod shows ImagePullBackOff although the image exists in ECR. What next?](aws-containers.md#case-ct411)
+- [An EKS workload starts but receives AWS AccessDenied. How do you check IRSA or Pod Identity?](aws-containers.md#case-ct412)
+- [EKS Pods remain pending after scaling replicas during a traffic spike. How do you narrow it down?](aws-containers.md#case-ct413)
+- [A new EKS managed node group does not join the cluster. What do you inspect?](aws-containers.md#case-ct414)
+- [EKS Ingress never receives an ALB address. How would you debug?](aws-containers.md#case-ct415)
+- [An EKS add-on update causes DNS or Pod networking failures. What next?](aws-containers.md#case-ct416)
+- [A deployment rollback fails because the previous image disappeared from ECR. How do you recover?](aws-containers.md#case-ct417)
 
 - [An outage produced no alarm. What next?](../interview-questions/aws-observability.md#scenario)
 

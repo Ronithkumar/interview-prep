@@ -50,12 +50,13 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Helm · 65** · [Read concepts](helm.md) · [Practice scenarios and tricky](helm-scenarios-and-tricky.md) · [Debug](../cheatsheets/helm.md)
 
+**AWS ECR, ECS and EKS · 67** · [Read concepts](aws-containers.md) · [Practice scenarios and tricky](aws-containers-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-containers.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
 
 - [Ansible](ansible.md)
-- [ECR, ECS and EKS](aws-containers.md)
 - [AWS delivery services](aws-delivery.md)
 - [CloudWatch and CloudTrail](aws-observability.md)
 - [RDS](aws-rds.md)

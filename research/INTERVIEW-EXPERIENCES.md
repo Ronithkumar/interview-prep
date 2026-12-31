@@ -441,3 +441,15 @@ Directly opened, candidate reports resume-driven CDN and CloudFront questions, n
 [Amazon SDE-2 interview, June 2025](https://leetcode.com/discuss/post/6841317/amazon-sde-2-interview-experience-by-cla-9dxb/)
 
 Directly opened. Candidate describes DNS resolver design with health checks and TTL follow-up; adapted to AWS-specific handling in DC105 and DC202.
+
+## E77
+
+[LinkedIn · Ram K. DevOps interview recap](https://www.linkedin.com/posts/juniorksr_devops-aws-cloudcomputing-activity-7323385638609711106-wH8m) · accessed 2026-12-31, public excerpt. Self-reported 45-minute interview mentions ECS/ECR concepts and building/publishing ECR images. CT101 and CT104 are original answers to adapted themes.
+
+## E78
+
+[LinkedIn · Subhadra Nandula AWS DevOps interview recap](https://www.linkedin.com/posts/subhadra-nandula_hi-everyone-today-i-have-attended-the-interview-activity-7415249888671608832-CsjN) · accessed 2026-12-31, public excerpt. Self-reported interview describes a CI image pushed to ECR and questions about connecting the image change to GitOps delivery. CT302 is an original practice adaptation, not a claim that Argo CD itself monitors ECR automatically.
+
+## E79
+
+[LinkedIn · Vishwanath R DevOps interview recap](https://www.linkedin.com/posts/vishwanath-rp_devops-kubernetes-aws-activity-7467920774490660864-ZOh-) · accessed 2026-12-31, public excerpt. Self-described three-plus years candidate reports EKS architecture, pending-Pod autoscaler behavior and regional recovery themes. CT107, CT304, CT307 and CT413 are original questions/incident variations on those themes.
