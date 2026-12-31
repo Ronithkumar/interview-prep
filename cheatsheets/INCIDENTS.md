@@ -632,7 +632,17 @@
 - [A vulnerability is announced for a library already in production. What next?](devsecops.md#case-ds408)
 - [A DAST report lists many findings on a test environment. How do you triage?](devsecops.md#case-ds409)
 
-- [A renewal succeeds but clients report expiry. What next?](../interview-questions/devsecops-secrets.md#scenario)
+### Secrets and certificates incidents
+
+- [A renewal succeeds but clients report expiry. What next?](devsecops-secrets.md#case-sc401)
+- [A deployment fails with database authentication errors after secret rotation. What next?](devsecops-secrets.md#case-sc402)
+- [A credential is committed to Git or exposed in CI logs. What do you do?](devsecops-secrets.md#case-sc403)
+- [Kubernetes Pod fails because a Secret is missing. How do you diagnose?](devsecops-secrets.md#case-sc404)
+- [A browser reports hostname mismatch but certificate is not expired. What next?](devsecops-secrets.md#case-sc405)
+- [Some clients reject the certificate chain after a change. What next?](devsecops-secrets.md#case-sc406)
+- [mTLS succeeds from one service but fails from another. Where do you look?](devsecops-secrets.md#case-sc407)
+- [A secret manager becomes unavailable and application errors increase. What next?](devsecops-secrets.md#case-sc408)
+- [Certificate renewal requests repeatedly fail. What do you check?](devsecops-secrets.md#case-sc409)
 
 ## Reliability
 

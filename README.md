@@ -216,6 +216,12 @@
 
 4 learning topics · 2 incident areas · [4 labs](interview-questions/observability-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/observability.md#quick-revision).
 
+### 35. Secrets and certificates · 45 questions
+
+[Read concepts](interview-questions/devsecops-secrets.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/devsecops-secrets-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/devsecops-secrets.md)
+
+2 learning topics · 2 incident areas · [1 labs](interview-questions/devsecops-secrets-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/devsecops-secrets.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -225,13 +231,14 @@
 ## Operations and design
 
 - [Prometheus and Grafana](interview-questions/monitoring.md)
-- [Secrets and certificates](interview-questions/devsecops-secrets.md)
+
 - [Incidents and RCA](interview-questions/sre-incidents.md) · [Recovery](interview-questions/sre-recovery.md) · [Availability](interview-questions/sre-availability.md)
 - [Databases](interview-questions/databases.md) · [Nginx](interview-questions/nginx.md) · [FinOps](interview-questions/cloud-cost.md) · [Python](interview-questions/python.md)
 - [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [Secrets and certificates](cheatsheets/devsecops-secrets.md)
 - [OpenTelemetry](cheatsheets/observability.md)
 - [DevSecOps](cheatsheets/devsecops.md)
 - [SRE](cheatsheets/sre.md)

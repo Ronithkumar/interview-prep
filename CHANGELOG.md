@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Secrets and certificates expansion
+
+- Expanded five focused prompts to 45 primary questions: [29 concepts](interview-questions/devsecops-secrets.md) and [9 scenarios plus 7 tricky questions](interview-questions/devsecops-secrets-scenarios-and-tricky.md).
+- Added [9 incident cards](cheatsheets/devsecops-secrets.md) and 1 labs. Retained the earlier prompts and legacy links.
+- Secrets and certificates focused round: 45 Q (29 concepts, 9 scenarios, 7 tricky), four passing local checks. Exact original five prompts.
+- Total: 2445 primary prompts; 10 focused rounds remain.
+
 ## 2026-12-31 · OpenTelemetry expansion
 
 - Expanded five focused prompts to 57 primary questions: [33 concepts](interview-questions/observability.md) and [12 scenarios plus 12 tricky questions](interview-questions/observability-scenarios-and-tricky.md).

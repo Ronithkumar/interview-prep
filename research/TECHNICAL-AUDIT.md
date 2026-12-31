@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Secrets and certificates expansion
+
+Reviewed 2026-12-31 from main 41e74b8e6e1f8f1dfb2260a01f8e3fb7a194975a. Preserved five prior prompts and legacy entry links. Added 40 primary prompts: 13 Basic, 12 Intermediate, 4 Advanced, 9 scenarios and 7 tricky.
+
+Local Python + OpenSSL OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026): PASS base64 reversible; PASS trusted fixture and correct hostname; PASS wrong hostname rejected and certificate valid for next hour; PASS private temporary files removed. Group and source key checks passed. No real credentials, live network, trust store modifications or external changes.
+
 ## OpenTelemetry expansion
 
 Reviewed 2026-12-31 from main fb0180bffc7712ccc4f3e88f97fbe89884a63e5f. Preserved five prior prompts and legacy entry links. Added 52 primary prompts: 8 Basic, 18 Intermediate, 7 Advanced, 12 scenarios and 12 tricky.
