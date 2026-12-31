@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [GitOps and Argo CD](gitops.md)
 - [Ansible](ansible.md)
 - [AWS RDS and Aurora](aws-rds.md)
 - [AWS ECR, ECS and EKS](aws-containers.md)
@@ -69,6 +70,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [GitOps and Argo CD](gitops.md)
 - [Ansible](ansible.md)
 - [AWS RDS and Aurora](aws-rds.md)
 - [AWS ECR, ECS and EKS](aws-containers.md)

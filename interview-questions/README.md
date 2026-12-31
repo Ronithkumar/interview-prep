@@ -56,6 +56,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Ansible · 43** · [Read concepts](ansible.md) · [Practice scenarios and tricky](ansible-scenarios-and-tricky.md) · [Debug](../cheatsheets/ansible.md)
 
+**GitOps and Argo CD · 39** · [Read concepts](gitops.md) · [Practice scenarios and tricky](gitops-scenarios-and-tricky.md) · [Debug](../cheatsheets/gitops.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -66,7 +68,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)
 - [DevSecOps](devsecops.md)
-- [GitOps and Argo CD](gitops.md)
 - [Grafana](grafana.md)
 - [Log aggregation](logging.md)
 - [Nginx and reverse proxies](nginx.md)

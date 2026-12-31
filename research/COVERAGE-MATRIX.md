@@ -607,9 +607,23 @@ Expanded · **43 primary questions** including 9 scenarios. [Operational runbook
 
 ### 28. [GitOps and Argo CD](../interview-questions/gitops.md)
 
-Focused round · [Opening question](../interview-questions/gitops.md#basic) · [Incident](../interview-questions/gitops.md#scenario)
+Expanded · **39 primary questions** including 8 scenarios. [Operational runbooks](../cheatsheets/gitops.md) · [2 labs](../interview-questions/gitops-scenarios-and-tricky.md#labs).
 
-A hotfix keeps disappearing. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 9 |
+| Intermediate | 10 |
+| Advanced | 6 |
+| Scenarios | 8 |
+| Tricky | 6 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| GitOps foundations and controllers | [Study](../interview-questions/gitops.md#go101) |
+| Rendering, synchronization and resource ownership | [Study](../interview-questions/gitops.md#go201) |
+| Security, release policy and recovery | [Study](../interview-questions/gitops.md#go208) |
+
+[Technical audit](TECHNICAL-AUDIT.md#gitops-and-argo-cd-expansion).
 
 ## Operations
 

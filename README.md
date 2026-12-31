@@ -162,11 +162,17 @@
 
 3 learning topics · 2 incident areas · [2 labs](interview-questions/ansible-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/ansible.md#quick-revision).
 
+### 26. GitOps and Argo CD · 39 questions
+
+[Read concepts](interview-questions/gitops.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/gitops-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/gitops.md)
+
+3 learning topics · 3 incident areas · [2 labs](interview-questions/gitops-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/gitops.md#quick-revision).
+
 ## Delivery and cloud
 
 
 
-- [AWS · 11 service rounds](interview-questions/aws.md) · [Argo CD](interview-questions/gitops.md)
+- [AWS · 11 service rounds](interview-questions/aws.md)
 
 ## Operations and design
 
@@ -178,6 +184,7 @@
 
 ## Production cheatsheets
 
+- [GitOps and Argo CD](cheatsheets/gitops.md)
 - [Ansible](cheatsheets/ansible.md)
 - [AWS RDS and Aurora](cheatsheets/aws-rds.md)
 - [AWS ECR, ECS and EKS](cheatsheets/aws-containers.md)
