@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [AWS RDS and Aurora](aws-rds.md)
 - [AWS ECR, ECS and EKS](aws-containers.md)
 - [Helm](helm.md)
 - [Container internals](docker-internals.md)
@@ -67,6 +68,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [AWS RDS and Aurora](aws-rds.md)
 - [AWS ECR, ECS and EKS](aws-containers.md)
 - [Helm](helm.md)
 - [Container internals](docker-internals.md)

@@ -5,9 +5,9 @@
 Content baseline reviewed 2026-12-29. Reading-layout revision published and Git expansion reviewed 2026-12-31.
 
 - [x] Initial remote inspection. GitHub showed an empty repository. The first commit created a README on main.
-- [x] 23 expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165, Git 114, DevOps/SDLC 52, builds/artifacts 39, YAML/JSON 32, CI/CD 49, Jenkins 93, GitHub Actions 42, Docker 92, Kubernetes 101, AWS IAM 84, AWS VPC 66, AWS EC2, EBS, AMIs 83, AWS foundations 61, AWS S3 70, AWS load balancing, Auto Scaling 61, Terraform 74, AWS Route 53, CloudFront 69, Container internals 37, Helm 65 and AWS ECR, ECS and EKS 67. Their 1801 prompts include 403 incidents.
-- [x] 22 focused rounds with five prompts each. These add 110 prompts including 22 incidents.
-- [x] 24 production cheatsheets, a symptom index, three original SadServers-style drills, 81 core lab exercises and twelve mock rounds.
+- [x] 24 expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165, Git 114, DevOps/SDLC 52, builds/artifacts 39, YAML/JSON 32, CI/CD 49, Jenkins 93, GitHub Actions 42, Docker 92, Kubernetes 101, AWS IAM 84, AWS VPC 66, AWS EC2, EBS, AMIs 83, AWS foundations 61, AWS S3 70, AWS load balancing, Auto Scaling 61, Terraform 74, AWS Route 53, CloudFront 69, Container internals 37, Helm 65, AWS ECR, ECS, EKS 67 and AWS RDS and Aurora 69. Their 1870 prompts include 421 incidents.
+- [x] 21 focused rounds with five prompts each. These add 105 prompts including 21 incidents.
+- [x] 25 production cheatsheets, a symptom index, three original SadServers-style drills, 84 core lab exercises and twelve mock rounds.
 - [x] Technical source review, local documentation validation and selected isolated tests.
 - [x] Reorganized the existing Linux, Bash, Networking and Git pages into a topic-first reading pattern without adding or dropping questions during that layout revision. Each topic has visible answers, stable old anchors and direct difficulty links.
 - [ ] Promote focused rounds to full chapters with dedicated labs, expanded questions and independent review.
@@ -15,7 +15,7 @@ Content baseline reviewed 2026-12-29. Reading-layout revision published and Git 
 
 ## Expansion queue
 
-Expand and migrate **one subject at a time**. Use topic-first learning order with difficulty levels inside topics. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The 23 expanded chapters use this layout; former focused-round concept filenames may be retained for stable links. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
+Expand and migrate **one subject at a time**. Use topic-first learning order with difficulty levels inside topics. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The 24 expanded chapters use this layout; former focused-round concept filenames may be retained for stable links. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
 
 1. [x] **Linux** · [85 concepts](interview-questions/linux-concepts.md) · [30 scenarios and 25 tricky questions](interview-questions/linux-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/linux.md). All 34 prior IDs retained.
 2. [x] **Bash** · [85 concepts](interview-questions/bash-concepts.md) · [30 scenarios and 30 tricky questions](interview-questions/bash-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/bash.md). All 31 prior IDs retained. Eight labs and 49 new runnable examples.
@@ -40,10 +40,11 @@ Expand and migrate **one subject at a time**. Use topic-first learning order wit
 21. [x] **Container internals** · [23 concepts](interview-questions/docker-internals.md) · [8 scenarios and 6 tricky questions](interview-questions/docker-internals-scenarios-and-tricky.md) · [8 incident cards](cheatsheets/docker-internals.md). Five earlier prompts retained; 2 labs.
 22. [x] **Helm** · [38 concepts](interview-questions/helm.md) · [13 scenarios and 14 tricky questions](interview-questions/helm-scenarios-and-tricky.md) · [13 incident cards](cheatsheets/helm.md). Five earlier prompts retained; 1 labs.
 23. [x] **AWS ECR, ECS and EKS** · [36 concepts](interview-questions/aws-containers.md) · [17 scenarios and 14 tricky questions](interview-questions/aws-containers-scenarios-and-tricky.md) · [17 incident cards](cheatsheets/aws-containers.md). Five earlier prompts retained; 3 labs.
-24. [ ] Continue through the [remaining 22 rounds](research/COVERAGE-MATRIX.md) individually, prioritizing core delivery and cloud topics. Track remaining coverage and lab validation.
+24. [x] **AWS RDS and Aurora** · [36 concepts](interview-questions/aws-rds.md) · [18 scenarios and 15 tricky questions](interview-questions/aws-rds-scenarios-and-tricky.md) · [18 incident cards](cheatsheets/aws-rds.md). Five earlier prompts retained; 3 labs.
+25. [ ] Continue through the [remaining 21 rounds](research/COVERAGE-MATRIX.md) individually, prioritizing core delivery and cloud topics. Track remaining coverage and lab validation.
 
 For each subject retain IDs, audit overlap, verify technical citations, exercise safe examples and publish a reviewed revision before advancing.
 
-**Counting rule.** The 1911 primary prompts include 425 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
+**Counting rule.** The 1975 primary prompts include 442 incident questions. Follow-ups attached to expanded answers, mock prompts, revision links and repeated runbook text do not increase that count. A focused round includes short spoken follow-ups that build on its opening answer.
 
 [Coverage and gaps](research/COVERAGE-MATRIX.md) · [Audit](research/TECHNICAL-AUDIT.md)

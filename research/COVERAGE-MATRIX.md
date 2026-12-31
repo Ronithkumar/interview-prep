@@ -509,9 +509,25 @@ Expanded · **69 primary questions** including 18 scenarios. [Operational runboo
 
 ### 22. [RDS](../interview-questions/aws-rds.md)
 
-Focused round · [Opening question](../interview-questions/aws-rds.md#basic) · [Incident](../interview-questions/aws-rds.md#scenario)
+Expanded · **69 primary questions** including 18 scenarios. [Operational runbooks](../cheatsheets/aws-rds.md) · [3 labs](../interview-questions/aws-rds-scenarios-and-tricky.md#labs).
 
-Connections time out after a failover. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 12 |
+| Intermediate | 15 |
+| Advanced | 9 |
+| Scenarios | 18 |
+| Tricky | 15 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| RDS basics, deployment, instance storage and Aurora | [Study](../interview-questions/aws-rds.md#rd101) |
+| Connection architecture, subnet groups, authentication and encryption | [Study](../interview-questions/aws-rds.md#rd102) |
+| Backups, recovery and cross-Region design | [Study](../interview-questions/aws-rds.md#rd107) |
+| Parameter groups, maintenance and safe upgrades | [Study](../interview-questions/aws-rds.md#rd109) |
+| Monitoring, performance and cost | [Study](../interview-questions/aws-rds.md#rd210) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-rds-and-aurora-expansion).
 
 ### 23. [ECR, ECS and EKS](../interview-questions/aws-containers.md)
 

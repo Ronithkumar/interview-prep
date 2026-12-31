@@ -150,6 +150,12 @@
 
 4 learning topics · 3 incident areas · [3 labs](interview-questions/aws-containers-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-containers.md#quick-revision).
 
+### 24. AWS RDS and Aurora · 69 questions
+
+[Read concepts](interview-questions/aws-rds.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-rds-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-rds.md)
+
+5 learning topics · 4 incident areas · [3 labs](interview-questions/aws-rds-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-rds.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -166,6 +172,7 @@
 
 ## Production cheatsheets
 
+- [AWS RDS and Aurora](cheatsheets/aws-rds.md)
 - [AWS ECR, ECS and EKS](cheatsheets/aws-containers.md)
 - [Helm](cheatsheets/helm.md)
 - [Container internals](cheatsheets/docker-internals.md)

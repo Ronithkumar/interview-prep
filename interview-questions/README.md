@@ -52,6 +52,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS ECR, ECS and EKS · 67** · [Read concepts](aws-containers.md) · [Practice scenarios and tricky](aws-containers-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-containers.md)
 
+**AWS RDS and Aurora · 69** · [Read concepts](aws-rds.md) · [Practice scenarios and tricky](aws-rds-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-rds.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -59,7 +61,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Ansible](ansible.md)
 - [AWS delivery services](aws-delivery.md)
 - [CloudWatch and CloudTrail](aws-observability.md)
-- [RDS](aws-rds.md)
 - [FinOps](cloud-cost.md)
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)

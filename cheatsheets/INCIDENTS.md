@@ -446,7 +446,26 @@
 - [CloudFront sends requests to the wrong origin for one path.](aws-dns-cdn.md#case-dc417)
 - [CloudFront charges rise even though user traffic is similar.](aws-dns-cdn.md#case-dc418)
 
-- [Connections time out after a failover. What next?](../interview-questions/aws-rds.md#scenario)
+### AWS RDS and Aurora incidents
+
+- [Connections time out after a failover. What next?](aws-rds.md#case-rd401)
+- [A new application cannot connect to a private RDS instance.](aws-rds.md#case-rd402)
+- [Password rotation is followed by application authentication errors.](aws-rds.md#case-rd403)
+- [An IAM database token cannot authenticate.](aws-rds.md#case-rd404)
+- [RDS CPU is high and application response time has increased.](aws-rds.md#case-rd405)
+- [RDS free storage is falling rapidly.](aws-rds.md#case-rd406)
+- [Database connections are exhausted after application scaling.](aws-rds.md#case-rd407)
+- [A read replica returns stale data for newly updated records.](aws-rds.md#case-rd408)
+- [An accidental DELETE damaged application data.](aws-rds.md#case-rd409)
+- [A recovered RDS snapshot instance cannot be accessed by its application.](aws-rds.md#case-rd410)
+- [RDS Proxy borrow latency increases despite moderate database CPU.](aws-rds.md#case-rd411)
+- [Database TLS connections fail after certificate rotation.](aws-rds.md#case-rd412)
+- [A parameter group change remains pending-reboot.](aws-rds.md#case-rd413)
+- [A planned major version upgrade fails compatibility tests.](aws-rds.md#case-rd414)
+- [RDS backup retention is unexpectedly disabled or insufficient.](aws-rds.md#case-rd415)
+- [RDS status reports inaccessible encryption credentials.](aws-rds.md#case-rd416)
+- [RDS spending increases without proportional traffic growth.](aws-rds.md#case-rd417)
+- [Database writes fail after switching to a new cluster endpoint.](aws-rds.md#case-rd418)
 
 ### AWS ECR, ECS and EKS incidents
 
