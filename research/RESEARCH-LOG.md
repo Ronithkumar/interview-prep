@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Databases expansion · 2026-12-31
+
+24 official primary documentation URLs checked through web search/open during drafting, including original X39, Y15 and X22. Two public candidate reports visible within related-post/comment sections; no exact candidate prompts reproduced.
+
+[References](../interview-questions/databases.md#references).
+
 ## Backups and disaster recovery expansion · 2026-12-31
 
 20 direct primary/official references discovered and checked in public search results 2026-12-31, including the original X37 (AWS disaster recovery options) and X57 (EBS snapshots). PostgreSQL illustrations refer to v18 documentation for physical backup and verification; pg_restore current page is cited for its stable archive listing interface. AWS capabilities vary by Region, resource type and engine. CISA guidance supports ransomware recovery hygiene only. Three publicly visible report excerpts corroborate themes; no candidate source represents a guaranteed interview question.

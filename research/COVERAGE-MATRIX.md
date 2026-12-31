@@ -861,9 +861,24 @@ Expanded · **44 primary questions** including 9 scenarios. [Operational runbook
 
 ### 39. [Databases](../interview-questions/databases.md)
 
-Focused round · [Opening question](../interview-questions/databases.md#basic) · [Incident](../interview-questions/databases.md#scenario)
+Expanded · **50 primary questions** including 12 scenarios. [Operational runbooks](../cheatsheets/databases.md) · [4 labs](../interview-questions/databases-scenarios-and-tricky.md#labs).
 
-Requests time out waiting for a connection. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 10 |
+| Intermediate | 12 |
+| Advanced | 6 |
+| Scenarios | 12 |
+| Tricky | 10 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Database engine, query and transaction operations | [Study](../interview-questions/databases.md#db102) |
+| Connections, transactions and access | [Study](../interview-questions/databases.md#db101) |
+| Plans, metrics, maintenance and performance | [Study](../interview-questions/databases.md#db203) |
+| Recovery, replication and release compatibility | [Study](../interview-questions/databases.md#db107) |
+
+[Technical audit](TECHNICAL-AUDIT.md#databases-expansion).
 
 ### 40. [Nginx and reverse proxies](../interview-questions/nginx.md)
 

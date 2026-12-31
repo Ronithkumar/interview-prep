@@ -701,7 +701,20 @@
 
 ## Data and platform
 
-- [Requests time out waiting for a connection. What next?](../interview-questions/databases.md#scenario)
+### Databases incidents
+
+- [Requests time out waiting for a connection. What next?](databases.md#case-db401)
+- [The API is slow but database CPU looks normal. How do you investigate?](databases.md#case-db402)
+- [A query became slow after a schema or application release. What do you check?](databases.md#case-db403)
+- [A transaction is blocked. How do you locate the blocker?](databases.md#case-db404)
+- [Application pods cannot connect to the database after a release. What would you check?](databases.md#case-db405)
+- [The application reads stale data after a successful update. What do you do?](databases.md#case-db406)
+- [Disk usage on a database server is rising quickly. What do you investigate?](databases.md#case-db407)
+- [How would you handle a production migration that is waiting on a lock?](databases.md#case-db408)
+- [The primary database fails during business traffic. How do you respond?](databases.md#case-db409)
+- [A backup job succeeded but a restore test failed. What next?](databases.md#case-db410)
+- [A release doubles database connections even though traffic is flat. What do you check?](databases.md#case-db411)
+- [Database deadlocks increase after introducing parallel workers. How do you respond?](databases.md#case-db412)
 
 - [Nginx starts returning 504. What next?](../interview-questions/nginx.md#scenario)
 
