@@ -437,9 +437,24 @@ Expanded · **70 primary questions** including 18 scenarios. [Operational runboo
 
 ### 20. [Load balancing and Auto Scaling](../interview-questions/aws-load-balancing.md)
 
-Focused round · [Opening question](../interview-questions/aws-load-balancing.md#basic) · [Incident](../interview-questions/aws-load-balancing.md#scenario)
+Expanded · **61 primary questions** including 15 scenarios. [Operational runbooks](../cheatsheets/aws-load-balancing.md) · [3 labs](../interview-questions/aws-load-balancing-scenarios-and-tricky.md#labs).
 
-A new rollout leaves no healthy targets. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 7 |
+| Intermediate | 17 |
+| Advanced | 8 |
+| Scenarios | 15 |
+| Tricky | 14 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Load balancer foundations and EC2 fleet design | [Study](../interview-questions/aws-load-balancing.md#lb101) |
+| Listeners, routing and traffic security | [Study](../interview-questions/aws-load-balancing.md#lb202) |
+| Target health, draining and monitoring | [Study](../interview-questions/aws-load-balancing.md#lb201) |
+| Scaling strategies, lifecycle and cost | [Study](../interview-questions/aws-load-balancing.md#lb212) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-load-balancing-and-auto-scaling-expansion).
 
 ### 21. [Route 53 and CloudFront](../interview-questions/aws-dns-cdn.md)
 

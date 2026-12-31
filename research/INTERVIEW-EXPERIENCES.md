@@ -411,3 +411,21 @@ Directly opened. Candidate describes design discussion covering S3 public vs pri
 [Amazon SDE-2, AWS Seattle, Sep 2024](https://leetcode.com/discuss/post/5733774/Amazon-SDE-2-Interview-Experience-or-Seattle-or-AWS/)
 
 Directly opened. Candidate recounts discussion about regional versus global S3 during fault-tolerance design; exact question not reproduced and newer naming model independently verified in AWS documentation.
+
+## E71
+
+[LinkedIn · Pratiksha Ahirwar interview reflection](https://www.linkedin.com/posts/pratiksha-ahirwar-482a87196_my-devops-engineer-interview-reflections-activity-7429479656673841152-8Wdh) · accessed 2026-12-31, public excerpt. Self-described DevOps interview reflections mention three-tier architecture, load balancer types and ASG configuration. LB101/102 adapt these themes; answers are original and include additional documentation-based distinctions.
+
+## E72
+
+[LinkedIn · Balasubramaniyan Rajanbabu interview recap](https://www.linkedin.com/posts/balasubramaniyan-rajanbabu_aws-devops-interview-question-fresher-activity-7422324184187461634-86mH) · accessed 2026-12-31, public excerpt. Self-reported fresher AWS DevOps interview covers horizontal versus vertical scaling and scaling policy selection. LB107/212 are original practice on these themes.
+
+## E73
+
+[LinkedIn · Krishan Kumar interview topic summary](https://www.linkedin.com/posts/activekrishan_cloudcomputing-aws-azure-activity-7403957485960720384-p5Hu) · accessed 2026-12-31, public excerpt. Secondhand report explicitly describes a friend's first-round interview; load balancer types and TLS fundamentals are included. Supports the topic behind LB102/204; it is not direct firsthand evidence.
+
+## E74
+
+[Reddit · AWS interview assessment discussion](https://www.reddit.com/r/devops/comments/1ucxhw7) · accessed 2026-12-31. Public thread includes self-identified interviewer comments about assessing actual service experience and community advice emphasizing reliability, failure modes, multi-AZ and demand growth for mid-level candidates. LB216 and LB404 are original scenario/design practice related to that general advice, not claimed as exact reported interview prompts.
+
+**Evidence quality:** The reports are unverified personal descriptions, not frequency estimates or endorsed technical answers. One viral LinkedIn result initially appeared to be a candidate interview report, but the full page explicitly disclaimed attending any interviews; it was excluded. No sign-in or gated content accessed.

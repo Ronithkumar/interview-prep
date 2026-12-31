@@ -114,6 +114,12 @@
 
 5 learning topics · 5 incident areas · [3 labs](interview-questions/aws-s3-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-s3.md#quick-revision).
 
+### 18. AWS load balancing and Auto Scaling · 61 questions
+
+[Read concepts](interview-questions/aws-load-balancing.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-load-balancing-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-load-balancing.md)
+
+4 learning topics · 3 incident areas · [3 labs](interview-questions/aws-load-balancing-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-load-balancing.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -130,6 +136,7 @@
 
 ## Production cheatsheets
 
+- [AWS load balancing and Auto Scaling](cheatsheets/aws-load-balancing.md)
 - [AWS S3](cheatsheets/aws-s3.md)
 - [AWS foundations](cheatsheets/aws-foundations.md)
 - [AWS EC2, EBS and AMIs](cheatsheets/aws-ec2.md)
