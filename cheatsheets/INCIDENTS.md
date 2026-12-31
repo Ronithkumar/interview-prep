@@ -253,7 +253,16 @@
 - [A container reports permission denied talking to the Docker daemon. What is appropriate?](docker.md#case-dk419)
 - [A production update needs rollback after container startup fails, but the database schema changed. What now?](docker.md#case-dk420)
 
-- [Latency spikes every time workers scale. What next?](../interview-questions/docker-internals.md#scenario)
+### Container internals incidents
+
+- [Latency spikes every time workers scale. What next?](docker-internals.md#case-di401)
+- [A container exits 137 but monitoring reports modest memory use. What next?](docker-internals.md#case-di402)
+- [A service cannot create threads despite free CPU and memory. How do you diagnose?](docker-internals.md#case-di403)
+- [A container ignores graceful shutdown and is force-killed. What do you inspect?](docker-internals.md#case-di404)
+- [A container cannot see a file available on its host. What next?](docker-internals.md#case-di405)
+- [Container disk writes are slow even though the filesystem has free space. What would you investigate?](docker-internals.md#case-di406)
+- [A syscall works on a host but fails inside a container. How do you respond?](docker-internals.md#case-di407)
+- [A container reports little memory but its parent workload group is under pressure. What next?](docker-internals.md#case-di408)
 
 ### Kubernetes incidents
 

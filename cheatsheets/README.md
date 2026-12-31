@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Container internals](docker-internals.md)
 - [AWS Route 53 and CloudFront](aws-dns-cdn.md)
 - [AWS load balancing and Auto Scaling](aws-load-balancing.md)
 - [AWS S3](aws-s3.md)
@@ -64,6 +65,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Container internals](docker-internals.md)
 - [AWS Route 53 and CloudFront](aws-dns-cdn.md)
 - [AWS load balancing and Auto Scaling](aws-load-balancing.md)
 - [AWS S3](aws-s3.md)

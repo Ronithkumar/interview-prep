@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Container internals expansion
+
+- Expanded five focused prompts to 37 primary questions: [23 concepts](interview-questions/docker-internals.md) and [8 scenarios plus 6 tricky questions](interview-questions/docker-internals-scenarios-and-tricky.md).
+- Added [8 incident cards](cheatsheets/docker-internals.md) and 2 labs. Retained the earlier prompts and legacy links.
+- Twenty direct upstream source retrievals and ten offline synthetic quota/counter/evidence checks. Current process membership observed; controller filesystem unavailable, no actual container or resource-limit modification tested.
+- Total: 1789 primary prompts; 24 focused rounds remain.
+
 ## 2026-12-31 · AWS Route 53 and CloudFront expansion
 
 - Expanded five focused prompts to 69 primary questions: [36 concepts](interview-questions/aws-dns-cdn.md) and [18 scenarios plus 15 tricky questions](interview-questions/aws-dns-cdn-scenarios-and-tricky.md).

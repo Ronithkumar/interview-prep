@@ -132,10 +132,16 @@
 
 5 learning topics · 3 incident areas · [3 labs](interview-questions/aws-dns-cdn-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-dns-cdn.md#quick-revision).
 
+### 21. Container internals · 37 questions
+
+[Read concepts](interview-questions/docker-internals.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/docker-internals-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/docker-internals.md)
+
+3 learning topics · 2 incident areas · [2 labs](interview-questions/docker-internals-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/docker-internals.md#quick-revision).
+
 ## Delivery and cloud
 
 
-- [Internals](interview-questions/docker-internals.md) · [Helm](interview-questions/helm.md)
+- [Helm](interview-questions/helm.md)
 - [AWS · 11 service rounds](interview-questions/aws.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
 
 ## Operations and design
@@ -148,6 +154,7 @@
 
 ## Production cheatsheets
 
+- [Container internals](cheatsheets/docker-internals.md)
 - [AWS Route 53 and CloudFront](cheatsheets/aws-dns-cdn.md)
 - [AWS load balancing and Auto Scaling](cheatsheets/aws-load-balancing.md)
 - [AWS S3](cheatsheets/aws-s3.md)
