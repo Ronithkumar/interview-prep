@@ -44,6 +44,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Terraform · 74** · [Read concepts](terraform.md) · [Practice scenarios and tricky](terraform-scenarios-and-tricky.md) · [Debug](../cheatsheets/terraform.md)
 
+**AWS Route 53 and CloudFront · 69** · [Read concepts](aws-dns-cdn.md) · [Practice scenarios and tricky](aws-dns-cdn-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-dns-cdn.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -51,7 +53,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Ansible](ansible.md)
 - [ECR, ECS and EKS](aws-containers.md)
 - [AWS delivery services](aws-delivery.md)
-- [Route 53 and CloudFront](aws-dns-cdn.md)
 - [CloudWatch and CloudTrail](aws-observability.md)
 - [RDS](aws-rds.md)
 - [FinOps](cloud-cost.md)

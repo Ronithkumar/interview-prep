@@ -402,7 +402,26 @@
 - [A rolling instance refresh stops halfway. How do you recover without losing healthy capacity?](aws-load-balancing.md#case-lb414)
 - [The scaling bill jumps while traffic remains unchanged. How do you investigate?](aws-load-balancing.md#case-lb415)
 
-- [A new release serves old JavaScript. What next?](../interview-questions/aws-dns-cdn.md#scenario)
+### AWS Route 53 and CloudFront incidents
+
+- [A new release serves old JavaScript. What next?](aws-dns-cdn.md#case-dc401)
+- [A custom domain returns NXDOMAIN after creating the hosted zone.](aws-dns-cdn.md#case-dc402)
+- [A DNS migration shows both old and new addresses.](aws-dns-cdn.md#case-dc403)
+- [A weighted DNS rollout doesn't match the configured 90/10 split.](aws-dns-cdn.md#case-dc404)
+- [Route 53 failover did not switch traffic quickly enough.](aws-dns-cdn.md#case-dc405)
+- [An internal hostname resolves publicly but not in an associated VPC.](aws-dns-cdn.md#case-dc406)
+- [CloudFront returns 403 for assets from a private bucket.](aws-dns-cdn.md#case-dc407)
+- [A CloudFront custom domain shows a certificate mismatch.](aws-dns-cdn.md#case-dc408)
+- [CloudFront responds 502 after an origin update.](aws-dns-cdn.md#case-dc409)
+- [CloudFront returns intermittent 504 errors under traffic.](aws-dns-cdn.md#case-dc410)
+- [A CloudFront cache is serving another user's data.](aws-dns-cdn.md#case-dc411)
+- [Cache hit ratio drops after a query-string change.](aws-dns-cdn.md#case-dc412)
+- [CloudFront keeps returning an error after the origin has recovered.](aws-dns-cdn.md#case-dc413)
+- [A signed CloudFront URL returns 403 before expected expiry.](aws-dns-cdn.md#case-dc414)
+- [CloudFront direct origin access remains publicly available despite OAC.](aws-dns-cdn.md#case-dc415)
+- [Validating resolvers return SERVFAIL after a DNSSEC migration.](aws-dns-cdn.md#case-dc416)
+- [CloudFront sends requests to the wrong origin for one path.](aws-dns-cdn.md#case-dc417)
+- [CloudFront charges rise even though user traffic is similar.](aws-dns-cdn.md#case-dc418)
 
 - [Connections time out after a failover. What next?](../interview-questions/aws-rds.md#scenario)
 

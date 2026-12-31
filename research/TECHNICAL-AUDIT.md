@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS Route 53 and CloudFront expansion
+
+Reviewed 2026-12-31 from main d5093ea121b8a6005d02efc1646ad2f86307c876. Preserved five prior prompts and legacy entry links. Added 64 primary prompts: 12 Basic, 15 Intermediate, 9 Advanced, 18 scenarios and 15 tricky.
+
+Seventeen offline synthetic assertions passed; local fixture illustrates prior TTL, ordinary two-record failover, ordered behavior matching, cache-key inputs and release identity. Simplified model does not implement real DNS or CloudFront routing/cache. All 18 probe snippets passed bash -n syntax validation; no live AWS, DNS or curl calls. Two design tabletop labs are documented, not independently executed.
+
 ## Terraform expansion
 
 Reviewed 2026-12-31 from main c7c3845878c3fb194abb2ccd8f9c2e46e2635737. Preserved five prior prompts and legacy entry links. Added 69 primary prompts: 16 Basic, 16 Intermediate, 10 Advanced, 15 scenarios and 17 tricky.

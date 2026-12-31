@@ -429,3 +429,15 @@ Directly opened. Candidate recounts discussion about regional versus global S3 d
 [Reddit · AWS interview assessment discussion](https://www.reddit.com/r/devops/comments/1ucxhw7) · accessed 2026-12-31. Public thread includes self-identified interviewer comments about assessing actual service experience and community advice emphasizing reliability, failure modes, multi-AZ and demand growth for mid-level candidates. LB216 and LB404 are original scenario/design practice related to that general advice, not claimed as exact reported interview prompts.
 
 **Evidence quality:** The reports are unverified personal descriptions, not frequency estimates or endorsed technical answers. One viral LinkedIn result initially appeared to be a candidate interview report, but the full page explicitly disclaimed attending any interviews; it was excluded. No sign-in or gated content accessed.
+
+## E75
+
+[FYND SDE-1 interview](https://leetcode.com/discuss/post/5485437/FYND-INTERVIEW-EXPERIENCE/)
+
+Directly opened, candidate reports resume-driven CDN and CloudFront questions, no exact wording. Original AWS-focused question DC107.
+
+## E76
+
+[Amazon SDE-2 interview, June 2025](https://leetcode.com/discuss/post/6841317/amazon-sde-2-interview-experience-by-cla-9dxb/)
+
+Directly opened. Candidate describes DNS resolver design with health checks and TTL follow-up; adapted to AWS-specific handling in DC105 and DC202.
