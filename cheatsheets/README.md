@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Builds and artifacts](build-tools.md)
 - [DevOps and SDLC](devops-fundamentals.md)
 - [AWS](aws.md)
 - [Bash](bash.md)
@@ -53,6 +54,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Builds and artifacts](build-tools.md)
 - [DevOps and SDLC](devops-fundamentals.md)
 - [Linux](linux.md)
 - [Bash](bash.md)

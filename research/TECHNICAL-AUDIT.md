@@ -2,6 +2,14 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Builds and artifacts expansion
+
+Reviewed 2026-12-31, starting from main 54f3d37003936a556dbb937b40dd777683059f46. Preserved the five original focused question prompts, former filename, and legacy section anchors with updated spoken answers. Added 34 new primary prompts, totaling eight Basic, nine Intermediate, seven Advanced, nine scenarios and six tricky questions.
+
+The 22 successfully retrieved official sources cover Maven semantics, Maven plugin configuration, Gradle dependency versions and caching, npm lockfile behavior and provenance/SBOM. The adjacent [SDET candidate report](INTERVIEW-EXPERIENCES.md#e47) supports a lifecycle theme; it does not indicate DevOps interview frequency.
+
+The local Python fixture demonstrated deterministic ZIP bytes for fixed inputs; changed metadata and changed payload each produced a different digest. Under npm 11.21.3, an offline no-dependency npm ci with a generated lockfile passed without changing that lockfile; the changed manifest was rejected and the lock remained unchanged. The fixture does not assert the specific rejection code. No registry traffic, remote publishing or real credential injection was used. Maven, Gradle and the JDK jar utility were unavailable, so their commands were checked against documentation and the test-gate lab remains unexecuted.
+
 ## DevOps fundamentals expansion
 
 Reviewed 2026-12-31. Baseline was main 1d3b6241f7f3817a73d633df0e5f714c099efded. Preserved the five exact focused prompts and original answer content, while moving the applied practice into its own file. Retained the former concept filename and legacy section anchors. Added 47 original primary prompts, yielding 12 Basic, 12 Intermediate, nine Advanced, 11 scenarios and eight tricky questions. All scenarios have matching operational incident cards. The 11 new cards use explicit evidence fields and risk/remediation boundaries instead of fictitious vendor APIs.

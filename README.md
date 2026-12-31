@@ -40,11 +40,17 @@
 
 [Read concepts](interview-questions/devops-fundamentals.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/devops-fundamentals-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/devops-fundamentals.md)
 
-4 learning topics · 4 incident areas · [Three labs](interview-questions/devops-fundamentals-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/devops-fundamentals.md#quick-revision). Build and artifact rounds are next.
+4 learning topics · 4 incident areas · [Three labs](interview-questions/devops-fundamentals-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/devops-fundamentals.md#quick-revision).
+
+### 6. Builds and artifacts · 39 questions
+
+[Read concepts](interview-questions/build-tools.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/build-tools-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/build-tools.md)
+
+4 learning topics · 4 incident areas · [Three labs](interview-questions/build-tools-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/build-tools.md#quick-revision).
 
 ## Delivery and cloud
 
-- [Maven and artifacts](interview-questions/build-tools.md) · [YAML and JSON](interview-questions/build-tools-configuration.md)
+- [YAML and JSON](interview-questions/build-tools-configuration.md)
 - [CI/CD](interview-questions/cicd.md) · [Jenkins](interview-questions/jenkins.md) · [GitHub Actions](interview-questions/github-actions.md)
 - [Docker](interview-questions/docker.md) · [Internals](interview-questions/docker-internals.md) · [Kubernetes](interview-questions/kubernetes.md) · [Helm](interview-questions/helm.md)
 - [AWS · 11 service rounds](interview-questions/aws.md) · [Terraform](interview-questions/terraform.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
@@ -59,6 +65,7 @@
 
 ## Production cheatsheets
 
+- [Builds and artifacts](cheatsheets/build-tools.md)
 - [DevOps and SDLC](cheatsheets/devops-fundamentals.md)
 - [Linux](cheatsheets/linux.md)
 - [Bash](cheatsheets/bash.md)

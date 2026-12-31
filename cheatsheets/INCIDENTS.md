@@ -155,7 +155,17 @@
 - [A release appears to require rolling back a destructive database migration. What must happen before acting?](devops-fundamentals.md#case-dv411)
 
 
-- [The build is green but no integration tests ran. What next?](../interview-questions/build-tools.md#scenario)
+### Build and artifact incidents
+
+- [The build is green but no integration tests ran. What next?](build-tools.md#case-bt401)
+- [Maven cannot download dependencies in CI but works locally. What do you check?](build-tools.md#case-bt402)
+- [A new dependency upgrade causes NoSuchMethodError at runtime. How do you respond?](build-tools.md#case-bt403)
+- [The same Git commit produces different JAR checksums on two agents. What next?](build-tools.md#case-bt404)
+- [An artifact publish receives HTTP 409 or 403. What would you do?](build-tools.md#case-bt405)
+- [The pipeline became much slower after cache eviction. How do you troubleshoot?](build-tools.md#case-bt406)
+- [npm ci fails after a developer changes package.json. What next?](build-tools.md#case-bt407)
+- [The promoted binary digest differs from the tested binary digest. What next?](build-tools.md#case-bt408)
+- [A module passes locally but fails in a clean reactor build. What next?](build-tools.md#case-bt409)
 
 - [A feature flag changes after a parser upgrade. What do you check?](../interview-questions/build-tools-configuration.md#scenario)
 
