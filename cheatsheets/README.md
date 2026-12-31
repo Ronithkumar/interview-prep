@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [AWS CloudWatch and CloudTrail](aws-observability.md)
 - [Prometheus](prometheus.md)
 - [GitOps and Argo CD](gitops.md)
 - [Ansible](ansible.md)
@@ -71,6 +72,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [AWS CloudWatch and CloudTrail](aws-observability.md)
 - [Prometheus](prometheus.md)
 - [GitOps and Argo CD](gitops.md)
 - [Ansible](ansible.md)
