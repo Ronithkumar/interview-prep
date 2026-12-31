@@ -699,9 +699,23 @@ Expanded · **31 primary questions** including 7 scenarios. [Operational runbook
 
 ### 31. [Log aggregation](../interview-questions/logging.md)
 
-Focused round · [Opening question](../interview-questions/logging.md#basic) · [Incident](../interview-questions/logging.md#scenario)
+Expanded · **37 primary questions** including 8 scenarios. [Operational runbooks](../cheatsheets/logging.md) · [2 labs](../interview-questions/logging-scenarios-and-tricky.md#labs).
 
-Logs vanish after a collector update. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 10 |
+| Intermediate | 9 |
+| Advanced | 4 |
+| Scenarios | 8 |
+| Tricky | 6 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Log fundamentals, collection and backend models | [Study](../interview-questions/logging.md#lg101) |
+| Parsing, label scope and secure delivery | [Study](../interview-questions/logging.md#lg201) |
+| Retention, cost and incident design | [Study](../interview-questions/logging.md#lg208) |
+
+[Technical audit](TECHNICAL-AUDIT.md#log-aggregation-expansion).
 
 ### 32. [OpenTelemetry](../interview-questions/observability.md)
 

@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Log aggregation](logging.md)
 - [AWS delivery services](aws-delivery.md)
 - [Grafana](grafana.md)
 - [AWS CloudWatch and CloudTrail](aws-observability.md)
@@ -74,6 +75,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Log aggregation](logging.md)
 - [AWS delivery services](aws-delivery.md)
 - [Grafana](grafana.md)
 - [AWS CloudWatch and CloudTrail](aws-observability.md)

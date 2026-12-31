@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Log aggregation expansion
+
+- Expanded five focused prompts to 37 primary questions: [23 concepts](interview-questions/logging.md) and [8 scenarios plus 6 tricky questions](interview-questions/logging-scenarios-and-tricky.md).
+- Added [8 incident cards](cheatsheets/logging.md) and 2 labs. Retained the earlier prompts and legacy links.
+- Reviewed 21 authoritative technical sources; nine offline JSON/label/redaction/marker assertions passed. No actual collector or log backend accessed.
+- Total: 2262 primary prompts; 14 focused rounds remain.
+
 ## 2026-12-31 · AWS delivery services expansion
 
 - Expanded five focused prompts to 65 primary questions: [34 concepts](interview-questions/aws-delivery.md) and [17 scenarios plus 14 tricky questions](interview-questions/aws-delivery-scenarios-and-tricky.md).

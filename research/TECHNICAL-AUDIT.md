@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Log aggregation expansion
+
+Reviewed 2026-12-31 from main 508285fd5bc70a8e97d4dc1164889dce8786d186. Preserved five prior prompts and legacy entry links. Added 32 primary prompts: 10 Basic, 9 Intermediate, 4 Advanced, 8 scenarios and 6 tricky.
+
+Nine local synthetic assertions passed for JSON fields, stable label combinations, removal of synthetic secret field, query scope, first missing marker stage and duplicate counting. No actual log collector, Loki/Elastic backend, query engine, credentials, customer logs or live events accessed; tests are not proof of delivery or complete redaction semantics.
+
 ## AWS delivery services expansion
 
 Reviewed 2026-12-31 from main 1f3f4cc374f362e8a38ae012460f4f9d21ebf3cc. Preserved five prior prompts and legacy entry links. Added 60 primary prompts: 8 Basic, 19 Intermediate, 7 Advanced, 17 scenarios and 14 tricky.
