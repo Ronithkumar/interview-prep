@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Ansible expansion
+
+Reviewed 2026-12-31 from main b891f87379f980db6f6a740913e3ad6e72f0d0a0. Preserved five prior prompts and legacy entry links. Added 38 primary prompts: 10 Basic, 11 Intermediate, 6 Advanced, 9 scenarios and 7 tricky.
+
+Nine local synthetic assertions passed for a temporary file's convergence and actual changes, approved fictional inventory set, and two batch sizes. The fixture does not run Ansible modules, Jinja templates, variable precedence or handler behavior. Ansible/playbook binaries are unavailable, no managed hosts, SSH, cloud or privileges accessed or changed.
+
 ## AWS RDS and Aurora expansion
 
 Reviewed 2026-12-31 from main 9fd438c60424040b8c4e267a8b8538e7805d64c8. Preserved five prior prompts and legacy entry links. Added 64 primary prompts: 12 Basic, 15 Intermediate, 9 Advanced, 18 scenarios and 15 tricky.

@@ -587,9 +587,23 @@ Expanded · **74 primary questions** including 15 scenarios. [Operational runboo
 
 ### 27. [Ansible](../interview-questions/ansible.md)
 
-Focused round · [Opening question](../interview-questions/ansible.md#basic) · [Incident](../interview-questions/ansible.md#scenario)
+Expanded · **43 primary questions** including 9 scenarios. [Operational runbooks](../cheatsheets/ansible.md) · [2 labs](../interview-questions/ansible-scenarios-and-tricky.md#labs).
 
-A role restarts a service on every run. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 10 |
+| Intermediate | 11 |
+| Advanced | 6 |
+| Scenarios | 9 |
+| Tricky | 7 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Ansible foundations, inventory and reusable content | [Study](../interview-questions/ansible.md#an101) |
+| Variables, modules and configuration state | [Study](../interview-questions/ansible.md#an107) |
+| Validation, privilege and rolling operations | [Study](../interview-questions/ansible.md#an201) |
+
+[Technical audit](TECHNICAL-AUDIT.md#ansible-expansion).
 
 ### 28. [GitOps and Argo CD](../interview-questions/gitops.md)
 

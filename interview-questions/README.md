@@ -54,11 +54,12 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS RDS and Aurora · 69** · [Read concepts](aws-rds.md) · [Practice scenarios and tricky](aws-rds-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-rds.md)
 
+**Ansible · 43** · [Read concepts](ansible.md) · [Practice scenarios and tricky](ansible-scenarios-and-tricky.md) · [Debug](../cheatsheets/ansible.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
 
-- [Ansible](ansible.md)
 - [AWS delivery services](aws-delivery.md)
 - [CloudWatch and CloudTrail](aws-observability.md)
 - [FinOps](cloud-cost.md)
