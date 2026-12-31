@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS VPC expansion
+
+Reviewed 2026-12-31 from main b7fd08c536c93069429f1382a6ca96605a7c4d77. Preserved five prior prompts and legacy entry links. Added 61 primary prompts: 13 Basic, 14 Intermediate, 8 Advanced, 17 scenarios and 14 tricky.
+
+Re-ran 16 offline synthetic assertions: unique longest-prefix routes, local/specific blackhole and IPv6 route cases, ordered TCP ACL checks, normal /24 and /28 capacity, overlap, flow-log reasoning, and explicit rejection of unmodeled equal-prefix ties. All 17 describe-only example command snippets passed bash -n; no AWS API was executed. The examples do not implement complete AWS routing, SG stateful behavior or reachability. Two tabletop labs described but not independently executed. No live resources, credentials, billing or network changes.
+
 ## AWS IAM expansion
 
 Reviewed 2026-12-31 from main e8348e394465467e3e8ecc5184b37da335990598. Preserved five prior prompts and legacy entry links. Added 79 primary prompts: 19 Basic, 15 Intermediate, 12 Advanced, 18 scenarios and 20 tricky.

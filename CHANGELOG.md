@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS VPC expansion
+
+- Expanded five focused prompts to 66 primary questions: [35 concepts](interview-questions/aws-vpc.md) and [17 scenarios plus 14 tricky questions](interview-questions/aws-vpc-scenarios-and-tricky.md).
+- Added [17 incident cards](cheatsheets/aws-vpc.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Reviewed 53 official AWS docs/CLI destinations and candidate themes (three new); 16 offline model checks and all 17 probe shell syntax checks passed. No AWS API or live resources accessed.
+- Total: 1369 primary prompts; 31 focused rounds remain.
+
 ## 2026-12-31 · AWS IAM expansion
 
 - Expanded five focused prompts to 84 primary questions: [46 concepts](interview-questions/aws-iam.md) and [18 scenarios plus 20 tricky questions](interview-questions/aws-iam-scenarios-and-tricky.md).

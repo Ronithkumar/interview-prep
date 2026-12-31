@@ -359,9 +359,26 @@ An instance is unreachable after a kernel update. What next?
 
 ### 18. [VPC](../interview-questions/aws-vpc.md)
 
-Focused round · [Opening question](../interview-questions/aws-vpc.md#basic) · [Incident](../interview-questions/aws-vpc.md#scenario)
+Expanded · **66 primary questions** including 17 scenarios. [Operational runbooks](../cheatsheets/aws-vpc.md) · [3 labs](../interview-questions/aws-vpc-scenarios-and-tricky.md#labs).
 
-Private builds cannot download dependencies. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 13 |
+| Intermediate | 14 |
+| Advanced | 8 |
+| Scenarios | 17 |
+| Tricky | 14 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| VPC design, addressing and isolation | [Study](../interview-questions/aws-vpc.md#vpc101) |
+| Routing, gateways and IPv4/IPv6 egress | [Study](../interview-questions/aws-vpc.md#vpc106) |
+| Security boundaries and network interfaces | [Study](../interview-questions/aws-vpc.md#vpc109) |
+| Private AWS service connectivity and DNS | [Study](../interview-questions/aws-vpc.md#vpc112) |
+| Cross-network connectivity | [Study](../interview-questions/aws-vpc.md#vpc208) |
+| Observability, performance and cost | [Study](../interview-questions/aws-vpc.md#vpc211) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-vpc-expansion).
 
 ### 19. [S3](../interview-questions/aws-s3.md)
 

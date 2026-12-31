@@ -359,3 +359,21 @@ Directly opened. Candidate Dec 27 2025 mentions deployment reliability and failu
 [LeetCode · Workday Chennai interview account](https://leetcode.com/discuss/post/7071436/)
 
 Workday Chennai candidate reports discussion of Terraform, AWS IAM policies and security practices. Supports safe IAM-policy review topic IAM214, not exact wording or frequency. Opened public post 2026-12-31.
+
+## E61
+
+[Amazon Cloud Support Associate, Hyderabad, Feb 2021](https://leetcode.com/discuss/post/1089256/amazon-cloud-support-associate-csa-hyderabad-feb2021/)
+
+Directly opened. Candidate describes subnet calculation, NAT, public/private addressing and stateful/stateless firewalls (generic networking, not specifically AWS NAT gateway/ACL syntax). Original AWS adaptations used VPC105,108,110.
+
+## E62
+
+[Amazon CSA 2020 (second-hand report)](https://leetcode.com/discuss/post/517053/cloud-support-associate-csa-amazon-2020/)
+
+Directly opened: subnet calculations, general troubleshooting and DNS. Author describes friend's experience. Not a claim of exact AWS VPC prompts.
+
+## E63
+
+[AWS campus interview report](https://www.geeksforgeeks.org/interview-experiences/amazon-web-servicesaws-interview-experience-on-campus/)
+
+Directly opened; public/private addressing and DNS as topics. Candidate experience, no specific named VPC services.

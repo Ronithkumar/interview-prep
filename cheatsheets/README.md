@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [AWS VPC](aws-vpc.md)
 - [AWS IAM](aws-iam.md)
 - [GitHub Actions](github-actions.md)
 - [CI/CD](cicd.md)
@@ -58,6 +59,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [AWS VPC](aws-vpc.md)
 - [AWS IAM](aws-iam.md)
 - [GitHub Actions](github-actions.md)
 - [CI/CD](cicd.md)

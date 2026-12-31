@@ -32,6 +32,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS IAM · 84** · [Read concepts](aws-iam.md) · [Practice scenarios and tricky](aws-iam-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-iam.md)
 
+**AWS VPC · 66** · [Read concepts](aws-vpc.md) · [Practice scenarios and tricky](aws-vpc-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-vpc.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -46,7 +48,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [CloudWatch and CloudTrail](aws-observability.md)
 - [RDS](aws-rds.md)
 - [S3](aws-s3.md)
-- [VPC](aws-vpc.md)
 - [FinOps](cloud-cost.md)
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)

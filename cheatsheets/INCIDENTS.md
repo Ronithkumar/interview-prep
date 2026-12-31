@@ -310,7 +310,25 @@
 
 - [An instance is unreachable after a kernel update. What next?](../interview-questions/aws-ec2.md#scenario)
 
-- [Private builds cannot download dependencies. What next?](../interview-questions/aws-vpc.md#scenario)
+### AWS VPC incidents
+
+- [Private builds cannot download dependencies. What next?](aws-vpc.md#case-vpc401)
+- [An EC2 instance has a public IP but SSH times out. How do you investigate?](aws-vpc.md#case-vpc402)
+- [Only one AZ's application tier cannot reach the internet. What next?](aws-vpc.md#case-vpc403)
+- [A route appears correct but a particular destination still times out.](aws-vpc.md#case-vpc404)
+- [A new network ACL change broke HTTPS return traffic.](aws-vpc.md#case-vpc405)
+- [An application cannot connect to a private database after deployment.](aws-vpc.md#case-vpc406)
+- [S3 calls fail in an isolated subnet after removing a NAT route.](aws-vpc.md#case-vpc407)
+- [An interface endpoint exists but calls still time out.](aws-vpc.md#case-vpc408)
+- [VPC peering is active but services cannot communicate.](aws-vpc.md#case-vpc409)
+- [Spoke A can reach the hub but not spoke B through Transit Gateway.](aws-vpc.md#case-vpc410)
+- [Private DNS name works from one VPC but not another.](aws-vpc.md#case-vpc411)
+- [Flow logs show REJECT on one ENI during an incident. What next?](aws-vpc.md#case-vpc412)
+- [Traffic failures increase only at peak load through NAT.](aws-vpc.md#case-vpc413)
+- [A new deployment fails because a subnet has no free IPs.](aws-vpc.md#case-vpc414)
+- [An IPv4 isolation test passes but the dual-stack workload is reachable over IPv6.](aws-vpc.md#case-vpc415)
+- [A NAT spend spike occurs after adding new subnets.](aws-vpc.md#case-vpc416)
+- [Reachability Analyzer reports reachable but your service still fails.](aws-vpc.md#case-vpc417)
 
 - [Only one prefix returns 403. What next?](../interview-questions/aws-s3.md#scenario)
 
