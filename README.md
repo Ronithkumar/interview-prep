@@ -252,6 +252,12 @@
 
 3 learning topics · 2 incident areas · [1 labs](interview-questions/cloud-cost-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/cloud-cost.md#quick-revision).
 
+### 41. Python for DevOps · 62 questions
+
+[Read concepts](interview-questions/python.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/python-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/python.md)
+
+4 learning topics · 2 incident areas · [5 labs](interview-questions/python-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/python.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -263,11 +269,12 @@
 - [Prometheus and Grafana](interview-questions/monitoring.md)
 
 
-- [Nginx](interview-questions/nginx.md) · [Python](interview-questions/python.md)
+- [Nginx](interview-questions/nginx.md)
 - [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [Python for DevOps](cheatsheets/python.md)
 - [FinOps and cloud cost](cheatsheets/cloud-cost.md)
 - [Databases](cheatsheets/databases.md)
 - [Backups and disaster recovery](cheatsheets/sre-recovery.md)

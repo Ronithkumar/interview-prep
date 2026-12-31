@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Python for DevOps expansion · 2026-12-31
+
+38 official Python, GNU/Linux manual, Requests, urllib3, PyYAML, AWS SDK and IETF sources verified by opening. Original X42 SUB and B18 TIMEOUT preserved. Five candidate/community reports opened and separately attributed.
+
+[References](../interview-questions/python.md#references).
+
 ## FinOps and cloud cost expansion · 2026-12-31
 
 Official AWS Cost Explorer, Budgets, Cost Anomaly, cost allocation tags, Savings Plans, EC2 RIs, Spot, Compute Optimizer, S3 Lifecycle, NAT pricing docs; FinOps Foundation Framework and unit economics; OpenCost docs and original DORA guide opened 2026-12-31. No current AWS rate quoted. Public LinkedIn excerpts are self-reported candidate themes, not exact questions or independently proven interviews.
