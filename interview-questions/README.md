@@ -42,6 +42,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS load balancing and Auto Scaling · 61** · [Read concepts](aws-load-balancing.md) · [Practice scenarios and tricky](aws-load-balancing-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-load-balancing.md)
 
+**Terraform · 74** · [Read concepts](terraform.md) · [Practice scenarios and tricky](terraform-scenarios-and-tricky.md) · [Debug](../cheatsheets/terraform.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -72,4 +74,3 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [SRE](sre.md)
 - [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)
-- [Terraform](terraform.md)
