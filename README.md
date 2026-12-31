@@ -126,6 +126,12 @@
 
 4 learning topics · 3 incident areas · [1 labs](interview-questions/terraform-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/terraform.md#quick-revision).
 
+### 20. AWS Route 53 and CloudFront · 69 questions
+
+[Read concepts](interview-questions/aws-dns-cdn.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/aws-dns-cdn-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/aws-dns-cdn.md)
+
+5 learning topics · 3 incident areas · [3 labs](interview-questions/aws-dns-cdn-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-dns-cdn.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -142,6 +148,7 @@
 
 ## Production cheatsheets
 
+- [AWS Route 53 and CloudFront](cheatsheets/aws-dns-cdn.md)
 - [AWS load balancing and Auto Scaling](cheatsheets/aws-load-balancing.md)
 - [AWS S3](cheatsheets/aws-s3.md)
 - [AWS foundations](cheatsheets/aws-foundations.md)

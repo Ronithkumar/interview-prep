@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## AWS Route 53 and CloudFront expansion · 2026-12-31
+
+Directly opened 77 unique official reference destinations (78 source keys), including AWS Route 53/CloudFront and CLI references and curl reference. Current routing, VPC origins, OAC, health checks and cache behavior verified; original X21/X52/Y24/Y27 retained. Existing [E2](INTERVIEW-EXPERIENCES.md#e2) and new [E75](INTERVIEW-EXPERIENCES.md#e75)/[E76](INTERVIEW-EXPERIENCES.md#e76) describe broad candidate themes, not exact AWS questions. No real AWS or public DNS probes used.
+
+[References](../interview-questions/aws-dns-cdn.md#references).
+
 ## Terraform expansion · 2026-12-31
 
 Official HashiCorp documentation and release notes directly opened 2026-12-31; original X26, Z23, X48, X60, Y10, Y11 and Y12 preserved with original URL strings. Z23 redirects to the current sensitive-data guide. Original candidate E2 retained and independently rechecked, including state-loss interview topic. Preserve #basic/#intermediate/#advanced/#scenario/#tricky/#debugging/#references compatibility. The existing Terraform production cheatsheet remains intact: append new scenario-specific runbooks and cross-links. Terraform 1.10 native S3 locking and ephemeral values release confirmed; legacy DynamoDB locking deprecated in current S3 documentation; both mechanisms may coexist during a coordinated compatible migration. CLI import vs 1.5 declarative import, 1.1 moved blocks, 1.7 provider mocks and 1.11 write-only provider arguments distinguished. No actual Terraform binary present locally; no downloads, cloud calls, state edits or resources provisioned. Every operational example requires a trusted initialized directory, authorized identity, protected state/plan data and review before mutation; force-unlock, state pushes, object deletion and lock disabling never suggested as shortcuts. 58 distinct official source URLs referenced. Existing candidate themes [E2](INTERVIEW-EXPERIENCES.md#e2), [E1](INTERVIEW-EXPERIENCES.md#e1), [E54](INTERVIEW-EXPERIENCES.md#e54) independently reopened.

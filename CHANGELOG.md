@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS Route 53 and CloudFront expansion
+
+- Expanded five focused prompts to 69 primary questions: [36 concepts](interview-questions/aws-dns-cdn.md) and [18 scenarios plus 15 tricky questions](interview-questions/aws-dns-cdn-scenarios-and-tricky.md).
+- Added [18 incident cards](cheatsheets/aws-dns-cdn.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Adds 36 concepts, 18 original operational scenarios and 15 tricky questions (69 total, 64 new); 18 incident cards, one executed offline fixture and two paper labs; original five exact prompts and anchors preserved; AWS-specific current routing and origin behavior verified.
+- Total: 1757 primary prompts; 25 focused rounds remain.
+
 ## 2026-12-31 · Terraform expansion
 
 - Expanded five focused prompts to 74 primary questions: [42 concepts](interview-questions/terraform.md) and [15 scenarios plus 17 tricky questions](interview-questions/terraform-scenarios-and-tricky.md).

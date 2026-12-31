@@ -458,9 +458,25 @@ Expanded · **61 primary questions** including 15 scenarios. [Operational runboo
 
 ### 21. [Route 53 and CloudFront](../interview-questions/aws-dns-cdn.md)
 
-Focused round · [Opening question](../interview-questions/aws-dns-cdn.md#basic) · [Incident](../interview-questions/aws-dns-cdn.md#scenario)
+Expanded · **69 primary questions** including 18 scenarios. [Operational runbooks](../cheatsheets/aws-dns-cdn.md) · [3 labs](../interview-questions/aws-dns-cdn-scenarios-and-tricky.md#labs).
 
-A new release serves old JavaScript. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 12 |
+| Intermediate | 15 |
+| Advanced | 9 |
+| Scenarios | 18 |
+| Tricky | 15 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Route 53 hosted zones, records and naming | [Study](../interview-questions/aws-dns-cdn.md#dc101) |
+| Routing, health checks and regional failover | [Study](../interview-questions/aws-dns-cdn.md#dc106) |
+| CloudFront foundations and origins | [Study](../interview-questions/aws-dns-cdn.md#dc107) |
+| Caching, versioning and private content | [Study](../interview-questions/aws-dns-cdn.md#dc111) |
+| Monitoring, troubleshooting and cost | [Study](../interview-questions/aws-dns-cdn.md#dc214) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-route-53-and-cloudfront-expansion).
 
 ### 22. [RDS](../interview-questions/aws-rds.md)
 
