@@ -307,3 +307,33 @@ Author describes a DevOps interview question about avoiding duplicate Jenkins CI
 [Reddit · DevOps candidate discussion](https://www.reddit.com/r/devops/comments/189u4nf/what_type_of_issues_you_get_to_debug_in_jenkins/)
 
 Author reports interviewers asked about debugging Jenkins pipeline issues. Supports the breadth of the original incident questions, not any exact scenario. 2026-12-31, opened full public post.
+
+## E51
+
+[Wissen Infotech DevOps Engineer — Glassdoor](https://www.glassdoor.co.in/Interview/Explain-Docker-architecture-and-how-it-works-QTN_9048807.htm)
+
+Directly opened Dec 31 2026. Public question page lines 43–57 discusses Docker architecture. Anonymous contributor dated Jun 28 2026. DK102 independently written on the reported theme.
+
+## E52
+
+[Yes Madam SDE 2 Jan 2026 — LeetCode Discuss](https://leetcode.com/discuss/post/7649722/yes-madam-interview-experience-sde-2-jan-6bvb/)
+
+Directly opened. Candidate published Mar 15 2026; first round asked about images/containers and deployment utility. Adjacent Java backend role, not claim of DevOps hiring. DK103 independently written.
+
+## E53
+
+[Infosys DevOps Engineer — Glassdoor](https://www.glassdoor.co.in/Interview/Give-your-introduction-Daily-DevOps-Activities-Describe-any-Automation-process-that-you-have-created-Explain-CI-CD-se-QTN_8499477.htm)
+
+Directly opened. Public question listing includes investigating a Docker container failure. DK308 original answer; exact cause and diagnostic examples are invented.
+
+## E54
+
+[Senior DevOps Engineer machine coding — CrickBuzz, LeetCode Discuss](https://leetcode.com/discuss/post/4550516/Senior-DevOps-Engineer-oror-4.5-Years-of-Exp-ororCrickBuzz-oror-Machine-Coding-Round/)
+
+Directly opened. Candidate report Jan 12 2024 includes a Compose application behind a web server and log configuration. Motivates independent local routing lab; no cloud access or credential reproduction.
+
+## E55
+
+[Akamai SDE-1 Backend — LeetCode Discuss](https://leetcode.com/discuss/post/7443853/akamai-interview-experience-sde-1-backen-6ni7/)
+
+Directly opened. Candidate Dec 27 2025 mentions deployment reliability and failure handling without exact Docker prompts. Supports chapter incident emphasis; not single-question attribution.

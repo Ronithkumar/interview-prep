@@ -72,10 +72,16 @@
 
 3 learning topics · 3 incident areas · [3 labs](interview-questions/github-actions-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/github-actions.md#quick-revision).
 
+### 11. Docker · 92 questions
+
+[Read concepts](interview-questions/docker.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/docker-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/docker.md)
+
+8 learning topics · 6 incident areas · [3 labs](interview-questions/docker-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/docker.md#quick-revision).
+
 ## Delivery and cloud
 
 
-- [Docker](interview-questions/docker.md) · [Internals](interview-questions/docker-internals.md) · [Kubernetes](interview-questions/kubernetes.md) · [Helm](interview-questions/helm.md)
+- [Internals](interview-questions/docker-internals.md) · [Kubernetes](interview-questions/kubernetes.md) · [Helm](interview-questions/helm.md)
 - [AWS · 11 service rounds](interview-questions/aws.md) · [Terraform](interview-questions/terraform.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
 
 ## Operations and design
