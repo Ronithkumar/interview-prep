@@ -326,9 +326,25 @@ An upgrade times out. Where do you start?
 
 ### 15. [AWS foundations](../interview-questions/aws-foundations.md)
 
-Focused round · [Opening question](../interview-questions/aws-foundations.md#basic) · [Incident](../interview-questions/aws-foundations.md#scenario)
+Expanded · **61 primary questions** including 12 scenarios. [Operational runbooks](../cheatsheets/aws-foundations.md) · [1 labs](../interview-questions/aws-foundations-scenarios-and-tricky.md#labs).
 
-A resource suddenly looks missing. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 13 |
+| Intermediate | 14 |
+| Advanced | 8 |
+| Scenarios | 12 |
+| Tricky | 14 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Cloud foundations and infrastructure | [Study](../interview-questions/aws-foundations.md#aw102) |
+| Accounts, identity and control | [Study](../interview-questions/aws-foundations.md#aw107) |
+| Core service selection and architecture | [Study](../interview-questions/aws-foundations.md#aw109) |
+| Reliability, capacity and recovery | [Study](../interview-questions/aws-foundations.md#aw112) |
+| Operational evidence, cost and reviews | [Study](../interview-questions/aws-foundations.md#aw205) |
+
+[Technical audit](TECHNICAL-AUDIT.md#aws-foundations-expansion).
 
 ### 16. [IAM](../interview-questions/aws-iam.md)
 

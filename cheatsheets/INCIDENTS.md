@@ -285,7 +285,20 @@
 
 ## AWS
 
-- [A resource suddenly looks missing. What next?](../interview-questions/aws-foundations.md#scenario)
+### AWS foundations incidents
+
+- [A resource suddenly looks missing. What next?](aws-foundations.md#case-aw401)
+- [A pipeline unexpectedly targets production instead of staging. What do you do?](aws-foundations.md#case-aw402)
+- [A zone is impaired; users see errors although you deployed into two zones. What next?](aws-foundations.md#case-aw403)
+- [An application is down in the primary Region. Should you fail over immediately?](aws-foundations.md#case-aw404)
+- [Your monthly AWS cost suddenly doubles. What do you investigate?](aws-foundations.md#case-aw405)
+- [EC2 launch fails with a quota or capacity error. How do you distinguish them?](aws-foundations.md#case-aw406)
+- [A CLI command succeeds from your machine but fails in CI. What do you compare?](aws-foundations.md#case-aw407)
+- [AWS Health shows an event but the service dashboard looks normal. How do you respond?](aws-foundations.md#case-aw408)
+- [Backups show success, but the restore exercise fails. What next?](aws-foundations.md#case-aw409)
+- [An infrastructure update times out. Do you rerun it?](aws-foundations.md#case-aw410)
+- [A service is throttling AWS API requests. How do you troubleshoot?](aws-foundations.md#case-aw411)
+- [How do you escalate a cloud incident to AWS Support?](aws-foundations.md#case-aw412)
 
 ### AWS IAM incidents
 

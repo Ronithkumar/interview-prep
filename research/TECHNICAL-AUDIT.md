@@ -2,6 +2,28 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## AWS foundations expansion
+
+Reviewed 2026-12-31 from main 32fc020506cd401e5faf0cc7050194a4878cf9d6. Preserved five prior prompts and legacy entry links. Added 56 primary prompts: 13 Basic, 14 Intermediate, 8 Advanced, 12 scenarios and 14 tricky.
+
+12 local synthetic assertions passed. Actual stdout:
+
+context: eligible for review
+context: hold: account
+context: hold: region
+context: hold: role
+context: hold: resource
+context: hold: region
+recovery: eligible for further checks
+recovery: hold: capacity
+recovery: hold: RPO
+recovery: hold: RTO
+recovery: invalid
+recovery: eligible for further checks
+12 synthetic assertions passed; no AWS calls made.
+
+Structural validation: 61 unique IDs, 61 grouped rows, all source keys resolve. No AWS calls or real cloud testing.
+
 ## AWS EC2, EBS and AMIs expansion
 
 Reviewed 2026-12-31 from main 59f6d958d8055c11da289d42808d525d4f8a2790. Preserved five prior prompts and legacy entry links. Added 78 primary prompts: 12 Basic, 24 Intermediate, 10 Advanced, 19 scenarios and 18 tricky.

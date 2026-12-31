@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## AWS foundations expansion · 2026-12-31
+
+Verified official AWS documentation through direct opens and search results on 2026-12-31. Original source keys X15/X59/Z16/Z24/Z15 retained exactly. Canonical updated links chosen for quota, architecture and isolation guidance. All original five prompt texts remain, with old anchors preserved through compatibility links. Original scenario action/rollback/verification preserved. Existing AWS operational cheatsheet should remain and be cross-linked. The P-class caller identity command calls STS; check Region separately. All diagnostic cloud commands/examples require authorized diagnostic identity and appropriate data handling; no cloud resources were created or AWS commands run in this draft. Candidate accounts motivate broad topic coverage; independent original prompts do not reproduce exact candidate questions.
+
+[References](../interview-questions/aws-foundations.md#references).
+
 ## AWS EC2, EBS and AMIs expansion · 2026-12-31
 
 Reviewed 2026-12-31. Official AWS EC2, EBS, Systems Manager, CloudWatch, KMS, pricing, Savings Plans and CLI documentation URLs retrieved (79 final distinct URLs; two initial dead paths replaced by verified current official paths). Four public interview-related accounts/collections: E64 candidate excerpt, E65 firsthand commenter, E66 curated secondary compilation (corrected its AMI/snapshot-sharing claim against AWS), E67 behavioral discussion only. These are topic signals and not frequency/employer claims. All chapter incidents are original. Exact features, pricing and service limits vary by Region, account, instance generation and version; no fixed pricing quoted. No gated sources used.

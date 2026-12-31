@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · AWS foundations expansion
+
+- Expanded five focused prompts to 61 primary questions: [35 concepts](interview-questions/aws-foundations.md) and [12 scenarios plus 14 tricky questions](interview-questions/aws-foundations-scenarios-and-tricky.md).
+- Added [12 incident cards](cheatsheets/aws-foundations.md) and 1 labs. Retained the earlier prompts and legacy links.
+- AWS foundations expanded from 5 to 61 questions: 35 concepts, 12 incidents and 14 tricky follow-ups. Topic-first study path; 56 additional questions, original 5 prompts and reference links preserved. Includes account/Region guards, foundational service selection, shared responsibility, cost control, quota, multi-AZ versus multi-Region, RTO/RPO, service health and evidence-based incident response. Dedicated service chapters cover IAM, VPC, EC2 and S3 in greater depth.
+- Total: 1503 primary prompts; 29 focused rounds remain.
+
 ## 2026-12-31 · AWS EC2, EBS and AMIs expansion
 
 - Expanded five focused prompts to 83 primary questions: [46 concepts](interview-questions/aws-ec2.md) and [19 scenarios plus 18 tricky questions](interview-questions/aws-ec2-scenarios-and-tricky.md).

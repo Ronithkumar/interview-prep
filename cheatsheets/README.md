@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [AWS foundations](aws-foundations.md)
 - [AWS EC2, EBS and AMIs](aws-ec2.md)
 - [AWS VPC](aws-vpc.md)
 - [AWS IAM](aws-iam.md)
@@ -60,6 +61,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [AWS foundations](aws-foundations.md)
 - [AWS EC2, EBS and AMIs](aws-ec2.md)
 - [AWS VPC](aws-vpc.md)
 - [AWS IAM](aws-iam.md)
