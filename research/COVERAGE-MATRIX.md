@@ -111,9 +111,29 @@ Open validation includes actual cloud and cluster routing, browser enforcement, 
 
 ### 5. [Git and GitHub](../interview-questions/git-concepts.md)
 
-Expanded · 32 primary questions · 7 incident walkthroughs · [Lab](../interview-questions/git-scenarios-and-tricky.md#labs) · [Cheatsheet](../cheatsheets/git.md)
+Expanded · **114 primary questions** including 24 scenarios. [Production debugging](../cheatsheets/git.md) · [Eight labs](../interview-questions/git-scenarios-and-tricky.md#labs) · [Quick revision](../interview-questions/git-concepts.md#quick-revision).
 
-Snapshots, refs, integration, conflicts, release recovery and GitHub controls. Further work includes signing policy, large repositories and submodule recovery.
+| Study area | Questions |
+| --- | --- |
+| Basic | 23 |
+| Intermediate | 26 |
+| Advanced | 20 |
+| Scenarios | 24 |
+| Tricky | 21 |
+
+| Skill | Explain | Investigate |
+| --- | --- | --- |
+| Working tree and staging | [Status columns](../interview-questions/git-concepts.md#g110) | [Checkout safety](../interview-questions/git-scenarios-and-tricky.md#g408) |
+| Refs and tags | [Refspec](../interview-questions/git-concepts.md#g308) | [Release version](../interview-questions/git-scenarios-and-tricky.md#g413) |
+| Integration and history | [Rebase choices](../interview-questions/git-concepts.md#g201) | [PR scope](../interview-questions/git-scenarios-and-tricky.md#g410) |
+| GitHub policy | [Merge queue](../interview-questions/git-concepts.md#g310) | [Required checks](../interview-questions/git-scenarios-and-tricky.md#g411) |
+| Dependency compatibility | [Submodules](../interview-questions/git-concepts.md#g211) | [Private submodule](../interview-questions/git-scenarios-and-tricky.md#g412) |
+| Security and provenance | [Signature verification](../interview-questions/git-concepts.md#g312) | [Blocked push](../interview-questions/git-scenarios-and-tricky.md#g520) |
+| Large repositories | [Sparse and partial clones](../interview-questions/git-concepts.md#g313) | [Missing script](../interview-questions/git-scenarios-and-tricky.md#g422) |
+| Backup and recovery | [Object retention](../interview-questions/git-concepts.md#g315) | [Integrity failure](../interview-questions/git-scenarios-and-tricky.md#g424) |
+
+Open validation includes a controlled GitHub merge queue, hosted runner, real signature policy and remote secret-scanning test using approved fixtures. [Audit details](TECHNICAL-AUDIT.md#git-expansion).
+
 
 ## Delivery
 

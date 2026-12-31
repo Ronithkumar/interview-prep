@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Coverage](COVERAGE-MATRIX.md)
 
-Reviewed 2026-12-29. Candidate accounts are self-reports. A link verifies the published account, not the identity, hiring outcome or current interview process. Examples and answers are independently written. An E number links a question to its inspiration. A topic mention alone never establishes that an interviewer used the wording here.
+Reviewed 2026-12-31. Candidate accounts are self-reports. A link verifies the published account, not the identity, hiring outcome or current interview process. Examples and answers are independently written. An E number links a question to its inspiration. A topic mention alone never establishes that an interviewer used the wording here.
 
 ## E1
 
@@ -241,3 +241,21 @@ A public listing mentions subnetting and VPCs. It establishes a theme only.
 ## Access limits
 
 AmbitionBox blocked automated access through robots.txt. No questions were attributed to it. Glassdoor coverage is limited to the reviewed public entries and listings E8, E19, E20, E24, E26 and E36–E39. Listings may change or display regional access restrictions. The two Reddit excerpts provide context only. Duplicate URLs and syndicated versions are counted once. No login-only posts, private interview material or scraped question banks are included.
+
+## E40
+
+[GeeksforGeeks · Microsoft SWE DevOps interview experience](https://www.geeksforgeeks.org/interview-experiences/microsoft-interview-experience-for-swe-devops/)
+
+First-person account of a June 2025 technical round discussing overlapping edits and conflict resolution. Supports the existing merge-conflict practice case; example configuration and answer are original.
+
+## E41
+
+[Glassdoor India · Tech Mahindra DevOps Engineer interviews](https://www.glassdoor.co.in/Interview/Tech-Mahindra-Devops-Engineer-Interview-Questions-EI_IE135932.0,13_KO14,29.htm)
+
+Aggregate page; an April 2025 self-report described a comparison of fetch and pull. This is one published account, not a frequency estimate.
+
+## E42
+
+[LeetCode · VMware MTS-2](https://leetcode.com/discuss/post/1043784/vmware-mts-2/)
+
+2021 first-person report describes a discussion of Git integration choices along with networking and systems topics. It supports comparison of merge and rebase, not the exact wording or answer here.

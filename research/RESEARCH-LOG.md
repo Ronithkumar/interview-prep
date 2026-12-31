@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Git expansion · 2026-12-31
+
+Opened four public accounts related to Git and DevOps: three new source entries [E40–E42](INTERVIEW-EXPERIENCES.md#e40), and the previously indexed [E22](INTERVIEW-EXPERIENCES.md#e22), which describes repository setup. Sources support themes including conflicts, fetch/pull and integration strategy; the new questions and incident narratives are independently composed. Glassdoor's aggregate page supplies one visible dated account. No interview frequency or company-wide practice inferred.
+
+Retrieved each of the 52 distinct official Git/GitHub manual URLs used by the new prompts; the final set substitutes a command-line push-protection guide for the redundant secret-removal prompt. Cross-checked Git behavior and GitHub policy distinctions. GitHub feature availability depends on repository, organization and plan. [Technical source index](../interview-questions/git-concepts.md#references). The 18 local fixture checks are recorded in the [audit](TECHNICAL-AUDIT.md#git-expansion).
+
 ## Networking expansion · 2026-12-29
 
 Opened eleven additional public sources [E29–E39](INTERVIEW-EXPERIENCES.md#e29), including three GeeksforGeeks accounts, four LeetCode posts and four Glassdoor pages. Some Glassdoor pages collect multiple experiences. These are themes, not a frequency ranking or verbatim employer questions. AmbitionBox was inaccessible during this revision.

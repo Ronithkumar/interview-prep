@@ -118,6 +118,24 @@
 - [A change from Windows marks every line modified. What would you do?](git.md#case-g406)
 - [CI builds the wrong version from a tag. What evidence do you collect?](git.md#case-g407)
 
+- [Checkout would overwrite local work](git.md#case-g408)
+- [Ignored or missing staged file](git.md#case-g409)
+- [Wrong commits in a PR](git.md#case-g410)
+- [Required check remains pending](git.md#case-g411)
+- [Private submodule authentication failure](git.md#case-g412)
+- [Missing release version or tag](git.md#case-g413)
+- [Unexpected executable-bit changes](git.md#case-g414)
+- [Deleted remote release branch](git.md#case-g415)
+- [Commit on wrong branch](git.md#case-g416)
+- [Unsigned commit policy failure](git.md#case-g417)
+- [Stale CI workspace](git.md#case-g418)
+- [Oversized pushed blob](git.md#case-g419)
+- [Merge resolution breaks deployment](git.md#case-g420)
+- [Scanner and artifact mismatch](git.md#case-g421)
+- [Sparse checkout omits build script](git.md#case-g422)
+- [Occupied linked worktree](git.md#case-g423)
+- [Missing or malformed Git objects](git.md#case-g424)
+
 ## Delivery and containers
 
 [Release process](../interview-questions/devops-fundamentals.md#scenario)

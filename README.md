@@ -30,11 +30,11 @@
 
 11 learning topics · 7 incident areas · [Nine labs](interview-questions/networking-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/networking-concepts.md#quick-revision)
 
-### 4. Git and GitHub · 32 questions
+### 4. Git and GitHub · 114 questions
 
 [Read concepts](interview-questions/git-concepts.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/git-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/git.md)
 
-4 learning topics · 3 incident areas · [Three labs](interview-questions/git-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/git-concepts.md#quick-revision). This is the next subject queued for depth expansion.
+6 learning topics · 4 incident areas · [Eight labs](interview-questions/git-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/git-concepts.md#quick-revision). DevOps fundamentals and delivery rounds are next in the expansion queue.
 
 ## Delivery and cloud
 

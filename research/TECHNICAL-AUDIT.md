@@ -2,6 +2,27 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Git expansion
+
+Reviewed 2026-12-31.
+
+Baseline: the merged topic-first layout at a4ece0154be8b80bfa6768bd3bd5aee3887d4c43. Retained the 32 earlier question IDs, exact question prompts, answers, technical references, seven incident cards and three labs. Added 82 original prompts: 15 Basic, 19 Intermediate, 15 Advanced, 17 scenarios and 16 tricky questions. The resulting 114 questions contain 69 concepts, 24 scenarios and 21 tricky questions; five added labs bring Git to eight. All new questions use the same visible, topic-first reading pattern. Duplicate topics were differentiated by decision or evidence (for example, commit identity versus tag identity; a previously pushed secret versus a blocked push).
+
+Opened [E40–E42](INTERVIEW-EXPERIENCES.md#e40) and previously indexed [E22](INTERVIEW-EXPERIENCES.md#e22). Retrieved each of the 52 distinct new-source destinations and the replacement push-protection reference after rewriting the duplicate item. This is source retrieval and author review, not independent technical certification. GitHub pages describe current features and their access limitations; the installed Git version may differ.
+
+18 offline fixture checks passed under Git 2.56.1. Temporary repositories contained only synthetic data and used a controlled configuration:
+
+- Staged and unstaged changes showed MM; separate diffs differed, and unstaging preserved the working edit.
+- An empty tracked diff coexisted with an untracked file; clean dry-runs with and without ignored paths had the expected selection. No cleanup command was executed with destructive flags against user data.
+- An annotated tag had a distinct object and peeled to its known commit.
+- A squash merge preserved patch content without the prior feature commit in main ancestry; branch --contains did not treat the squash as ancestry.
+- A new linked worktree matched its intended tip; checking out an already occupied branch normally failed.
+- A conflicted stash pop returned failure and preserved the stash.
+- Sparse checkout omitted an excluded file while its exact path remained present in the commit tree.
+- A local file-URL shallow clone was shallow and had one visible commit. A complete bundle verified and fsck passed on the synthetic repository.
+
+No hosted GitHub merge queue, external remote credential, signing service, production runner, secret-scanning event or deployment was exercised. All production scenarios remain reasoned examples. Repository-wide offline checks passed: 80 Markdown files, 2,639 local links, 589 distinct external destinations, 769 primary prompts, 119 expanded scenarios, 41 focused rounds, and all 186 Bash fences parsed with bash -n. Git diff --check passed. The 49 new concept answers average approximately 71 words (59–77), allowing a roughly 30–40-second spoken response depending on pace; follow-ups are separate. Existing technical limits still apply.
+
 ## Reading-layout revision · 2026-12-31 (offline review)
 
 Baseline: main commit afabbae6f9aaca43a790eeae04b7f215bfa233df. No remote commits or branches were created during this review. Reordered Linux, Bash, Networking and Git study files by cohesive topics, preserving 482 expanded questions and all 102 corresponding incident cases. All 41 focused rounds and nine production cheatsheets remain unchanged.
