@@ -337,3 +337,19 @@ Directly opened. Candidate report Jan 12 2024 includes a Compose application beh
 [Akamai SDE-1 Backend — LeetCode Discuss](https://leetcode.com/discuss/post/7443853/akamai-interview-experience-sde-1-backen-6ni7/)
 
 Directly opened. Candidate Dec 27 2025 mentions deployment reliability and failure handling without exact Docker prompts. Supports chapter incident emphasis; not single-question attribution.
+
+## E56
+
+[Reddit · candidate's DevOps interview recap](https://www.reddit.com/r/kubernetes/comments/1m6iq63/messed_up_my_devops_interview_your_help_would/) · accessed 2026-12-31. The author self-reported being asked about StatefulSet and deployment restart. Practice covers controller identity and replacement, but no employer or frequency is inferred. Candidate account, not technical authority.
+
+## E57
+
+[Reddit · candidate's Service interview confusion](https://www.reddit.com/r/devops/comments/198zj1m/in_an_interview_they_asked_me_how_k8s_service/) · accessed 2026-12-31. The author described confusion about how a Service reaches Pods and ports. Related original questions clarify selectors, ports and EndpointSlices. The discussion is not a technical authority or frequency estimate.
+
+## E58
+
+[Reddit · Staff DevOps interview recap](https://www.reddit.com/r/kubernetes/comments/1ccbpfx/kubernetes_interview_questions_for/) · accessed 2026-12-31. The author reported questions on failed workload starts, security, tenancy and RBAC in 2024. The associated incident questions are original adaptations and use official documentation, not the author's proposed answers.
+
+## E59
+
+[Reddit · platform engineering interview thread](https://www.reddit.com/r/kubernetes/comments/1twmuse/common_questions_youve_had_in_an_interview_for_a/) · accessed 2026-12-31. Includes a self-reported candidate/interviewer comment about manifest-to-Pod execution and comments reporting control plane, storage, Ingress/Service, rolling updates, failed Pods and etcd backup themes. No representative frequency or employer attribution; original questions based on themes.

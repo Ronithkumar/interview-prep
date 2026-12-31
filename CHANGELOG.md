@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Kubernetes expansion
+
+- Expanded five focused prompts to 101 primary questions: [57 concepts](interview-questions/kubernetes.md) and [23 scenarios plus 21 tricky questions](interview-questions/kubernetes-scenarios-and-tricky.md).
+- Added [23 incident cards](cheatsheets/kubernetes.md) and 3 labs. Retained the earlier prompts and legacy links.
+- Added topic-first coverage of control plane, workloads, rollouts, networking, storage, scaling, policy, and incident diagnosis. Three offline synthetic labs passed; live-cluster procedures remain documented but unexecuted. Includes manifest-to-Pod and rollout restart interview themes, CNI/Service dataplane, headless Service, access tools and CRDs/operators.
+- Total: 1229 primary prompts; 33 focused rounds remain.
+
 ## 2026-12-31 · Docker expansion
 
 - Expanded five focused prompts to 92 primary questions: [53 concepts](interview-questions/docker.md) and [20 scenarios plus 19 tricky questions](interview-questions/docker-scenarios-and-tricky.md).

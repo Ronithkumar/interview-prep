@@ -28,6 +28,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Docker · 92** · [Read concepts](docker.md) · [Practice scenarios and tricky](docker-scenarios-and-tricky.md) · [Debug](../cheatsheets/docker.md)
 
+**Kubernetes · 101** · [Read concepts](kubernetes.md) · [Practice scenarios and tricky](kubernetes-scenarios-and-tricky.md) · [Debug](../cheatsheets/kubernetes.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -52,7 +54,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [GitOps and Argo CD](gitops.md)
 - [Grafana](grafana.md)
 - [Helm](helm.md)
-- [Kubernetes](kubernetes.md)
 - [Log aggregation](logging.md)
 - [Nginx and reverse proxies](nginx.md)
 - [OpenTelemetry](observability.md)

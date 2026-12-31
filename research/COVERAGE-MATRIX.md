@@ -295,9 +295,26 @@ Latency spikes every time workers scale. What next?
 
 ### 13. [Kubernetes](../interview-questions/kubernetes.md)
 
-Focused round · [Opening question](../interview-questions/kubernetes.md#basic) · [Incident](../interview-questions/kubernetes.md#scenario)
+Expanded · **101 primary questions** including 23 scenarios. [Operational runbooks](../cheatsheets/kubernetes.md) · [3 labs](../interview-questions/kubernetes-scenarios-and-tricky.md#labs).
 
-Pods are Running but a Service has no usable endpoints. What do you do?
+| Study area | Questions |
+| --- | --- |
+| Basic | 12 |
+| Intermediate | 31 |
+| Advanced | 14 |
+| Scenarios | 23 |
+| Tricky | 21 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Cluster architecture and API foundations | [Study](../interview-questions/kubernetes.md#kb102) |
+| Workloads, health and release lifecycle | [Study](../interview-questions/kubernetes.md#kb101) |
+| Resource management, placement and scaling | [Study](../interview-questions/kubernetes.md#kb209) |
+| Service discovery, routing and network boundaries | [Study](../interview-questions/kubernetes.md#kb215) |
+| Configuration, secrets and persistent storage | [Study](../interview-questions/kubernetes.md#kb222) |
+| Authorization, policy and isolation | [Study](../interview-questions/kubernetes.md#kb225) |
+
+[Technical audit](TECHNICAL-AUDIT.md#kubernetes-expansion).
 
 ### 14. [Helm](../interview-questions/helm.md)
 

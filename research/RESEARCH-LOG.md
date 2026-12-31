@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Kubernetes expansion · 2026-12-31
+
+Reviewed 2026-12-31: four publicly readable self-reported Reddit candidate/interviewer accounts (E56–E59) establish topic signals only, not employers or frequencies. All practice scenarios are original. Technical references are upstream Kubernetes documentation; retrieved 60 distinct URLs including the old round's ten direct sources. Docs current version may change; check version/add-on support, CNI, CSI, provider, controller, and metrics API availability. No gated pages were used. References identify technical authority separately from reported themes.
+
+[References](../interview-questions/kubernetes.md#references).
+
 ## Docker expansion · 2026-12-31
 
 Directly opened 56 primary Docker, OCI and related official reference URLs, including original X11, Z21, X46, X61, Y1 and Y2 sources. Existing candidate references [E1](INTERVIEW-EXPERIENCES.md#e1), [E8](INTERVIEW-EXPERIENCES.md#e8), [E22](INTERVIEW-EXPERIENCES.md#e22) retained; new [E51–E55](INTERVIEW-EXPERIENCES.md#e51) are separately indexed first-person themes. Candidate reports are anecdotal and actual questions/scenarios here are original. Docker features vary by operating system, daemon, Compose and BuildKit version.

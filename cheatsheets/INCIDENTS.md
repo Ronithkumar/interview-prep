@@ -255,7 +255,31 @@
 
 - [Latency spikes every time workers scale. What next?](../interview-questions/docker-internals.md#scenario)
 
-- [Pods are Running but a Service has no usable endpoints. What do you do?](../interview-questions/kubernetes.md#scenario)
+### Kubernetes incidents
+
+- [Pods are Running but a Service has no usable endpoints. What do you do?](kubernetes.md#case-kb401)
+- [A deployment is stuck with Pods Pending. How do you diagnose it?](kubernetes.md#case-kb402)
+- [A Pod repeatedly enters CrashLoopBackOff after a release. What is your approach?](kubernetes.md#case-kb403)
+- [New replicas cannot pull the image and show ImagePullBackOff. What next?](kubernetes.md#case-kb404)
+- [A container is killed during peak load. How would you investigate memory?](kubernetes.md#case-kb405)
+- [A rollout never finishes even though the manifest was accepted. How do you proceed?](kubernetes.md#case-kb406)
+- [An app responds on localhost in its container but Service requests time out. What would you check?](kubernetes.md#case-kb407)
+- [DNS resolution fails only from one namespace. How do you isolate it?](kubernetes.md#case-kb408)
+- [An Ingress returns 502 or 503. How do you trace the problem?](kubernetes.md#case-kb409)
+- [A NetworkPolicy change broke only calls to an external dependency. How do you recover?](kubernetes.md#case-kb410)
+- [A Pod won't start because a Secret or ConfigMap reference is wrong. What now?](kubernetes.md#case-kb411)
+- [A config update was accepted but the application still uses the old value. Why?](kubernetes.md#case-kb412)
+- [A PVC is stuck Pending. How do you troubleshoot storage?](kubernetes.md#case-kb413)
+- [A StatefulSet Pod is stuck terminating after a node outage. What would you do?](kubernetes.md#case-kb414)
+- [A node is NotReady and applications are failing. What is the safe incident approach?](kubernetes.md#case-kb415)
+- [HPA doesn't increase Pods even though CPU is high. How do you investigate?](kubernetes.md#case-kb416)
+- [A service remains slow after scaling replicas. Where do you look?](kubernetes.md#case-kb417)
+- [A deployment creation is rejected with Forbidden. What would you check?](kubernetes.md#case-kb418)
+- [A node drain is blocked by eviction errors. How do you proceed?](kubernetes.md#case-kb419)
+- [A kubectl rollout undo succeeds but users still see errors. Why?](kubernetes.md#case-kb420)
+- [A CronJob produces duplicate or overlapping work. How would you handle it?](kubernetes.md#case-kb421)
+- [kubectl logs shows nothing for a Pod that never became Ready. What next?](kubernetes.md#case-kb422)
+- [A service has intermittent errors during rolling updates. How do you investigate?](kubernetes.md#case-kb423)
 
 - [An upgrade times out. Where do you start?](../interview-questions/helm.md#scenario)
 
