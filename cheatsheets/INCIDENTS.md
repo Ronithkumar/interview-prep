@@ -594,7 +594,16 @@
 - [A dashboard suddenly loads slowly after adding new panels. What next?](grafana.md#case-gr406)
 - [A critical alert reaches the wrong on-call team. What do you investigate?](grafana.md#case-gr407)
 
-- [Logs vanish after a collector update. What next?](../interview-questions/logging.md#scenario)
+### Log aggregation incidents
+
+- [Logs vanish after a collector update. What next?](logging.md#case-lg401)
+- [A log search misses an event the collector reports as accepted. What do you inspect?](logging.md#case-lg402)
+- [Loki ingestion becomes expensive after adding request_id as a label. What next?](logging.md#case-lg403)
+- [Logs become duplicated after rotation or collector restart. What do you check?](logging.md#case-lg404)
+- [Multiline Java stack traces are split or merged incorrectly. What next?](logging.md#case-lg405)
+- [Log buffers grow and the backend starts returning rate-limit errors. What next?](logging.md#case-lg406)
+- [A credential appears in centralized logs. How do you respond?](logging.md#case-lg407)
+- [Elasticsearch rejects logs after a field's type changes. What next?](logging.md#case-lg408)
 
 - [The Collector runs but traces disappear. What next?](../interview-questions/observability.md#scenario)
 

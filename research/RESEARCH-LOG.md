@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Log aggregation expansion · 2026-12-31
+
+Twenty-one authoritative upstream destinations reviewed (20 direct successful HTTP retrievals and indexed web opening of OpenTelemetry troubleshooting). Grafana Loki docs explicitly confirm Promtail EOL March 2, 2026; Alloy or another supported client recommended. Original X31/X32 references retained. Existing [E1](INTERVIEW-EXPERIENCES.md#e1) gives broad ELK monitoring/logging interview topic context; additions independently authored.
+
+[References](../interview-questions/logging.md#references).
+
 ## AWS delivery services expansion · 2026-12-31
 
 86 distinct source keys (official AWS documentation) researched for this draft; existing three troubleshooting URLs retained. Candidate evidence is separately attributed and does not establish frequency or employer requirements. AWS documentation verified during drafting on 2026-12-31. Four candidate themes: newly indexed [E87](INTERVIEW-EXPERIENCES.md#e87), existing [E78](INTERVIEW-EXPERIENCES.md#e78), [E74](INTERVIEW-EXPERIENCES.md#e74), and [E84](INTERVIEW-EXPERIENCES.md#e84). Source index avoids duplicate URL entries.

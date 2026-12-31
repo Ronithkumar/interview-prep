@@ -192,6 +192,12 @@
 
 4 learning topics · 3 incident areas · [4 labs](interview-questions/aws-delivery-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/aws-delivery.md#quick-revision).
 
+### 31. Log aggregation · 37 questions
+
+[Read concepts](interview-questions/logging.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/logging-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/logging.md)
+
+3 learning topics · 2 incident areas · [2 labs](interview-questions/logging-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/logging.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -200,7 +206,7 @@
 
 ## Operations and design
 
-- [Prometheus and Grafana](interview-questions/monitoring.md) · [Logging](interview-questions/logging.md) · [OpenTelemetry](interview-questions/observability.md)
+- [Prometheus and Grafana](interview-questions/monitoring.md) · [OpenTelemetry](interview-questions/observability.md)
 - [DevSecOps](interview-questions/devsecops.md) · [Secrets and certificates](interview-questions/devsecops-secrets.md)
 - [SRE](interview-questions/sre.md) · [Incidents and RCA](interview-questions/sre-incidents.md) · [Recovery](interview-questions/sre-recovery.md) · [Availability](interview-questions/sre-availability.md)
 - [Databases](interview-questions/databases.md) · [Nginx](interview-questions/nginx.md) · [FinOps](interview-questions/cloud-cost.md) · [Python](interview-questions/python.md)
@@ -208,6 +214,7 @@
 
 ## Production cheatsheets
 
+- [Log aggregation](cheatsheets/logging.md)
 - [AWS delivery services](cheatsheets/aws-delivery.md)
 - [Grafana](cheatsheets/grafana.md)
 - [AWS CloudWatch and CloudTrail](cheatsheets/aws-observability.md)

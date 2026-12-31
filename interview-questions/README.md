@@ -66,6 +66,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **AWS delivery services · 65** · [Read concepts](aws-delivery.md) · [Practice scenarios and tricky](aws-delivery-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-delivery.md)
 
+**Log aggregation · 37** · [Read concepts](logging.md) · [Practice scenarios and tricky](logging-scenarios-and-tricky.md) · [Debug](../cheatsheets/logging.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -74,7 +76,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [Databases](databases.md)
 - [Secrets and certificates](devsecops-secrets.md)
 - [DevSecOps](devsecops.md)
-- [Log aggregation](logging.md)
 - [Nginx and reverse proxies](nginx.md)
 - [OpenTelemetry](observability.md)
 - [Platform engineering](platform-engineering.md)
