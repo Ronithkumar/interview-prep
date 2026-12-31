@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## DevSecOps expansion
+
+Reviewed 2026-12-31 from main 73179828587922900795d523f8fb2396f578d1f8. Preserved five prior prompts and legacy entry links. Added 40 primary prompts: 12 Basic, 12 Intermediate, 4 Advanced, 9 scenarios and 8 tricky.
+
+Offline Python fixture passed: PASS exact artifact digest mismatch detected; PASS exception scope and expiry; PASS failed scan, wrong digest, blocked finding cannot pass; PASS synthetic inventory match. Unique IDs, group coverage and source references validated. No real scan, actual secrets, network requests or production changes.
+
 ## SRE expansion
 
 Reviewed 2026-12-31 from main bdc28979b2361eea7ea92c26966c1afada3ac9f6. Preserved five prior prompts and legacy entry links. Added 51 primary prompts: 8 Basic, 17 Intermediate, 7 Advanced, 12 scenarios and 12 tricky.

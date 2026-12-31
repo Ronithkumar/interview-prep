@@ -607,7 +607,17 @@
 
 - [The Collector runs but traces disappear. What next?](../interview-questions/observability.md#scenario)
 
-- [A dependency gate blocks an urgent fix. What next?](../interview-questions/devsecops.md#scenario)
+### DevSecOps incidents
+
+- [A dependency gate blocks an urgent fix. What next?](devsecops.md#case-ds401)
+- [An image scan flags a critical vulnerability in the base OS. What next?](devsecops.md#case-ds402)
+- [A pull request changes a workflow to request broader permissions. What do you do?](devsecops.md#case-ds403)
+- [Deployment rejects an artifact because signature verification failed. What next?](devsecops.md#case-ds404)
+- [A scanner finds an exposed storage resource in an IaC change. What next?](devsecops.md#case-ds405)
+- [A CI runner is suspected of compromise. What is your response?](devsecops.md#case-ds406)
+- [A scanner fails to download its vulnerability database. Should deployment proceed?](devsecops.md#case-ds407)
+- [A vulnerability is announced for a library already in production. What next?](devsecops.md#case-ds408)
+- [A DAST report lists many findings on a test environment. How do you triage?](devsecops.md#case-ds409)
 
 - [A renewal succeeds but clients report expiry. What next?](../interview-questions/devsecops-secrets.md#scenario)
 
