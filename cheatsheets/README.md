@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [FinOps and cloud cost](cloud-cost.md)
 - [Databases](databases.md)
 - [Backups and disaster recovery](sre-recovery.md)
 - [Availability and scalability](sre-availability.md)
@@ -83,6 +84,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [FinOps and cloud cost](cloud-cost.md)
 - [Databases](databases.md)
 - [Backups and disaster recovery](sre-recovery.md)
 - [Availability and scalability](sre-availability.md)

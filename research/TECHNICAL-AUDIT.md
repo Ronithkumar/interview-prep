@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## FinOps and cloud cost expansion
+
+Reviewed 2026-12-31 from main b418ba1343a33237737f6097cec4cce62e95c93e. Preserved five prior prompts and legacy entry links. Added 38 primary prompts: 12 Basic, 11 Intermediate, 4 Advanced, 9 scenarios and 7 tricky.
+
+Python fictional arithmetic passed: PASS cost per successful request 0.10 -> 0.05 fictional units despite higher total; PASS synthetic commitment utilization 75%; PASS synthetic eligible usage coverage 40%; PASS separate consumption and rate savings total 36 fictional units; PASS sample NAT total 90 fictional units; not AWS pricing. Unique IDs, complete grouping and source keys validated. No cloud resources, accounts, invoices or actual spending were accessed or modified.
+
 ## Databases expansion
 
 Reviewed 2026-12-31 from main fc17c2b77672c6c08abd5865ca8e73ce24602dcb. Preserved five prior prompts and legacy entry links. Added 45 primary prompts: 10 Basic, 12 Intermediate, 6 Advanced, 12 scenarios and 10 tricky.

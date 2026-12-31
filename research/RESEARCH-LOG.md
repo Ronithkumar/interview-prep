@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## FinOps and cloud cost expansion · 2026-12-31
+
+Official AWS Cost Explorer, Budgets, Cost Anomaly, cost allocation tags, Savings Plans, EC2 RIs, Spot, Compute Optimizer, S3 Lifecycle, NAT pricing docs; FinOps Foundation Framework and unit economics; OpenCost docs and original DORA guide opened 2026-12-31. No current AWS rate quoted. Public LinkedIn excerpts are self-reported candidate themes, not exact questions or independently proven interviews.
+
+[References](../interview-questions/cloud-cost.md#references).
+
 ## Databases expansion · 2026-12-31
 
 24 official primary documentation URLs checked through web search/open during drafting, including original X39, Y15 and X22. Two public candidate reports visible within related-post/comment sections; no exact candidate prompts reproduced.

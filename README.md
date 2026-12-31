@@ -246,6 +246,12 @@
 
 4 learning topics · 3 incident areas · [4 labs](interview-questions/databases-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/databases.md#quick-revision).
 
+### 40. FinOps and cloud cost · 43 questions
+
+[Read concepts](interview-questions/cloud-cost.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/cloud-cost-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/cloud-cost.md)
+
+3 learning topics · 2 incident areas · [1 labs](interview-questions/cloud-cost-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/cloud-cost.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -257,11 +263,12 @@
 - [Prometheus and Grafana](interview-questions/monitoring.md)
 
 
-- [Nginx](interview-questions/nginx.md) · [FinOps](interview-questions/cloud-cost.md) · [Python](interview-questions/python.md)
+- [Nginx](interview-questions/nginx.md) · [Python](interview-questions/python.md)
 - [System design](interview-questions/system-design.md) · [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [FinOps and cloud cost](cheatsheets/cloud-cost.md)
 - [Databases](cheatsheets/databases.md)
 - [Backups and disaster recovery](cheatsheets/sre-recovery.md)
 - [Availability and scalability](cheatsheets/sre-availability.md)
