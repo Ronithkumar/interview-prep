@@ -730,7 +730,20 @@
 - [An engineer wants to use only Spot for a critical service. What do you recommend?](cloud-cost.md#case-fc408)
 - [A development environment runs all weekend with no expected usage. What next?](cloud-cost.md#case-fc409)
 
-- [A helper command hangs in CI. What next?](../interview-questions/python.md#scenario)
+### Python for DevOps incidents
+
+- [A helper command hangs in CI. What next?](python.md#case-py401)
+- [Your script runs locally but fails to import a package in CI. How do you investigate?](python.md#case-py402)
+- [A log parser consumes all memory on large input. What do you change?](python.md#case-py403)
+- [An inventory script reports fewer resources than expected. What do you check?](python.md#case-py404)
+- [An API write times out. Should your script retry?](python.md#case-py405)
+- [A script hits rate limits while checking many hosts. What do you change?](python.md#case-py406)
+- [A Python-generated config file is sometimes empty after failure. What now?](python.md#case-py407)
+- [The same automation succeeds twice but creates duplicates. How do you improve it?](python.md#case-py408)
+- [A pipeline says success even though several commands failed. What next?](python.md#case-py409)
+- [Your script prints an API token in CI logs. What next?](python.md#case-py410)
+- [A date comparison fails for logs from different regions. How do you fix it?](python.md#case-py411)
+- [A shell command receives a suspicious filename from user input. What do you do?](python.md#case-py412)
 
 - [Backlog grows while worker CPU stays low. What next?](../interview-questions/system-design.md#scenario)
 

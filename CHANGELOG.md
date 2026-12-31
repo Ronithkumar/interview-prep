@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Python for DevOps expansion
+
+- Expanded five focused prompts to 62 primary questions: [37 concepts](interview-questions/python.md) and [12 scenarios plus 13 tricky questions](interview-questions/python-scenarios-and-tricky.md).
+- Added [12 incident cards](cheatsheets/python.md) and 5 labs. Retained the earlier prompts and legacy links.
+- Preserve original five exact prompts and references; add subject expansion and practical fixtures. Test local safe patterns, not live AWS, requests or production systems.
+- Total: 2711 primary prompts; 4 focused rounds remain.
+
 ## 2026-12-31 · FinOps and cloud cost expansion
 
 - Expanded five focused prompts to 43 primary questions: [27 concepts](interview-questions/cloud-cost.md) and [9 scenarios plus 7 tricky questions](interview-questions/cloud-cost-scenarios-and-tricky.md).

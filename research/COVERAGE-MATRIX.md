@@ -908,9 +908,24 @@ Expanded · **43 primary questions** including 9 scenarios. [Operational runbook
 
 ### 42. [Python automation](../interview-questions/python.md)
 
-Focused round · [Opening question](../interview-questions/python.md#basic) · [Incident](../interview-questions/python.md#scenario)
+Expanded · **62 primary questions** including 12 scenarios. [Operational runbooks](../cheatsheets/python.md) · [5 labs](../interview-questions/python-scenarios-and-tricky.md#labs).
 
-A helper command hangs in CI. What next?
+| Study area | Questions |
+| --- | --- |
+| Basic | 10 |
+| Intermediate | 20 |
+| Advanced | 7 |
+| Scenarios | 12 |
+| Tricky | 13 |
+
+| Learning topic | Entry question |
+| --- | --- |
+| Operational inventory, configuration and log/file handling | [Study](../interview-questions/python.md#py101) |
+| CLI, environment, errors and subprocess management | [Study](../interview-questions/python.md#py108) |
+| HTTP APIs, pagination and rate control | [Study](../interview-questions/python.md#py204) |
+| Repeatable automation, testing and concurrency | [Study](../interview-questions/python.md#py215) |
+
+[Technical audit](TECHNICAL-AUDIT.md#python-for-devops-expansion).
 
 ### 43. [System design](../interview-questions/system-design.md)
 

@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Python for DevOps](python.md)
 - [FinOps and cloud cost](cloud-cost.md)
 - [Databases](databases.md)
 - [Backups and disaster recovery](sre-recovery.md)
@@ -84,6 +85,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Python for DevOps](python.md)
 - [FinOps and cloud cost](cloud-cost.md)
 - [Databases](databases.md)
 - [Backups and disaster recovery](sre-recovery.md)

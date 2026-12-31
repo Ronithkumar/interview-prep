@@ -587,3 +587,25 @@ Bhaskar G. reports MNC interview topics of EC2 rightsizing, idle resources, S3 l
 [Public candidate interview excerpt](https://www.linkedin.com/posts/kartheek-devops_devops-aws-kubernetes-activity-7455835912019677184-qVW0)
 
 Kartheek Lenka reports Spot/right-sizing batch workload and S3 lifecycle cost topics for cloud DevOps interview; FC206 is original answer. Public excerpt via search on 2026-12-31; not full post..
+
+## E108
+Aditya Mache — self-reported DevOps programming assessment with structured JSON validation, rate limiting and dependency logic.
+[Public candidate account](https://www.linkedin.com/posts/adityamache_devops-cloudcomputing-pythonprogramming-activity-7255906143015694336-QOiu) · accessed 2026-12-31.
+
+## E109
+Anonymous r/sre candidate — self-reported Python log parsing exercise.
+[Public candidate account](https://www.reddit.com/r/sre/comments/17xlci8) · accessed 2026-12-31.
+
+## E110
+r/sre community discussion — participants report API result parsing and logfile processing exercises; anecdotal.
+[Public candidate account](https://www.reddit.com/r/sre/comments/11ifuph) · accessed 2026-12-31.
+
+## E111
+Pennabadi Umamaheswar Reddy — self-reported DevOps interview discussing Python automation and idempotency.
+[Public candidate account](https://www.linkedin.com/posts/pennabadiumamaheswarreddy_devops-aws-azure-activity-7461370352603152384-AGrJ) · accessed 2026-12-31.
+
+## E112
+r/sre community discussion — participant reports giving an interview exercise involving CLI input and API result parsing; not employer-confirmed.
+[Public candidate account](https://www.reddit.com/r/sre/comments/1njmdig) · accessed 2026-12-31.
+
+Reported themes only; no frequency estimates or verbatim copied questions.

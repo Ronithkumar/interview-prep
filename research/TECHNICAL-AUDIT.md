@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Python for DevOps expansion
+
+Reviewed 2026-12-31 from main 956fcba5bb3378d785cfe1b1738b123a5fc21339. Preserved five prior prompts and legacy entry links. Added 57 primary prompts: 10 Basic, 20 Intermediate, 7 Advanced, 12 scenarios and 13 tricky.
+
+PASS: 62 unique IDs, full groups/source keys/row schema, 12 Bash syntax and harmless local execution checks. Python standard-library unittest suite: 12 tests passed, including subprocess success/failure/timeout, mock pagination/partial failure, local temp file replacement, idempotency and UTC conversion. Actual scenario output: PY401: 123 | PY402: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3; 3.12.16; /workspace/scratch/b4e1a9cb98e8 | PY403: Counter({'ERROR': 2, 'INFO': 1}) | PY404: ['a', 'b'] | PY405: reconcile, do not duplicate | PY406: planned waits (seconds): [1, 2, 4, 8] | PY407: new | PY408: {'svc': 'enabled'} | PY409: returncode: 7 | PY410: {'status': 200} | PY411: 2026-01-01T04:30:00+00:00 | PY412: ['report.txt']. No real HTTP requests, AWS SDK calls, YAML third-party package execution, production changes, concurrency/load or process-tree tests performed.
+
 ## FinOps and cloud cost expansion
 
 Reviewed 2026-12-31 from main b418ba1343a33237737f6097cec4cce62e95c93e. Preserved five prior prompts and legacy entry links. Added 38 primary prompts: 12 Basic, 11 Intermediate, 4 Advanced, 9 scenarios and 7 tricky.

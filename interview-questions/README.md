@@ -86,12 +86,13 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **FinOps and cloud cost · 43** · [Read concepts](cloud-cost.md) · [Practice scenarios and tricky](cloud-cost-scenarios-and-tricky.md) · [Debug](../cheatsheets/cloud-cost.md)
 
+**Python for DevOps · 62** · [Read concepts](python.md) · [Practice scenarios and tricky](python-scenarios-and-tricky.md) · [Debug](../cheatsheets/python.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
 
 - [Nginx and reverse proxies](nginx.md)
 - [Platform engineering](platform-engineering.md)
-- [Python automation](python.md)
 - [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)
