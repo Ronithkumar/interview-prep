@@ -270,6 +270,12 @@
 
 3 learning topics · 2 incident areas · [1 labs](interview-questions/system-design-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/system-design.md#quick-revision).
 
+### 44. Deployment strategies · 46 questions
+
+[Read concepts](interview-questions/system-design-deployments.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/system-design-deployments-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/system-design-deployments.md)
+
+3 learning topics · 2 incident areas · [4 labs](interview-questions/system-design-deployments-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/system-design-deployments.md#quick-revision).
+
 ## Delivery and cloud
 
 
@@ -282,10 +288,11 @@
 
 
 
-- [Deployments](interview-questions/system-design-deployments.md) · [Platforms](interview-questions/platform-engineering.md)
+- [Platforms](interview-questions/platform-engineering.md)
 
 ## Production cheatsheets
 
+- [Deployment strategies](cheatsheets/system-design-deployments.md)
 - [System design](cheatsheets/system-design.md)
 - [Nginx and reverse proxies](cheatsheets/nginx.md)
 - [Python for DevOps](cheatsheets/python.md)

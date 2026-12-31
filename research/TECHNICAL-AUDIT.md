@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## Deployment strategies expansion
+
+Reviewed 2026-12-31 from main feb1c3fd2f28d85374d023438b296af29634a304. Preserved five prior prompts and legacy entry links. Added 41 primary prompts: 8 Basic, 12 Intermediate, 6 Advanced, 10 scenarios and 10 tricky.
+
+PASS: 46 unique IDs, complete groups, source keys and row schema; 10 Bash syntax checks, 8 local print/arithmetic execution checks. PASS: rolling count limits (3), illustrative route gate conditions (5), rollback preconditions model (4), additive contract compatibility (3). 15 offline assertions. Actual local outputs: DP401: relative change: 2.0 absolute points: 0.2 | DP404: Inspect per-version connection counts; session store compatibility; deregistration delay; shutdown timeline | DP405: observed weight: 2.0 percent | DP406: Check candidate and stable eligible request totals; query result state; provider readiness; analysis thresholds | DP407: Check schema phase; stable/candidate compatibility; transaction invariants; migration progress; owner-approved recovery | DP408: Identify shadow write path and affected operation keys; stop authorized exposure; reconcile via data owner | DP409: headroom: -200 | DP410: Check producer revision; old/new consumer contracts; delayed messages; compatibility and business recovery. Kubectl probes syntax checked but never executed; no actual cluster, load balancer, traffic or data operations performed.
+
 ## System design expansion
 
 Reviewed 2026-12-31 from main 6e413af1d1c80dffa090c4a75f267400694e7b7e. Preserved five prior prompts and legacy entry links. Added 38 primary prompts: 12 Basic, 11 Intermediate, 5 Advanced, 8 scenarios and 7 tricky.

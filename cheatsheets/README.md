@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)
 - [Nginx and reverse proxies](nginx.md)
 - [Python for DevOps](python.md)
@@ -87,6 +88,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [Deployment strategies](system-design-deployments.md)
 - [System design](system-design.md)
 - [Nginx and reverse proxies](nginx.md)
 - [Python for DevOps](python.md)

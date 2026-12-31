@@ -92,9 +92,10 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **System design · 43** · [Read concepts](system-design.md) · [Practice scenarios and tricky](system-design-scenarios-and-tricky.md) · [Debug](../cheatsheets/system-design.md)
 
+**Deployment strategies · 46** · [Read concepts](system-design-deployments.md) · [Practice scenarios and tricky](system-design-deployments-scenarios-and-tricky.md) · [Debug](../cheatsheets/system-design-deployments.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
 
 - [Platform engineering](platform-engineering.md)
-- [Deployment strategies](system-design-deployments.md)

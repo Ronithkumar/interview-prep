@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## Deployment strategies expansion · 2026-12-31
+
+27 official or primary upstream sources verified, including Kubernetes, AWS, Google SRE, Argo Rollouts, Gateway API, Istio, GitLab database migration practices, OpenFeature and DORA. Original X44=KDEP, X20=ALBHEALTH, X35=SLO retained. Three full public candidate accounts opened.
+
+[References](../interview-questions/system-design-deployments.md#references).
+
 ## System design expansion · 2026-12-31
 
 Original X43/X35/X37 and existing operational primary references retained. Removed transactional outbox/saga implementation sources from the chapter and narrowed newly added answers to DevOps operational architecture only, without algorithm, business application or general design-pattern training. Existing candidate themes are broad reliability context, not exact questions.

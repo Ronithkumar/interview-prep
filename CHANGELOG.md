@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Deployment strategies expansion
+
+- Expanded five focused prompts to 46 primary questions: [26 concepts](interview-questions/system-design-deployments.md) and [10 scenarios plus 10 tricky questions](interview-questions/system-design-deployments-scenarios-and-tricky.md).
+- Added [10 incident cards](cheatsheets/system-design-deployments.md) and 4 labs. Retained the earlier prompts and legacy links.
+- Preserve legacy prompts and original docs; additive design strategy coverage distinct from Kubernetes, AWS delivery and SRE fundamentals.
+- Total: 2817 primary prompts; 1 focused rounds remain.
+
 ## 2026-12-31 · System design expansion
 
 - Expanded five focused prompts to 43 primary questions: [28 concepts](interview-questions/system-design.md) and [8 scenarios plus 7 tricky questions](interview-questions/system-design-scenarios-and-tricky.md).

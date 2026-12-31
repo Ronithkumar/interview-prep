@@ -609,3 +609,17 @@ r/sre community discussion — participant reports giving an interview exercise 
 [Public candidate account](https://www.reddit.com/r/sre/comments/1njmdig) · accessed 2026-12-31.
 
 Reported themes only; no frequency estimates or verbatim copied questions.
+
+## E113
+Sohail Shaikh — self-reported DevOps interview discussing zero-downtime deployment strategies, specifically blue-green and canary.
+[Public candidate account](https://www.linkedin.com/posts/sohailshaikh71_devops-aws-kubernetes-activity-7437904211729616896-oAkr) · accessed 2026-12-31.
+
+## E114
+Pragati Singh — self-reported junior DevOps interview involving rolling, blue-green and canary release choices.
+[Public candidate account](https://www.linkedin.com/posts/pragatisingh-devops_devops-aws-kubernetes-activity-7467409668106186752-1eO8) · accessed 2026-12-31.
+
+## E115
+Vishal Gupta — self-reported DevOps interview on Kubernetes deployment strategies and rollback after failure.
+[Public candidate account](https://www.linkedin.com/posts/vishal-gupta-aab60a165_ey-devops-kubernetes-activity-7435305449312346112-oW3o) · accessed 2026-12-31.
+
+Separate inaccessible candidate report excluded rather than relying on incomplete text. Interview prompts and incident scenarios independently written; no frequency claims.
