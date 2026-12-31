@@ -10,9 +10,26 @@
 
 ### 1. [DevOps and SDLC](../interview-questions/devops-fundamentals.md)
 
-Focused round · [Opening question](../interview-questions/devops-fundamentals.md#basic) · [Incident](../interview-questions/devops-fundamentals.md#scenario)
+Expanded · **52 primary questions** including 11 scenarios. [Operational runbooks](../cheatsheets/devops-fundamentals.md) · [Three labs](../interview-questions/devops-fundamentals-scenarios-and-tricky.md#labs) · [Quick revision](../interview-questions/devops-fundamentals.md#quick-revision).
 
-Releases are faster but more incidents occur. What would you do?
+| Study area | Questions |
+| --- | --- |
+| Basic | 12 |
+| Intermediate | 12 |
+| Advanced | 9 |
+| Scenarios | 11 |
+| Tricky | 8 |
+
+| Skill | Explain | Investigate |
+| --- | --- | --- |
+| Culture and SDLC | [Lifecycle](../interview-questions/devops-fundamentals.md#dv103) | [Incident ownership](../interview-questions/devops-fundamentals-scenarios-and-tricky.md#dv406) |
+| Delivery safeguards | [Safe approval](../interview-questions/devops-fundamentals.md#dv203) | [Blocked emergency fix](../interview-questions/devops-fundamentals-scenarios-and-tricky.md#dv404) |
+| Metrics | [Five DORA measures](../interview-questions/devops-fundamentals.md#dv110) | [Rework rises](../interview-questions/devops-fundamentals-scenarios-and-tricky.md#dv410) |
+| Flow and feedback | [Value-stream mapping](../interview-questions/devops-fundamentals.md#dv302) | [Slow manual release](../interview-questions/devops-fundamentals-scenarios-and-tricky.md#dv402) |
+| Reliability | [Rollback versus forward fix](../interview-questions/devops-fundamentals.md#dv204) | [Database rollback](../interview-questions/devops-fundamentals-scenarios-and-tricky.md#dv411) |
+| Operational automation | [Safe recovery](../interview-questions/devops-fundamentals.md#dv307) | [Recurring drift](../interview-questions/devops-fundamentals-scenarios-and-tricky.md#dv405) |
+
+The synthetic metrics exercise validates arithmetic only; real workflow instrumentation, incident drills and organizational outcome measurement remain open. [Audit](TECHNICAL-AUDIT.md#devops-fundamentals-expansion).
 
 ### 2. [Linux](../interview-questions/linux-concepts.md)
 

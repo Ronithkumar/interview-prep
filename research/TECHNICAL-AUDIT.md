@@ -2,6 +2,16 @@
 
 [Home](../README.md) · [Known limits](KNOWN-LIMITATIONS.md) · [Research method](RESEARCH-LOG.md)
 
+## DevOps fundamentals expansion
+
+Reviewed 2026-12-31. Baseline was main 1d3b6241f7f3817a73d633df0e5f714c099efded. Preserved the five exact focused prompts and original answer content, while moving the applied practice into its own file. Retained the former concept filename and legacy section anchors. Added 47 original primary prompts, yielding 12 Basic, 12 Intermediate, nine Advanced, 11 scenarios and eight tricky questions. All scenarios have matching operational incident cards. The 11 new cards use explicit evidence fields and risk/remediation boundaries instead of fictitious vendor APIs.
+
+Opened four candidate accounts [E43–E46](INTERVIEW-EXPERIENCES.md#e43), and checked DORA capabilities and current five-metric guide, Google SRE, AWS Well-Architected, NIST SSDF and Agile Manifesto references. Interview accounts indicate themes only. The guide distinguishes failed deployment recovery time from broader operational outage metrics and avoids individual rankings.
+
+The synthetic delivery fixture confirms 20 deployments in 5 days, median commit-to-production time 105 minutes, 3/20 = 15% change fail rate, 5/20 = 25% deployment rework, and median failed deployment recovery time 60 minutes. A zero eligible denominator is undefined. Value-stream arithmetic verifies 105 minutes active plus 600 minutes waiting = 705 minutes total, with a 360-minute largest wait. Tests exercised fictional records only. The third lab is a tabletop exercise and has not been independently facilitated.
+
+No production data, real incident record, deployment approval, security exception, organizational outcome or live delivery pipeline was tested. The documentation checker and whitespace validation were rerun before publication.
+
 ## Git expansion
 
 Reviewed 2026-12-31.

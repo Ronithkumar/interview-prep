@@ -138,7 +138,21 @@
 
 ## Delivery and containers
 
-[Release process](../interview-questions/devops-fundamentals.md#scenario)
+[Release process](devops-fundamentals.md#case-dv401)
+
+### DevOps and SDLC process incidents
+
+- [Releases are faster but more incidents occur. What would you do?](devops-fundamentals.md#case-dv401)
+- [A manual release takes three days, but its build takes ten minutes. Where would you improve it?](devops-fundamentals.md#case-dv402)
+- [Production users cannot complete a purchase just after a green release. What evidence comes first?](devops-fundamentals.md#case-dv403)
+- [A critical production fix is blocked by a required security control. How do you respond?](devops-fundamentals.md#case-dv404)
+- [A team spends hours every week manually correcting configuration drift. How do you reduce that toil?](devops-fundamentals.md#case-dv405)
+- [An incident spans three services and nobody agrees who leads the recovery. What would you do?](devops-fundamentals.md#case-dv406)
+- [A pipeline's tests fail randomly and developers rerun until green. What would you change?](devops-fundamentals.md#case-dv407)
+- [A staging deployment passes but production rejects requests because of a configuration difference. What would you inspect?](devops-fundamentals.md#case-dv408)
+- [A provider outage appears in the team's failed-deployment recovery time. Is that correct?](devops-fundamentals.md#case-dv409)
+- [Deployment rework rises while the change fail rate stays flat. What would you investigate?](devops-fundamentals.md#case-dv410)
+- [A release appears to require rolling back a destructive database migration. What must happen before acting?](devops-fundamentals.md#case-dv411)
 
 
 - [The build is green but no integration tests ran. What next?](../interview-questions/build-tools.md#scenario)

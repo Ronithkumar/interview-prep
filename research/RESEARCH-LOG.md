@@ -10,6 +10,12 @@
 4. Looked up matching behaviors or terms within manuals, standards and vendor pages. The technical references identify the relevant source, with section cues for the expanded chapters. Some GNU Bash HTML pages were inaccessible. Used the Bash manual distributed through man7, local Bash behavior and ShellCheck explanations for specific pitfalls.
 5. Authored independent examples, tested selected outputs, reviewed rollback boundaries and checked the Markdown graph. No cloud resource changes were performed.
 
+## DevOps fundamentals/SDLC expansion · 2026-12-31
+
+Opened four additional candidate-account pages [E43–E46](INTERVIEW-EXPERIENCES.md#e43), including a campus role, a hiring-manager report and an aggregate listing. Confirmed themes of DevOps responsibilities, lifecycle, Agile, CI/CD and infrastructure as code, without reproducing an employer answer bank or inferring frequency.
+
+Retrieved official DORA capability and metric guidance, Google SRE texts, AWS Well-Architected operational excellence guidance, the Agile Manifesto principles and NIST SSDF. The current DORA guide (updated January 2026) lists five software delivery measures; earlier model terminology is distinguished, including failed deployment recovery time rather than all-outage MTTR. [Technical source links](../interview-questions/devops-fundamentals.md#references). The actual exercise tests are synthetic, not claims about a real service.
+
 ## Git expansion · 2026-12-31
 
 Opened four public accounts related to Git and DevOps: three new source entries [E40–E42](INTERVIEW-EXPERIENCES.md#e40), and the previously indexed [E22](INTERVIEW-EXPERIENCES.md#e22), which describes repository setup. Sources support themes including conflicts, fetch/pull and integration strategy; the new questions and incident narratives are independently composed. Glassdoor's aggregate page supplies one visible dated account. No interview frequency or company-wide practice inferred.
