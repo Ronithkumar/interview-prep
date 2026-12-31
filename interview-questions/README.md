@@ -90,10 +90,11 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Nginx and reverse proxies · 32** · [Read concepts](nginx.md) · [Practice scenarios and tricky](nginx-scenarios-and-tricky.md) · [Debug](../cheatsheets/nginx.md)
 
+**System design · 43** · [Read concepts](system-design.md) · [Practice scenarios and tricky](system-design-scenarios-and-tricky.md) · [Debug](../cheatsheets/system-design.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
 
 - [Platform engineering](platform-engineering.md)
 - [Deployment strategies](system-design-deployments.md)
-- [System design](system-design.md)

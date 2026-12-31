@@ -753,7 +753,16 @@
 - [A date comparison fails for logs from different regions. How do you fix it?](python.md#case-py411)
 - [A shell command receives a suspicious filename from user input. What do you do?](python.md#case-py412)
 
-- [Backlog grows while worker CPU stays low. What next?](../interview-questions/system-design.md#scenario)
+### System design incidents
+
+- [Backlog grows while worker CPU stays low. What next?](system-design.md#case-sd401)
+- [Retries after timeouts produce duplicate completed operations. What next?](system-design.md#case-sd402)
+- [Database writes continue but the dependent queue receives no events. What next?](system-design.md#case-sd403)
+- [The dead-letter queue suddenly grows after deployment. What next?](system-design.md#case-sd404)
+- [CPU on backend rises after cache expiry. What do you check?](system-design.md#case-sd405)
+- [A worker restart leaves asynchronous operations pending. What next?](system-design.md#case-sd406)
+- [An API returns accepted responses but asynchronous completion latency rises. What next?](system-design.md#case-sd407)
+- [A replica serves stale status after an operational update. What next?](system-design.md#case-sd408)
 
 - [A canary doubles failures only for one route. What next?](../interview-questions/system-design-deployments.md#scenario)
 

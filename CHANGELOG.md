@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · System design expansion
+
+- Expanded five focused prompts to 43 primary questions: [28 concepts](interview-questions/system-design.md) and [8 scenarios plus 7 tricky questions](interview-questions/system-design-scenarios-and-tricky.md).
+- Added [8 incident cards](cheatsheets/system-design.md) and 1 labs. Retained the earlier prompts and legacy links.
+- Operational architecture only: 43 questions, eight scenarios with dependency/queue and safe recovery evidence, one offline capacity lab. Reviewed upstream reliability sources; five synthetic checks.
+- Total: 2776 primary prompts; 2 focused rounds remain.
+
 ## 2026-12-31 · Nginx and reverse proxies expansion
 
 - Expanded five focused prompts to 32 primary questions: [20 concepts](interview-questions/nginx.md) and [7 scenarios plus 5 tricky questions](interview-questions/nginx-scenarios-and-tricky.md).
