@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · DevOps fundamentals and SDLC expansion
+
+- Promoted the original five-prompt focused round to 52 questions: [33 concepts](interview-questions/devops-fundamentals.md) and [11 scenarios plus eight tricky questions](interview-questions/devops-fundamentals-scenarios-and-tricky.md). Kept the original concept filename and former section links, and retained all five question prompts.
+- Added a separate [operational debugging guide](cheatsheets/devops-fundamentals.md) and three labs. Checked the current five DORA definitions, role boundaries, release safety, governance, flow and reliability decision-making.
+- Opened four candidate reports and official technical sources. Tested the synthetic metric calculations and value-stream arithmetic locally. No real CI pipelines, production service or organization-specific evidence was evaluated.
+- All documentation links and unique IDs validated; checker now accepts longer subject IDs and retained concept filenames. Total: 816 primary prompts; 40 focused rounds remain queued.
+
 ## 2026-12-31 · Git and GitHub expansion
 
 - Preserved all 32 earlier Git prompts and added 82 new prompts, for [69 concepts](interview-questions/git-concepts.md), 24 scenarios and 21 tricky questions in the same topic-first reading layout.

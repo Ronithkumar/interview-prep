@@ -34,11 +34,17 @@
 
 [Read concepts](interview-questions/git-concepts.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/git-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/git.md)
 
-6 learning topics · 4 incident areas · [Eight labs](interview-questions/git-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/git-concepts.md#quick-revision). DevOps fundamentals and delivery rounds are next in the expansion queue.
+6 learning topics · 4 incident areas · [Eight labs](interview-questions/git-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/git-concepts.md#quick-revision).
+
+### 5. DevOps and SDLC · 52 questions
+
+[Read concepts](interview-questions/devops-fundamentals.md#topic-guide) · [Practice scenarios and tricky questions](interview-questions/devops-fundamentals-scenarios-and-tricky.md#topic-guide) · [Debugging cheatsheet](cheatsheets/devops-fundamentals.md)
+
+4 learning topics · 4 incident areas · [Three labs](interview-questions/devops-fundamentals-scenarios-and-tricky.md#labs) · [Rapid revision](interview-questions/devops-fundamentals.md#quick-revision). Build and artifact rounds are next.
 
 ## Delivery and cloud
 
-- [DevOps and SDLC](interview-questions/devops-fundamentals.md) · [Maven and artifacts](interview-questions/build-tools.md) · [YAML and JSON](interview-questions/build-tools-configuration.md)
+- [Maven and artifacts](interview-questions/build-tools.md) · [YAML and JSON](interview-questions/build-tools-configuration.md)
 - [CI/CD](interview-questions/cicd.md) · [Jenkins](interview-questions/jenkins.md) · [GitHub Actions](interview-questions/github-actions.md)
 - [Docker](interview-questions/docker.md) · [Internals](interview-questions/docker-internals.md) · [Kubernetes](interview-questions/kubernetes.md) · [Helm](interview-questions/helm.md)
 - [AWS · 11 service rounds](interview-questions/aws.md) · [Terraform](interview-questions/terraform.md) · [Ansible](interview-questions/ansible.md) · [Argo CD](interview-questions/gitops.md)
@@ -53,6 +59,7 @@
 
 ## Production cheatsheets
 
+- [DevOps and SDLC](cheatsheets/devops-fundamentals.md)
 - [Linux](cheatsheets/linux.md)
 - [Bash](cheatsheets/bash.md)
 - [Networking](cheatsheets/networking.md)

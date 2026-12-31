@@ -14,6 +14,8 @@ Start with a topic guide. Each topic moves through Basic, Intermediate and Advan
 
 **Git and GitHub · 114** · [Read concepts](git-concepts.md) · [Practice scenarios and tricky](git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md)
 
+**DevOps and SDLC · 52** · [Read concepts](devops-fundamentals.md) · [Practice scenarios and tricky](devops-fundamentals-scenarios-and-tricky.md) · [Debug](../cheatsheets/devops-fundamentals.md)
+
 ## Focused rounds
 
 These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
@@ -35,7 +37,6 @@ These shorter rounds are queued for expansion. Each currently has five prompts a
 - [CI/CD](cicd.md)
 - [FinOps](cloud-cost.md)
 - [Databases](databases.md)
-- [DevOps and SDLC](devops-fundamentals.md)
 - [Secrets and certificates](devsecops-secrets.md)
 - [DevSecOps](devsecops.md)
 - [Container internals](docker-internals.md)

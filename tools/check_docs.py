@@ -37,12 +37,12 @@ for path, body in pages.items():
             continue
         target = (path.parent / unquote(parts.path)).resolve() if parts.path else path
         links.append((rel, target, unquote(parts.fragment)))
-    old_prompts = re.findall(r"^## ([LBNG]\d{3})\n\n\*\*(.+?)\*\*", clean, re.M)
-    visible_prompts = [(code.upper(), question) for code, question in re.findall(r'^<a name="([lbng]\d{3})"></a>\n### \d+\. (.+)$', clean, re.M)]
+    old_prompts = re.findall(r"^## ([A-Z]{1,5}\d{3})\n\n\*\*(.+?)\*\*", clean, re.M)
+    visible_prompts = [(code.upper(), question) for code, question in re.findall(r'^<a name="([a-z]{1,5}\d{3})"></a>\n### \d+\. (.+)$', clean, re.M)]
     for code, question in old_prompts + visible_prompts:
         ids[code] += 1
         prompts[question.lower()] += 1
-        if code[1] == "4":
+        if code[-3] == "4":
             cases += 1
     if "## Scenario\n" in clean and "## Tricky\n" in clean:
         focused += 1
@@ -57,8 +57,14 @@ for path, body in pages.items():
             errors.append(f"{rel} missing recovery boundary")
 # Each migrated subject has two study pages and one matching operational guide.
 study = root / "interview-questions"
-for concepts in study.glob("*-concepts.md"):
-    subject = concepts.name.removesuffix("-concepts.md")
+expanded = {p: p.name.removesuffix("-concepts.md") for p in study.glob("*-concepts.md")}
+for p in study.glob("*.md"):
+    marker = re.search(r"^<!-- expanded-subject: ([a-z0-9-]+) -->$", pages[p], re.M)
+    if marker:
+        if p in expanded and expanded[p] != marker[1]:
+            errors.append(f"{p.name} has a conflicting subject marker")
+        expanded[p] = marker[1]
+for concepts, subject in expanded.items():
     applied = study / f"{subject}-scenarios-and-tricky.md"
     guide = root / "cheatsheets" / f"{subject}.md"
     if applied not in pages or guide not in pages:
@@ -69,9 +75,9 @@ for concepts in study.glob("*-concepts.md"):
         seen = set()
         content = pages[page]
         old_sections = [(m.group(1), m.group(2)) for m in re.finditer(
-            r"^## ([LBNG]\d{3})\n([\s\S]*?)(?=^## |\Z)", content, re.M)]
+            r"^## ([A-Z]{1,5}\d{3})\n([\s\S]*?)(?=^## |\Z)", content, re.M)]
         visible_sections = [(m.group(1).upper(), m.group(2)) for m in re.finditer(
-            r'^<a name="([lbng]\d{3})"></a>\n### \d+\. [^\n]+\n([\s\S]*?)(?=^<a name="(?:[lbng]\d{3}|topic-\d+)"></a>|^## |\Z)',
+            r'^<a name="([a-z]{1,5}\d{3})"></a>\n### \d+\. [^\n]+\n([\s\S]*?)(?=^<a name="(?:[a-z]{1,5}\d{3}|topic-\d+)"></a>|^## |\Z)',
             content, re.M)]
         for code, section in old_sections + visible_sections:
             category = code[-3]

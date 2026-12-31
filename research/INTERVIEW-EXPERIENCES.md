@@ -259,3 +259,27 @@ Aggregate page; an April 2025 self-report described a comparison of fetch and pu
 [LeetCode · VMware MTS-2](https://leetcode.com/discuss/post/1043784/vmware-mts-2/)
 
 2021 first-person report describes a discussion of Git integration choices along with networking and systems topics. It supports comparison of merge and rebase, not the exact wording or answer here.
+
+## E43
+
+[GeeksforGeeks · Paytm DevOps intern 2024](https://www.geeksforgeeks.org/interview-experiences/paytm-interview-experience-for-devops-intern-on-campus-2024/)
+
+First-person account describes questions on the role of DevOps engineers, CI/CD and projects. Supports the foundational role and workflow themes, not the exact answers here.
+
+## E44
+
+[LeetCode · Flipkart SDE 1, April 2021](https://leetcode.com/discuss/post/1191445/flipkart-sde-1-april-2021/)
+
+First-person report from a hiring-manager round refers to Agile, delivery pipelines and code review. It does not specify detailed question wording.
+
+## E45
+
+[Glassdoor India · DXC Technology DevOps Engineer interviews](https://www.glassdoor.co.in/Interview/DXC-Technology-Devops-Engineer-Interview-Questions-EI_IE1603125.0,14_KO15,30.htm)
+
+Aggregate listing with a March 2025 account asking candidates to discuss the DevOps lifecycle. The lifecycle question and answer in this repository are independently authored.
+
+## E46
+
+[GeeksforGeeks · Crest Data Systems DevOps campus interview](https://www.geeksforgeeks.org/interview-experiences/crest-data-systems-interview-experience-for-devops-on-campus/)
+
+First-person 2023 report describes DevOps purpose and why a declarative infrastructure tool may be preferable to scripts. Supports introductory infrastructure-as-code discussion.

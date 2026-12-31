@@ -8,6 +8,7 @@
 
 ## By subject
 
+- [DevOps and SDLC](devops-fundamentals.md)
 - [AWS](aws.md)
 - [Bash](bash.md)
 - [Docker](docker.md)
@@ -52,6 +53,7 @@ Repeat the failing transaction from the affected path. Verify error rate, p95 la
 
 ## Open a cheatsheet
 
+- [DevOps and SDLC](devops-fundamentals.md)
 - [Linux](linux.md)
 - [Bash](bash.md)
 - [Networking](networking.md)
