@@ -16,4 +16,4 @@ Rotate between a chapter, a lab and a spoken mock. Repeat missed questions after
 
 ## Expansion order
 
-The [expansion queue](PROGRESS.md#expansion-queue) proceeds from Linux to Bash, Networking and Git, one revision at a time. Delivery, Docker, AWS, Kubernetes and Terraform follow. Add controlled monitoring, security and recovery labs after the core services are reproducible. Consult the [matrix](research/COVERAGE-MATRIX.md) to see which topics have shorter rounds.
+All 45 DevOps chapters now have full study files. Follow the [grouped study path](README.md#start-here): foundations, delivery and containers, AWS, infrastructure automation, then operations and reliability. The [coverage matrix](research/COVERAGE-MATRIX.md) identifies study areas. Remaining independent review and authorized disposable-environment tests are tracked in [progress](PROGRESS.md).

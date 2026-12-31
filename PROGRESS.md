@@ -6,16 +6,17 @@ Content baseline reviewed 2026-12-29. Reading-layout revision published and Git 
 
 - [x] Initial remote inspection. GitHub showed an empty repository. The first commit created a README on main.
 - [x] 45 expanded chapters. Linux has 140 primary prompts, Bash 145, Networking 165, Git 114, DevOps/SDLC 52, builds/artifacts 39, YAML/JSON 32, CI/CD 49, Jenkins 93, GitHub Actions 42, Docker 92, Kubernetes 101, AWS IAM 84, AWS VPC 66, AWS EC2, EBS, AMIs 83, AWS foundations 61, AWS S3 70, AWS load balancing, Auto Scaling 61, Terraform 74, AWS Route 53, CloudFront 69, Container internals 37, Helm 65, AWS ECR, ECS, EKS 67, AWS RDS, Aurora 69, Ansible 43, GitOps, Argo CD 39, Prometheus 41, AWS CloudWatch, CloudTrail 66, Grafana 31, AWS delivery services 65, Log aggregation 37, SRE 56, DevSecOps 45, OpenTelemetry 57, Secrets, certificates 45, Incident management, RCA 55, Availability, scalability 44, Backups, disaster recovery 42, Databases 50, FinOps, cloud cost 43, Python for DevOps 62, Nginx, reverse proxies 32, System design 43, Deployment strategies 46 and Platform engineering 40. Their 2852 prompts include 633 incidents.
-- [x] 0 focused rounds with five prompts each. These add 0 prompts including 0 incidents.
+- [x] All 45 subjects expanded; no focused rounds remain.
 - [x] 46 production cheatsheets, a symptom index, three original SadServers-style drills, 142 core lab exercises and twelve mock rounds.
 - [x] Technical source review, local documentation validation and selected isolated tests.
 - [x] Reorganized the existing Linux, Bash, Networking and Git pages into a topic-first reading pattern without adding or dropping questions during that layout revision. Each topic has visible answers, stable old anchors and direct difficulty links.
-- [ ] Promote focused rounds to full chapters with dedicated labs, expanded questions and independent review.
+- [x] Promote every focused round to a full chapter with dedicated labs and expanded questions.
+- [ ] Independent engineer review.
 - [ ] Exercise cloud, orchestrator, service-manager and deployment procedures in authorized disposable environments.
 
 ## Expansion queue
 
-Expand and migrate **one subject at a time**. Use topic-first learning order with difficulty levels inside topics. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The 45 expanded chapters use this layout; former focused-round concept filenames may be retained for stable links. Focused rounds stay in one file until their individual expansion. This is a work queue, not an automatic schedule.
+Expand and migrate **one subject at a time**. Use topic-first learning order with difficulty levels inside topics. Each subject gets two study files in `interview-questions/` and one operational guide in `cheatsheets/`. The 45 expanded chapters use this layout; former focused-round concept filenames may be retained for stable links. All 45 chapters are expanded. This queue records completed content revisions, not a claim of live runtime verification.
 
 1. [x] **Linux** · [85 concepts](interview-questions/linux-concepts.md) · [30 scenarios and 25 tricky questions](interview-questions/linux-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/linux.md). All 34 prior IDs retained.
 2. [x] **Bash** · [85 concepts](interview-questions/bash-concepts.md) · [30 scenarios and 30 tricky questions](interview-questions/bash-scenarios-and-tricky.md) · [30 incident cards](cheatsheets/bash.md). All 31 prior IDs retained. Eight labs and 49 new runnable examples.
@@ -62,7 +63,7 @@ Expand and migrate **one subject at a time**. Use topic-first learning order wit
 43. [x] **System design** · [28 concepts](interview-questions/system-design.md) · [8 scenarios and 7 tricky questions](interview-questions/system-design-scenarios-and-tricky.md) · [8 incident cards](cheatsheets/system-design.md). Five earlier prompts retained; 1 labs.
 44. [x] **Deployment strategies** · [26 concepts](interview-questions/system-design-deployments.md) · [10 scenarios and 10 tricky questions](interview-questions/system-design-deployments-scenarios-and-tricky.md) · [10 incident cards](cheatsheets/system-design-deployments.md). Five earlier prompts retained; 4 labs.
 45. [x] **Platform engineering** · [24 concepts](interview-questions/platform-engineering.md) · [8 scenarios and 8 tricky questions](interview-questions/platform-engineering-scenarios-and-tricky.md) · [8 incident cards](cheatsheets/platform-engineering.md). Five earlier prompts retained; 4 labs.
-46. [ ] Continue through the [remaining 0 rounds](research/COVERAGE-MATRIX.md) individually, prioritizing core delivery and cloud topics. Track remaining coverage and lab validation.
+46. [ ] Exercise the documented labs in authorized disposable environments and obtain independent engineer review; track gaps in the [coverage matrix](research/COVERAGE-MATRIX.md).
 
 For each subject retain IDs, audit overlap, verify technical citations, exercise safe examples and publish a reviewed revision before advancing.
 

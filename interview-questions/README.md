@@ -6,96 +6,112 @@
 
 Start with a topic guide. Each topic moves through Basic, Intermediate and Advanced questions where available. Answers are visible; case questions and tricky output puzzles remain in a separate practice file.
 
-**Linux · 140** · [Read concepts](linux-concepts.md) · [Practice scenarios and tricky](linux-scenarios-and-tricky.md) · [Debug](../cheatsheets/linux.md)
+### Foundations
 
-**Bash · 145** · [Read concepts](bash-concepts.md) · [Practice scenarios and tricky](bash-scenarios-and-tricky.md) · [Debug](../cheatsheets/bash.md)
+**DevOps and SDLC · 52** · [Concepts](devops-fundamentals.md#topic-guide) · [Practice](devops-fundamentals-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/devops-fundamentals.md)
 
-**Networking · 165** · [Read concepts](networking-concepts.md) · [Practice scenarios and tricky](networking-scenarios-and-tricky.md) · [Debug](../cheatsheets/networking.md)
+**Linux · 140** · [Concepts](linux-concepts.md#topic-guide) · [Practice](linux-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/linux.md)
 
-**Git and GitHub · 114** · [Read concepts](git-concepts.md) · [Practice scenarios and tricky](git-scenarios-and-tricky.md) · [Debug](../cheatsheets/git.md)
+**Bash · 145** · [Concepts](bash-concepts.md#topic-guide) · [Practice](bash-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/bash.md)
 
-**DevOps and SDLC · 52** · [Read concepts](devops-fundamentals.md) · [Practice scenarios and tricky](devops-fundamentals-scenarios-and-tricky.md) · [Debug](../cheatsheets/devops-fundamentals.md)
+**Networking · 165** · [Concepts](networking-concepts.md#topic-guide) · [Practice](networking-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/networking.md)
 
-**Builds and artifacts · 39** · [Read concepts](build-tools.md) · [Practice scenarios and tricky](build-tools-scenarios-and-tricky.md) · [Debug](../cheatsheets/build-tools.md)
+**Git and GitHub · 114** · [Concepts](git-concepts.md#topic-guide) · [Practice](git-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/git.md)
 
-**YAML and JSON · 32** · [Read concepts](build-tools-configuration.md) · [Practice scenarios and tricky](build-tools-configuration-scenarios-and-tricky.md) · [Debug](../cheatsheets/build-tools-configuration.md)
+**Builds and artifacts · 39** · [Concepts](build-tools.md#topic-guide) · [Practice](build-tools-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/build-tools.md)
 
-**CI/CD · 49** · [Read concepts](cicd.md) · [Practice scenarios and tricky](cicd-scenarios-and-tricky.md) · [Debug](../cheatsheets/cicd.md)
+**YAML and JSON · 32** · [Concepts](build-tools-configuration.md#topic-guide) · [Practice](build-tools-configuration-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/build-tools-configuration.md)
 
-**Jenkins · 93** · [Read concepts](jenkins.md) · [Practice scenarios and tricky](jenkins-scenarios-and-tricky.md) · [Debug](../cheatsheets/jenkins.md)
+### CI/CD
 
-**GitHub Actions · 42** · [Read concepts](github-actions.md) · [Practice scenarios and tricky](github-actions-scenarios-and-tricky.md) · [Debug](../cheatsheets/github-actions.md)
+**CI/CD · 49** · [Concepts](cicd.md#topic-guide) · [Practice](cicd-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/cicd.md)
 
-**Docker · 92** · [Read concepts](docker.md) · [Practice scenarios and tricky](docker-scenarios-and-tricky.md) · [Debug](../cheatsheets/docker.md)
+**Jenkins · 93** · [Concepts](jenkins.md#topic-guide) · [Practice](jenkins-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/jenkins.md)
 
-**Kubernetes · 101** · [Read concepts](kubernetes.md) · [Practice scenarios and tricky](kubernetes-scenarios-and-tricky.md) · [Debug](../cheatsheets/kubernetes.md)
+**GitHub Actions · 42** · [Concepts](github-actions.md#topic-guide) · [Practice](github-actions-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/github-actions.md)
 
-**AWS IAM · 84** · [Read concepts](aws-iam.md) · [Practice scenarios and tricky](aws-iam-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-iam.md)
+### Containers
 
-**AWS VPC · 66** · [Read concepts](aws-vpc.md) · [Practice scenarios and tricky](aws-vpc-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-vpc.md)
+**Docker · 92** · [Concepts](docker.md#topic-guide) · [Practice](docker-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/docker.md)
 
-**AWS EC2, EBS and AMIs · 83** · [Read concepts](aws-ec2.md) · [Practice scenarios and tricky](aws-ec2-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-ec2.md)
+**Container internals · 37** · [Concepts](docker-internals.md#topic-guide) · [Practice](docker-internals-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/docker-internals.md)
 
-**AWS foundations · 61** · [Read concepts](aws-foundations.md) · [Practice scenarios and tricky](aws-foundations-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-foundations.md)
+**Kubernetes · 101** · [Concepts](kubernetes.md#topic-guide) · [Practice](kubernetes-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/kubernetes.md)
 
-**AWS S3 · 70** · [Read concepts](aws-s3.md) · [Practice scenarios and tricky](aws-s3-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-s3.md)
+**Helm · 65** · [Concepts](helm.md#topic-guide) · [Practice](helm-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/helm.md)
 
-**AWS load balancing and Auto Scaling · 61** · [Read concepts](aws-load-balancing.md) · [Practice scenarios and tricky](aws-load-balancing-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-load-balancing.md)
+### AWS
 
-**Terraform · 74** · [Read concepts](terraform.md) · [Practice scenarios and tricky](terraform-scenarios-and-tricky.md) · [Debug](../cheatsheets/terraform.md)
+**AWS foundations · 61** · [Concepts](aws-foundations.md#topic-guide) · [Practice](aws-foundations-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-foundations.md)
 
-**AWS Route 53 and CloudFront · 69** · [Read concepts](aws-dns-cdn.md) · [Practice scenarios and tricky](aws-dns-cdn-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-dns-cdn.md)
+**AWS IAM · 84** · [Concepts](aws-iam.md#topic-guide) · [Practice](aws-iam-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-iam.md)
 
-**Container internals · 37** · [Read concepts](docker-internals.md) · [Practice scenarios and tricky](docker-internals-scenarios-and-tricky.md) · [Debug](../cheatsheets/docker-internals.md)
+**AWS VPC · 66** · [Concepts](aws-vpc.md#topic-guide) · [Practice](aws-vpc-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-vpc.md)
 
-**Helm · 65** · [Read concepts](helm.md) · [Practice scenarios and tricky](helm-scenarios-and-tricky.md) · [Debug](../cheatsheets/helm.md)
+**AWS EC2, EBS and AMIs · 83** · [Concepts](aws-ec2.md#topic-guide) · [Practice](aws-ec2-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-ec2.md)
 
-**AWS ECR, ECS and EKS · 67** · [Read concepts](aws-containers.md) · [Practice scenarios and tricky](aws-containers-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-containers.md)
+**AWS S3 · 70** · [Concepts](aws-s3.md#topic-guide) · [Practice](aws-s3-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-s3.md)
 
-**AWS RDS and Aurora · 69** · [Read concepts](aws-rds.md) · [Practice scenarios and tricky](aws-rds-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-rds.md)
+**AWS load balancing and Auto Scaling · 61** · [Concepts](aws-load-balancing.md#topic-guide) · [Practice](aws-load-balancing-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-load-balancing.md)
 
-**Ansible · 43** · [Read concepts](ansible.md) · [Practice scenarios and tricky](ansible-scenarios-and-tricky.md) · [Debug](../cheatsheets/ansible.md)
+**AWS Route 53 and CloudFront · 69** · [Concepts](aws-dns-cdn.md#topic-guide) · [Practice](aws-dns-cdn-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-dns-cdn.md)
 
-**GitOps and Argo CD · 39** · [Read concepts](gitops.md) · [Practice scenarios and tricky](gitops-scenarios-and-tricky.md) · [Debug](../cheatsheets/gitops.md)
+**AWS RDS and Aurora · 69** · [Concepts](aws-rds.md#topic-guide) · [Practice](aws-rds-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-rds.md)
 
-**Prometheus · 41** · [Read concepts](prometheus.md) · [Practice scenarios and tricky](prometheus-scenarios-and-tricky.md) · [Debug](../cheatsheets/prometheus.md)
+**AWS ECR, ECS and EKS · 67** · [Concepts](aws-containers.md#topic-guide) · [Practice](aws-containers-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-containers.md)
 
-**AWS CloudWatch and CloudTrail · 66** · [Read concepts](aws-observability.md) · [Practice scenarios and tricky](aws-observability-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-observability.md)
+**AWS CloudWatch and CloudTrail · 66** · [Concepts](aws-observability.md#topic-guide) · [Practice](aws-observability-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-observability.md)
 
-**Grafana · 31** · [Read concepts](grafana.md) · [Practice scenarios and tricky](grafana-scenarios-and-tricky.md) · [Debug](../cheatsheets/grafana.md)
+**AWS delivery services · 65** · [Concepts](aws-delivery.md#topic-guide) · [Practice](aws-delivery-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/aws-delivery.md)
 
-**AWS delivery services · 65** · [Read concepts](aws-delivery.md) · [Practice scenarios and tricky](aws-delivery-scenarios-and-tricky.md) · [Debug](../cheatsheets/aws-delivery.md)
+### Infrastructure automation
 
-**Log aggregation · 37** · [Read concepts](logging.md) · [Practice scenarios and tricky](logging-scenarios-and-tricky.md) · [Debug](../cheatsheets/logging.md)
+**Terraform · 74** · [Concepts](terraform.md#topic-guide) · [Practice](terraform-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/terraform.md)
 
-**SRE · 56** · [Read concepts](sre.md) · [Practice scenarios and tricky](sre-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre.md)
+**Ansible · 43** · [Concepts](ansible.md#topic-guide) · [Practice](ansible-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/ansible.md)
 
-**DevSecOps · 45** · [Read concepts](devsecops.md) · [Practice scenarios and tricky](devsecops-scenarios-and-tricky.md) · [Debug](../cheatsheets/devsecops.md)
+**GitOps and Argo CD · 39** · [Concepts](gitops.md#topic-guide) · [Practice](gitops-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/gitops.md)
 
-**OpenTelemetry · 57** · [Read concepts](observability.md) · [Practice scenarios and tricky](observability-scenarios-and-tricky.md) · [Debug](../cheatsheets/observability.md)
+### Observability
 
-**Secrets and certificates · 45** · [Read concepts](devsecops-secrets.md) · [Practice scenarios and tricky](devsecops-secrets-scenarios-and-tricky.md) · [Debug](../cheatsheets/devsecops-secrets.md)
+**Prometheus · 41** · [Concepts](prometheus.md#topic-guide) · [Practice](prometheus-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/prometheus.md)
 
-**Incident management and RCA · 55** · [Read concepts](sre-incidents.md) · [Practice scenarios and tricky](sre-incidents-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre-incidents.md)
+**Grafana · 31** · [Concepts](grafana.md#topic-guide) · [Practice](grafana-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/grafana.md)
 
-**Availability and scalability · 44** · [Read concepts](sre-availability.md) · [Practice scenarios and tricky](sre-availability-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre-availability.md)
+**Log aggregation · 37** · [Concepts](logging.md#topic-guide) · [Practice](logging-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/logging.md)
 
-**Backups and disaster recovery · 42** · [Read concepts](sre-recovery.md) · [Practice scenarios and tricky](sre-recovery-scenarios-and-tricky.md) · [Debug](../cheatsheets/sre-recovery.md)
+**OpenTelemetry · 57** · [Concepts](observability.md#topic-guide) · [Practice](observability-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/observability.md)
 
-**Databases · 50** · [Read concepts](databases.md) · [Practice scenarios and tricky](databases-scenarios-and-tricky.md) · [Debug](../cheatsheets/databases.md)
+### Reliability and security
 
-**FinOps and cloud cost · 43** · [Read concepts](cloud-cost.md) · [Practice scenarios and tricky](cloud-cost-scenarios-and-tricky.md) · [Debug](../cheatsheets/cloud-cost.md)
+**SRE · 56** · [Concepts](sre.md#topic-guide) · [Practice](sre-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/sre.md)
 
-**Python for DevOps · 62** · [Read concepts](python.md) · [Practice scenarios and tricky](python-scenarios-and-tricky.md) · [Debug](../cheatsheets/python.md)
+**Incident management and RCA · 55** · [Concepts](sre-incidents.md#topic-guide) · [Practice](sre-incidents-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/sre-incidents.md)
 
-**Nginx and reverse proxies · 32** · [Read concepts](nginx.md) · [Practice scenarios and tricky](nginx-scenarios-and-tricky.md) · [Debug](../cheatsheets/nginx.md)
+**Backups and disaster recovery · 42** · [Concepts](sre-recovery.md#topic-guide) · [Practice](sre-recovery-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/sre-recovery.md)
 
-**System design · 43** · [Read concepts](system-design.md) · [Practice scenarios and tricky](system-design-scenarios-and-tricky.md) · [Debug](../cheatsheets/system-design.md)
+**Availability and scalability · 44** · [Concepts](sre-availability.md#topic-guide) · [Practice](sre-availability-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/sre-availability.md)
 
-**Deployment strategies · 46** · [Read concepts](system-design-deployments.md) · [Practice scenarios and tricky](system-design-deployments-scenarios-and-tricky.md) · [Debug](../cheatsheets/system-design-deployments.md)
+**DevSecOps · 45** · [Concepts](devsecops.md#topic-guide) · [Practice](devsecops-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/devsecops.md)
 
-**Platform engineering · 40** · [Read concepts](platform-engineering.md) · [Practice scenarios and tricky](platform-engineering-scenarios-and-tricky.md) · [Debug](../cheatsheets/platform-engineering.md)
+**Secrets and certificates · 45** · [Concepts](devsecops-secrets.md#topic-guide) · [Practice](devsecops-secrets-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/devsecops-secrets.md)
+
+### Supporting DevOps operations
+
+**Database operations · 50** · [Concepts](databases.md#topic-guide) · [Practice](databases-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/databases.md)
+
+**Nginx and reverse proxies · 32** · [Concepts](nginx.md#topic-guide) · [Practice](nginx-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/nginx.md)
+
+**FinOps and cloud cost · 43** · [Concepts](cloud-cost.md#topic-guide) · [Practice](cloud-cost-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/cloud-cost.md)
+
+**Python for DevOps automation · 62** · [Concepts](python.md#topic-guide) · [Practice](python-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/python.md)
+
+**Operational system architecture · 43** · [Concepts](system-design.md#topic-guide) · [Practice](system-design-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/system-design.md)
+
+**Deployment strategies and recovery · 46** · [Concepts](system-design-deployments.md#topic-guide) · [Practice](system-design-deployments-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/system-design-deployments.md)
+
+**DevOps platform engineering · 40** · [Concepts](platform-engineering.md#topic-guide) · [Practice](platform-engineering-scenarios-and-tricky.md#topic-guide) · [Debug](../cheatsheets/platform-engineering.md)
 
 ## Focused rounds
 
-These shorter rounds are queued for expansion. Each currently has five prompts and a debugging check.
+All 45 former rounds are expanded; no focused rounds remain. See [coverage](../research/COVERAGE-MATRIX.md).

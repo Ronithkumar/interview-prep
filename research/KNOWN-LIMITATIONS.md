@@ -2,7 +2,7 @@
 
 [Home](../README.md)
 
-- Four subjects have expanded chapters. Forty-one have focused interview rounds. Their follow-ups are intentionally short and their labs and scenario coverage vary. This repository cannot guarantee every interview question.
+- All 45 planned DevOps subjects have expanded chapters. The depth of source review and lab execution varies by subject; local fixture checks are not real service validation. This repository cannot guarantee every interview question.
 - The candidate accounts are self-reported. Two Reddit links had search excerpts only. AmbitionBox was blocked. Public reports do not establish how often a question is asked or whether an employer still uses it.
 - This was an author review with automated checks. No independent engineer has approved the material. Version-specific examples require review in the target environment.
 - Runtime validation used local fixtures. It did not cover a systemd boot, resource exhaustion, real secret rotation, AWS, Docker, Jenkins, Kubernetes, Terraform or a real production rollback. The lab did not expose PSI I/O data and denied route netlink access. Some diagnostic packages were absent.
