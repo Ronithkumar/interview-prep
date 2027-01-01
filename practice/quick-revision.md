@@ -2,16 +2,17 @@
 
 [Home](../README.md) · [Mock interviews](mock-interviews.md)
 
-Start with the expanded P0 sets. For the focused rounds, answer the opening question and the incident in the linked page. Mark a question as ready only if you can handle a changed assumption.
+Start with the curated P0 revision links. For the other expanded chapters, use the legacy opening question as a short warm-up, then open the chapter’s Quick revision and scenario page for more depth. These links are a shortlist, not every P0 prompt. Mark a question as ready only if you can handle a changed assumption.
 
 ## Core
 
 - [Linux · 46 P0 prompts](../interview-questions/linux-concepts.md#quick-revision)
 - [Bash · 52 P0 prompts](../interview-questions/bash-concepts.md#quick-revision)
 - [Networking · 62 P0 prompts](../interview-questions/networking-concepts.md#quick-revision)
-- [Git and GitHub · 14 P0 prompts](../interview-questions/git-concepts.md#quick-revision)
+- [Git and GitHub · 14 cue cards + 12 extra](../interview-questions/git-concepts.md#quick-revision)
 
-## Focused rounds
+<a name="focused-rounds"></a>
+## More expanded topics
 
 - [DevOps and SDLC](../interview-questions/devops-fundamentals.md#basic) — What does DevOps change in a team?
 - [Builds and artifacts](../interview-questions/build-tools.md#basic) — Why does a pipeline use Maven verify?
@@ -51,6 +52,6 @@ Start with the expanded P0 sets. For the focused rounds, answer the opening ques
 - [Nginx and reverse proxies](../interview-questions/nginx.md#basic) — Why place Nginx in front of an application?
 - [FinOps](../interview-questions/cloud-cost.md#basic) — How would you investigate an unexpected AWS bill increase?
 - [Python automation](../interview-questions/python.md#basic) — When would you move a Bash automation task to Python?
-- [System design](../interview-questions/system-design.md#basic) — How would you design a reliable order-processing system?
+- [Operational architecture](../interview-questions/system-design.md#basic) — How would you design a reliable order-processing system?
 - [Deployment strategies](../interview-questions/system-design-deployments.md#basic) — How do you choose rolling, blue-green or canary delivery?
 - [Platform engineering](../interview-questions/platform-engineering.md#basic) — What is platform engineering solving?

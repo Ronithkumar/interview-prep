@@ -1029,17 +1029,17 @@ Improve the health contract and keep independent functional verification.
 
 ## Labs
 
-These are intentionally synthetic and spoiler-aware. The runnable Python fixture is `scripts/kubernetes-fixtures.py` and requires Python 3 and PyYAML. Run it from the repository root:
+These are intentionally synthetic and spoiler-aware. The runnable Python fixture is `scripts/kubernetes-fixtures.py` and requires Python 3 and PyYAML (install into an isolated Python virtual environment before running if not already available). Run it from the repository root:
 
 ```bash
 python3 scripts/kubernetes-fixtures.py
 ```
 
-It never contacts a cluster. Use a disposable authorized local Kubernetes cluster separately for practical verification; do not apply example resources to production.
+The final line is `pass: 11 assertions across 3 offline fixtures`. It never contacts a cluster. Use a disposable authorized local Kubernetes cluster separately for practical verification; do not apply example resources to production.
 
 ### Lab 1 · Follow the Service path
 
-Predict which Pods match a Service selector, which are ready, and what the named targetPort resolves to. Run the fixture only after stating the answer. It models simple label matching and readiness, not EndpointSlice implementation behavior.
+Predict which Pods match a Service selector, which are ready, and what the named targetPort resolves to. Run the fixture only after stating the answer. It models simple label matching and readiness, not full EndpointSlice implementation behavior. For example, publishNotReadyAddresses can override readiness publication and a terminating endpoint may still be serving; see [EndpointSlices](https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/).
 
 **Expected result**
 
@@ -1063,5 +1063,9 @@ Given Pending, CrashLoopBackOff, Running but unready, and Running and Ready obse
 
 Inspect scheduling/setup events; inspect previous logs and last termination; inspect readiness and serving endpoints; verify real request path. The synthetic fixture asserts these classifications only, not diagnosis correctness under real cluster conditions.
 
+
+### Lab 4 · Service reachability in a disposable local cluster (not executed)
+
+Use a dedicated minikube profile and namespace, a trusted small sample HTTP image, a Deployment and ClusterIP Service. Observe Pods, EndpointSlices and a permitted local client response; deliberately change only your Service selector, predict the failure and restore it. Acceptance: matching ready endpoints and a successful client request return after restoration. Clean up only your own lab namespace/profile. No external load balancer or real cloud resource is needed. Follow [official Service learning material](https://kubernetes.io/docs/tutorials/kubernetes-basics/expose/expose-intro/) and the [lab safety guide](../learning/LAB-SAFETY.md).
 
 [Home](../README.md) · [Concepts](kubernetes.md) · [Scenarios and tricky](kubernetes-scenarios-and-tricky.md) · [Debug](../cheatsheets/kubernetes.md)

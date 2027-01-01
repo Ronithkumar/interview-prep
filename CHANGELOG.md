@@ -2,6 +2,13 @@
 
 [Home](README.md)
 
+## 2026-12-31 · Student usability and technical freshness audit
+
+- New [start-here guide](learning/START-HERE.md), [lab safety](learning/LAB-SAFETY.md), [practical project and lab index](learning/PRACTICE.md), [glossary](learning/GLOSSARY.md) and [learning resources](learning/RESOURCES.md).
+- Natural descriptive home title, quick links, original learning roadmap and five core-topic diagrams with text explanations.
+- Updated TLS 1.3 citation to RFC 9846, clarified Ingress lifecycle, endpoint readiness caveats, Docker prerequisites and cleanup, and added two optional local Kubernetes/Terraform exercises.
+- All 2,852 interview prompts unchanged; read-only documentation and offline fixture checks passed. Live tool exercises and GitHub-side Mermaid rendering not exercised.
+
 ## 2026-12-31 · DevOps-only scope and mobile navigation
 
 - Grouped all 45 chapters by learning path and shortened the root navigation while preserving direct links and previous chapter anchors.

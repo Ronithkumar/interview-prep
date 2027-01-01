@@ -1,6 +1,18 @@
-# DevOps interview prep and troubleshooting
+# DevOps Interview Questions & Answers | AWS, Linux, Kubernetes and CI/CD
 
-[STAR answers](practice/star.md) · [Rapid revision](practice/quick-revision.md) · [Incident finder](cheatsheets/INCIDENTS.md) · [Mock interviews](practice/mock-interviews.md) · [SadServers](practice/sadservers.md)
+**Learn the concepts. Explain your reasoning. Troubleshoot safely.**
+
+A DevOps interview preparation and troubleshooting handbook for students and engineers. Study Linux, Bash, networking, Git, AWS, Docker, Kubernetes, Jenkins, Terraform, CI/CD, Ansible, SRE and monitoring through topic-wise explanations, scenario-based questions, original practical labs and operational cheat sheets.
+
+45 DevOps subjects · 2,852 primary questions · 633 incident scenarios · AWS-focused cloud coverage
+
+| Learn | Practise | Troubleshoot |
+| --- | --- | --- |
+| [Start here](learning/START-HERE.md) | [Mock interviews](practice/mock-interviews.md) | [Incident finder](cheatsheets/INCIDENTS.md) |
+| [Study order](ROADMAP.md) | [Labs & project](learning/PRACTICE.md) | [Operational guides](cheatsheets/README.md) |
+| [Glossary](learning/GLOSSARY.md) | [Rapid revision](practice/quick-revision.md) | [Lab safety](learning/LAB-SAFETY.md) |
+
+[STAR answers](practice/star.md) · [SadServers practice](practice/sadservers.md) · [Official learning resources](learning/RESOURCES.md)
 
 **Preparing for an interview?** Read [How to answer](SPEAKING.md), then pick a subject. Say the answer before looking at the visible explanation. Each expanded chapter follows a topic-first reading sequence, with Basic, Intermediate and Advanced questions inside related topics. For a scenario, name the impact, explain what would change your mind and describe how you would verify recovery.
 
@@ -10,7 +22,18 @@
 
 [Question index](interview-questions/README.md) · [All debugging guides](cheatsheets/README.md) · [Practice](practice/quick-revision.md) · [Coverage and gaps](research/COVERAGE-MATRIX.md)
 
-**45 DevOps subjects · 2,852 primary questions · 633 incident scenarios.**
+### Learning roadmap
+
+```mermaid
+flowchart TD
+  A["Foundations: Linux, networking, Git"] --> B["Delivery: CI/CD and artifacts"]
+  B --> C["Containers: Docker and Kubernetes"]
+  C --> D["AWS and infrastructure automation"]
+  D --> E["Monitoring, reliability and security"]
+  E --> F["Practice, incidents and recovery"]
+```
+
+**Text path:** Foundations → delivery → containers → AWS and infrastructure automation → operations → practice. New students can follow this sequence; experienced engineers can skip to a weak topic.
 
 ## Start here
 
@@ -314,8 +337,8 @@
 
 ## How to read the labels
 
-P0 covers essentials, P1 practical depth and P2 specialised trade-offs. Priorities are editorial judgments. Reported themes and adapted questions link to candidate accounts. All scenarios are original practice cases. The answers are examples of reasoning, never a claim about the reader’s employment.
+P0 covers essentials, P1 practical depth and P2 specialised trade-offs. Priorities are editorial judgments, independent of question difficulty; Quick revision is a curated starting shortlist, not an exhaustive list of all P0 questions. Reported themes and adapted questions link to candidate accounts. All scenarios are original practice cases. The answers are examples of reasoning, never a claim about the reader’s employment.
 
 ## Handbook maintenance
 
-[Study order](ROADMAP.md) · [Coverage](research/COVERAGE-MATRIX.md) · [Progress](PROGRESS.md) · [Interview evidence](research/INTERVIEW-EXPERIENCES.md) · [Sources](research/SOURCES.md) · [Research log](research/RESEARCH-LOG.md) · [Technical audit](research/TECHNICAL-AUDIT.md) · [Limits](research/KNOWN-LIMITATIONS.md) · [Contributing](CONTRIBUTING.md) · [Master prompt](MASTER_PROMPT.md) · [Changes](CHANGELOG.md)
+[Study order](ROADMAP.md) · [Coverage](research/COVERAGE-MATRIX.md) · [Progress](PROGRESS.md) · [Interview evidence](research/INTERVIEW-EXPERIENCES.md) · [Sources](research/SOURCES.md) · [Research log](research/RESEARCH-LOG.md) · [Technical audit](research/TECHNICAL-AUDIT.md) · [Student-readiness audit](research/STUDENT-READINESS-AUDIT.md) · [Limits](research/KNOWN-LIMITATIONS.md) · [Contributing](CONTRIBUTING.md) · [Master prompt](MASTER_PROMPT.md) · [Changes](CHANGELOG.md)

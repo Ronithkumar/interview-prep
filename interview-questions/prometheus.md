@@ -6,6 +6,18 @@
 
 Start with how Prometheus collects and identifies metrics, then practice interpreting PromQL counters, histograms and labels. Finish with alert rules, Alertmanager and evidence-first incident diagnosis.
 
+## Follow an observability signal
+
+```mermaid
+flowchart TD
+  A["Application metrics"] --> B["Prometheus scrape"]
+  B --> C["Time series and queries"]
+  C --> D["Alert rule evaluation"]
+  D --> E["Alertmanager routing"]
+```
+
+In a common pull-based setup, Prometheus scrapes targets and evaluates rules. Alertmanager groups/routes notifications. Dashboards query metrics independently.
+
 ## Topic guide
 
 [Quick revision](#quick-revision) · [References](#references)

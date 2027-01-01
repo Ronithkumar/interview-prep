@@ -33,7 +33,7 @@ I’d compare equivalent periods and break the change down by account, service, 
 
 Existing Cost Explorer reports using consistent cost basis and complete comparable windows.
 
-*References:* P0 · Documentation-based · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [manage ad](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html) · [cost alloc tags](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html)
+*References:* P0 · Documentation-based · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [AWS Cost Anomaly Detection](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html) · [cost alloc tags](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html)
 
 <a name="fc102"></a>
 ### 2. What is FinOps?
@@ -85,7 +85,7 @@ Cost Explorer visualizes and analyzes AWS spend and usage. I’d filter and grou
 
 No; combine with tags, resource evidence and owner confirmation.
 
-*References:* P0 · Documentation-based · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
+*References:* P0 · Documentation-based · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
 
 <a name="fc106"></a>
 ### 6. What is an AWS Budget?
@@ -98,7 +98,7 @@ AWS Budgets monitors selected cost or usage against a configured target and can 
 
 Not by default; actions require separate configuration and scope.
 
-*References:* P0 · Documentation-based · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+*References:* P0 · Documentation-based · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
 
 <a name="fc107"></a>
 ### 7. What is AWS Cost Anomaly Detection?
@@ -111,7 +111,7 @@ It detects unusual spend patterns relative to learned historical behavior and ca
 
 No. Legitimate business demand or planned releases can create anomalies.
 
-*References:* P0 · Documentation-based · [manage ad](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
+*References:* P0 · Documentation-based · [AWS Cost Anomaly Detection](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
 
 <a name="fc112"></a>
 ### 8. What is unit economics in cloud operations?
@@ -152,7 +152,7 @@ I’d start with historical usage and effective rates, adjust for planned launch
 
 It may not represent complete usage or late-arriving billing data.
 
-*References:* P1 · Documentation-based · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [framework](https://www.finops.org/framework/)
+*References:* P1 · Documentation-based · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [framework](https://www.finops.org/framework/)
 
 **Advanced**
 
@@ -185,7 +185,7 @@ Rightsizing means choosing resource capacity that matches actual workload needs 
 
 It recommends candidates; engineering must validate workload constraints.
 
-*References:* P0 · Original on a reported topic · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [E106](../research/INTERVIEW-EXPERIENCES.md#e106)
+*References:* P0 · Original on a reported topic · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [E106](../research/INTERVIEW-EXPERIENCES.md#e106)
 
 <a name="fc109"></a>
 ### 13. What are On-Demand, Reserved Instances, Savings Plans and Spot?
@@ -198,7 +198,7 @@ On-Demand provides flexible usage without the same long-term commitment. Reserve
 
 Spot can be suitable when retry/checkpoint behavior is designed.
 
-*References:* P0 · Documentation-based · [ec2 reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html) · [what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [using spot instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html)
+*References:* P0 · Documentation-based · [ec2 reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html) · [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [using spot instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html)
 
 <a name="fc110"></a>
 ### 14. What is S3 lifecycle cost optimization?
@@ -211,7 +211,7 @@ Lifecycle rules can transition eligible objects to different storage classes or 
 
 Yes. Confirm retention, versioning behavior and approval before applying.
 
-*References:* P0 · Original on a reported topic · [object lifecycle mgmt](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [E106](../research/INTERVIEW-EXPERIENCES.md#e106)
+*References:* P0 · Original on a reported topic · [S3 object lifecycle management](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [E106](../research/INTERVIEW-EXPERIENCES.md#e106)
 
 <a name="fc111"></a>
 ### 15. What causes NAT gateway charges?
@@ -224,7 +224,7 @@ An AWS NAT gateway can incur hourly charges and data processing charges based on
 
 Yes. Availability hours are charged.
 
-*References:* P0 · Documentation-based · [nat gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html)
+*References:* P0 · Documentation-based · [NAT gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html)
 
 **Intermediate**
 
@@ -240,7 +240,7 @@ I’d look for confirmed waste with a reversible action and a measurable saving.
 
 No; verify ownership, dependencies, retention and approved actions.
 
-*References:* P1 · Documentation-based · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+*References:* P1 · Documentation-based · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 
 <a name="fc204"></a>
 ### 17. What is the difference between Savings Plans and Reserved Instances?
@@ -253,7 +253,7 @@ Savings Plans are a financial commitment measured per hour for a term, with cove
 
 No; billing commitment and capacity reservation are separate.
 
-*References:* P1 · Documentation-based · [what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [ec2 reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html)
+*References:* P1 · Documentation-based · [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [ec2 reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html)
 
 <a name="fc205"></a>
 ### 18. What are commitment coverage and utilization?
@@ -266,7 +266,7 @@ Coverage describes the proportion of eligible usage receiving commitment benefit
 
 Yes, if commitments exceed matching demand.
 
-*References:* P1 · Documentation-based · [what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [ec2 reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html)
+*References:* P1 · Documentation-based · [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [ec2 reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html)
 
 <a name="fc206"></a>
 ### 19. How do you decide when Spot Instances are appropriate?
@@ -292,7 +292,7 @@ I’d allocate capacity and usage by namespace or workload using consistent metr
 
 No. Allocated capacity and shared infrastructure still incur cost.
 
-*References:* P1 · Documentation-based · [docs](https://opencost.io/docs/) · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+*References:* P1 · Documentation-based · [docs](https://opencost.io/docs/) · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 
 <a name="fc208"></a>
 ### 21. How do you identify and safely handle idle resources?
@@ -305,7 +305,7 @@ I’d use existing utilization and inventory data to identify candidates such as
 
 No. Storage, addresses and other resources can still incur charges.
 
-*References:* P1 · Documentation-based · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/)
+*References:* P1 · Documentation-based · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/)
 
 <a name="fc209"></a>
 ### 22. How do you reduce cross-zone and internet transfer cost?
@@ -318,7 +318,7 @@ I’d identify traffic direction, region, zone and service-specific usage type b
 
 Do not generalize; check service and traffic-specific pricing.
 
-*References:* P1 · Documentation-based · [nat gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html) · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
+*References:* P1 · Documentation-based · [NAT gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html) · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
 
 <a name="fc210"></a>
 ### 23. How do you assess a storage class transition?
@@ -331,7 +331,7 @@ I’d compare storage cost with transition, retrieval and any minimum duration o
 
 Yes, frequent retrieval or transition overhead can outweigh storage savings.
 
-*References:* P1 · Documentation-based · [object lifecycle mgmt](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+*References:* P1 · Documentation-based · [S3 object lifecycle management](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 
 <a name="fc211"></a>
 ### 24. What is the difference between usage reduction and rate optimization?
@@ -344,7 +344,7 @@ Usage reduction removes unnecessary consumption or improves efficiency, like rig
 
 Yes; compare consistent amortized or other appropriate cost basis.
 
-*References:* P1 · Documentation-based · [framework](https://www.finops.org/framework/) · [what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html)
+*References:* P1 · Documentation-based · [framework](https://www.finops.org/framework/) · [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html)
 
 <a name="topic-3"></a>
 ## 3. Guardrails, measurement and reliability
@@ -363,7 +363,7 @@ I’d model peak demand, redundancy, storage retention and recovery objectives b
 
 That is not a successful efficiency improvement.
 
-*References:* P1 · Documentation-based · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/) · [dora metrics](https://dora.dev/guides/dora-metrics/)
+*References:* P1 · Documentation-based · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/) · [dora metrics](https://dora.dev/guides/dora-metrics/)
 
 <a name="fc302"></a>
 ### 26. How do you establish cloud cost guardrails?
@@ -376,7 +376,7 @@ I’d define ownership, budgets, anomaly alerts, required tags and approved reso
 
 No. Delayed billing and service scope require complementary governance.
 
-*References:* P1 · Documentation-based · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [manage ad](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html) · [cost alloc tags](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html)
+*References:* P1 · Documentation-based · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [AWS Cost Anomaly Detection](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html) · [cost alloc tags](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html)
 
 <a name="fc303"></a>
 ### 27. How do you report savings from an optimization?
@@ -389,7 +389,7 @@ I’d record a baseline with consistent billing basis, workload volume and servi
 
 Documented assumptions and reconciliation with subsequent actual usage and spend.
 
-*References:* P1 · Documentation-based · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/) · [framework](https://www.finops.org/framework/) · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
+*References:* P1 · Documentation-based · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/) · [framework](https://www.finops.org/framework/) · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
 
 ## Quick revision
 
@@ -401,18 +401,18 @@ Documented assumptions and reconciliation with subsequent actual usage and spend
 
 Official technical references reviewed in this chapter.
 
-- [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
+- [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
 - [dora metrics](https://dora.dev/guides/dora-metrics/)
 - [framework](https://www.finops.org/framework/)
-- [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
-- [manage ad](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
+- [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+- [AWS Cost Anomaly Detection](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
 - [cost alloc tags](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html)
-- [what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html)
+- [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html)
 - [ec2 reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html)
 - [using spot instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html)
-- [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html)
-- [object lifecycle mgmt](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html)
-- [nat gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html)
+- [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html)
+- [S3 object lifecycle management](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html)
+- [NAT gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html)
 - [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 - [docs](https://opencost.io/docs/)
 

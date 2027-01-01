@@ -728,7 +728,11 @@ Run from the repository root:
 python3 tools/check_terraform_plan_state.py
 ```
 
- The fixture illustrates review decisions for destructive changes and stable state-address migration. All identifiers are fictional. It does not execute Terraform or parse its real plan JSON; actual Terraform CLI and provider behavior require separately authorized tests.
+The fixture illustrates review decisions for destructive changes and stable state-address migration. All identifiers are fictional. It does not execute Terraform or parse its real plan JSON; actual Terraform CLI and provider behavior require separately authorized tests.
 Acceptance: all 12 synthetic assertions pass; explain why both replacement orderings count as destructive and why a source or destination mismatch stops a state move.
+
+### Local state and replacement (not executed)
+
+Use a new temporary directory and Terraform 1.4 or newer with the built-in [terraform_data resource](https://developer.hashicorp.com/terraform/language/resources/terraform-data), no remote backend, no cloud provider and no provisioners. Create one synthetic resource and inspect/approve a plan that touches only its local state; record the next no-change plan. Alter triggers_replace and predict a replacement, but do not apply that replacement. Reset the change and rename the resource with a [moved block](https://developer.hashicorp.com/terraform/language/modules/develop/refactoring). Acceptance: no-change, replacement and moved-address outcomes match your predictions; the renamed address does not require replacement for the unchanged resource. Clean up the isolated local resource and temporary directory only. Do not reuse existing state or credentials.
 
 [Home](../README.md) · [Concepts](terraform.md) · [Scenarios and tricky](terraform-scenarios-and-tricky.md) · [Debug](../cheatsheets/terraform.md)

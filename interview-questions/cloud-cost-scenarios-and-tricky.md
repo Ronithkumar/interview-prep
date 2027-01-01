@@ -45,7 +45,7 @@ Add usage anomaly alert and routing review.
 
 [Commands and interpretation](../cheatsheets/cloud-cost.md#case-fc401)
 
-*References:* P0 · Original scenario · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [nat gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html) · [manage ad](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
+*References:* P0 · Original scenario · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [NAT gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html) · [AWS Cost Anomaly Detection](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
 
 <a name="fc402"></a>
 ### 2. EC2 costs increase although traffic is unchanged. What do you investigate?
@@ -76,7 +76,7 @@ Inventory ownership and scaling/coverage review.
 
 [Commands and interpretation](../cheatsheets/cloud-cost.md#case-fc402)
 
-*References:* P0 · Original scenario · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html)
+*References:* P0 · Original scenario · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html)
 
 <a name="fc403"></a>
 ### 3. A team proposes deleting many idle EBS volumes immediately. What next?
@@ -107,7 +107,7 @@ Owner tagging, lifecycle reviews and documented deletion policy.
 
 [Commands and interpretation](../cheatsheets/cloud-cost.md#case-fc403)
 
-*References:* P0 · Original scenario · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/)
+*References:* P0 · Original scenario · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/)
 
 <a name="fc405"></a>
 ### 4. Kubernetes costs rise after a deployment but request volume is similar. What next?
@@ -138,7 +138,7 @@ Review resource requests and cluster cost labels during deployment.
 
 [Commands and interpretation](../cheatsheets/cloud-cost.md#case-fc405)
 
-*References:* P0 · Original scenario · [docs](https://opencost.io/docs/) · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+*References:* P0 · Original scenario · [docs](https://opencost.io/docs/) · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 
 <a name="fc407"></a>
 ### 5. S3 cost increases after introducing archive lifecycle rules. What do you check?
@@ -169,7 +169,7 @@ Model object count, class characteristics and restore tests before changes.
 
 [Commands and interpretation](../cheatsheets/cloud-cost.md#case-fc407)
 
-*References:* P0 · Original scenario · [object lifecycle mgmt](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
+*References:* P0 · Original scenario · [S3 object lifecycle management](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
 
 <a name="fc409"></a>
 ### 6. A development environment runs all weekend with no expected usage. What next?
@@ -200,7 +200,7 @@ Owner-approved scheduling and exceptions.
 
 [Commands and interpretation](../cheatsheets/cloud-cost.md#case-fc409)
 
-*References:* P0 · Original scenario · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/) · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+*References:* P0 · Original scenario · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/) · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
 
 **Tricky questions**
 
@@ -215,7 +215,7 @@ No. Billing data can arrive late or be revised. I’d avoid treating a partial d
 
 No; check completeness, seasonality and forecast assumptions.
 
-*References:* P1 · Documentation-based · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [manage ad](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
+*References:* P1 · Documentation-based · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [AWS Cost Anomaly Detection](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
 
 <a name="fc503"></a>
 ### 8. Will deleting an idle resource always reduce risk-free cost?
@@ -228,7 +228,7 @@ No. Apparently idle resources can contain recovery data, serve infrequent schedu
 
 No. Evaluate peak, standby and recovery requirements.
 
-*References:* P1 · Documentation-based · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/)
+*References:* P1 · Documentation-based · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/)
 
 <a name="fc505"></a>
 ### 9. Does cheaper storage mean cheaper total operations?
@@ -241,7 +241,7 @@ No. Storage class charges, retrieval, transitions, data access time and retentio
 
 No. Follow security, legal and recovery retention policy.
 
-*References:* P1 · Documentation-based · [object lifecycle mgmt](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+*References:* P1 · Documentation-based · [S3 object lifecycle management](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 
 <a name="fc506"></a>
 ### 10. Can you reduce NAT costs by using one gateway across all AZs?
@@ -254,7 +254,7 @@ It may reduce gateway-hour charges, but cross-AZ traffic and a shared failure de
 
 No. Include processing, transfer, availability and traffic patterns.
 
-*References:* P1 · Documentation-based · [nat gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html)
+*References:* P1 · Documentation-based · [NAT gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html)
 
 <a name="topic-2"></a>
 ## 2. Commitments, guardrails and service quality
@@ -290,7 +290,7 @@ Review baseline stability before future commitments.
 
 [Commands and interpretation](../cheatsheets/cloud-cost.md#case-fc404)
 
-*References:* P0 · Original scenario · [what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+*References:* P0 · Original scenario · [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
 
 <a name="fc406"></a>
 ### 12. A budget alert fires during a planned traffic campaign. What next?
@@ -321,7 +321,7 @@ Plan campaign budgets and expected seasonal alerts.
 
 [Commands and interpretation](../cheatsheets/cloud-cost.md#case-fc406)
 
-*References:* P0 · Original scenario · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [manage ad](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+*References:* P0 · Original scenario · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [AWS Cost Anomaly Detection](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 
 <a name="fc408"></a>
 ### 13. An engineer wants to use only Spot for a critical service. What do you recommend?
@@ -367,7 +367,7 @@ No. Notifications and configured actions are not a universal immediate cap on ch
 
 No. Model consequences and obtain approval for scoped actions.
 
-*References:* P1 · Documentation-based · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+*References:* P1 · Documentation-based · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
 
 <a name="fc504"></a>
 ### 15. Do reserved instances and Savings Plans remove the need for rightsizing?
@@ -380,7 +380,7 @@ No. A discount reduces the price of eligible usage, not the underlying waste. An
 
 No. Unused commitments may increase cost.
 
-*References:* P1 · Documentation-based · [ec2 reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html) · [what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html)
+*References:* P1 · Documentation-based · [ec2 reserved instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html) · [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html)
 
 <a name="fc507"></a>
 ### 16. Can a lower cost per request hide reliability problems?

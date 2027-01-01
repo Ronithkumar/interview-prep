@@ -9,6 +9,18 @@ Practise following one request from the affected client to its dependency. Draw 
 
 **P0** essentials · **P1** practical depth · **P2** specialist trade-offs. E links identify interview themes. RFCs, implementation manuals and vendor references support the technical details. Read the [safety guide](../cheatsheets/networking.md#probe-safety) before applying examples.
 
+## Follow the request
+
+```mermaid
+flowchart TD
+  A["Client resolves name"] --> B["DNS returns record"]
+  B --> C["Connect to destination"]
+  C --> D["TLS handshake, if HTTPS"]
+  D --> E["HTTP request and response"]
+```
+
+A typical HTTPS request uses DNS resolution, a transport connection and TLS before HTTP. Cached DNS, existing connections, proxies and HTTP/3 can change the details.
+
 ## Topic guide
 
 <a name="basic"></a><a name="intermediate"></a><a name="advanced"></a>
@@ -42,7 +54,7 @@ I use the layers to decide what to rule out next. I’d check the interface and 
 
 In a typical HTTPS over TCP stack it operates between HTTP and TCP. The OSI labels are a teaching aid.
 
-*P0 · References:* Original on a reported topic · [RFC 1122](https://datatracker.ietf.org/doc/html/rfc1122) · [RFC 1812](https://datatracker.ietf.org/doc/html/rfc1812) · [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [E30](../research/INTERVIEW-EXPERIENCES.md#e30)
+*P0 · References:* Original on a reported topic · [RFC 1122](https://datatracker.ietf.org/doc/html/rfc1122) · [RFC 1812](https://datatracker.ietf.org/doc/html/rfc1812) · [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110) · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [E30](../research/INTERVIEW-EXPERIENCES.md#e30)
 
 <a name="n111"></a>
 ### 2. What happens to an HTTP request as it moves down the TCP/IP stack?
@@ -802,7 +814,7 @@ If DNS succeeds but TLS fails, I’d check identity and trust before investigati
 
 No. Resolver caches and connection reuse can avoid one.
 
-*P0 · References:* Adapted report · [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [RFC 1034](https://datatracker.ietf.org/doc/html/rfc1034) · [RFC 9114](https://datatracker.ietf.org/doc/html/rfc9114) · [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110) · [E5](../research/INTERVIEW-EXPERIENCES.md#e5) · [E30](../research/INTERVIEW-EXPERIENCES.md#e30)
+*P0 · References:* Adapted report · [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035) · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [RFC 1034](https://datatracker.ietf.org/doc/html/rfc1034) · [RFC 9114](https://datatracker.ietf.org/doc/html/rfc9114) · [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110) · [E5](../research/INTERVIEW-EXPERIENCES.md#e5) · [E30](../research/INTERVIEW-EXPERIENCES.md#e30)
 
 <a name="n131"></a>
 ### 55. How would you explain the main HTTP methods to an interviewer?
@@ -828,7 +840,7 @@ HTTPS carries HTTP through a secured connection that authenticates the service a
 
 No. Logging and data retention require separate controls.
 
-*P0 · References:* Documentation-based · [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110) · [RFC 9112](https://datatracker.ietf.org/doc/html/rfc9112) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446)
+*P0 · References:* Documentation-based · [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110) · [RFC 9112](https://datatracker.ietf.org/doc/html/rfc9112) · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846)
 
 **Intermediate**
 
@@ -860,7 +872,7 @@ If one hostname fails behind a shared load balancer, I’d test with the expecte
 
 The server also authenticates a client certificate according to its policy.
 
-*P0 · References:* Documentation-based · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066) · [OpenSSL s_client](https://docs.openssl.org/3.0/man1/openssl-s_client/)
+*P0 · References:* Documentation-based · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066) · [OpenSSL s_client](https://docs.openssl.org/3.0/man1/openssl-s_client/)
 
 <a name="n226"></a>
 ### 59. How can several domain names share one IP and port?
@@ -940,7 +952,7 @@ SNI indicates which server name the client is trying to reach. ALPN advertises a
 
 Check what the application requires and whether fallback is supported. Some clients fail rather than falling back.
 
-*P1 · References:* Documentation-based · [RFC 7301](https://datatracker.ietf.org/doc/html/rfc7301) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [RFC 9113](https://datatracker.ietf.org/doc/html/rfc9113)
+*P1 · References:* Documentation-based · [RFC 7301](https://datatracker.ietf.org/doc/html/rfc7301) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066) · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [RFC 9113](https://datatracker.ietf.org/doc/html/rfc9113)
 
 <a name="n323"></a>
 ### 65. How would you operate mutual TLS during a client certificate rollover?
@@ -953,7 +965,7 @@ In mutual TLS the server requests and verifies a client certificate as well as p
 
 No. The application still maps that identity to permitted operations.
 
-*P1 · References:* Documentation-based · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [RFC 5280](https://datatracker.ietf.org/doc/html/rfc5280) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [ALB mTLS](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/mutual-authentication.html)
+*P1 · References:* Documentation-based · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [RFC 5280](https://datatracker.ietf.org/doc/html/rfc5280) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [ALB mTLS](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/mutual-authentication.html)
 
 <a name="n324"></a>
 ### 66. Why would you restrict TLS 1.3 early data for some API operations?
@@ -966,7 +978,7 @@ Early data can reduce delay on resumed connections, but replay is a protocol con
 
 No. A connection can resume without sending application data before the handshake completes.
 
-*P2 · References:* Documentation-based · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110)
+*P2 · References:* Documentation-based · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110)
 
 <a name="n330"></a>
 ### 67. Why can an HTTP dashboard show success while gRPC callers report failures?
@@ -1731,7 +1743,7 @@ Reviewed 2026-12-29. Links beside each question identify the applicable standard
 - [N3 · RFC 9293](https://datatracker.ietf.org/doc/html/rfc9293) · Transmission Control Protocol (TCP) — find `TIME-WAIT`
 - [N4 · RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035) · Domain names - implementation and specification — find `TTL`
 - [N5 · RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110) · HTTP Semantics — find `504`
-- [N6 · RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · The Transport Layer Security (TLS) Protocol Version 1.3 — find `handshake`
+- [N6 · RFC 8446 (historical)](https://datatracker.ietf.org/doc/html/rfc8446) · Obsoleted by [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) in July 2026 — find `handshake`
 - [N7 · RFC 4632](https://datatracker.ietf.org/doc/html/rfc4632) · Classless Inter-domain Routing (CIDR): The Internet Address Assignment and Aggregation Plan — find `prefix`
 - [N8 · RFC 1918](https://datatracker.ietf.org/doc/html/rfc1918) · Address Allocation for Private Internets — find `private`
 - [N9 · RFC 3022](https://datatracker.ietf.org/doc/html/rfc3022) · Traditional IP Network Address Translator (Traditional NAT) — find `NAPT`

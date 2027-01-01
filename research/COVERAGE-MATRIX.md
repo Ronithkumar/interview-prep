@@ -309,7 +309,7 @@ Expanded · **37 primary questions** including 8 scenarios. [Operational runbook
 
 ### 13. [Kubernetes](../interview-questions/kubernetes.md)
 
-Expanded · **101 primary questions** including 23 scenarios. [Operational runbooks](../cheatsheets/kubernetes.md) · [3 labs](../interview-questions/kubernetes-scenarios-and-tricky.md#labs).
+Expanded · **101 primary questions** including 23 scenarios. [Operational runbooks](../cheatsheets/kubernetes.md) · [4 labs](../interview-questions/kubernetes-scenarios-and-tricky.md#labs).
 
 | Study area | Questions |
 | --- | --- |
@@ -596,7 +596,7 @@ Expanded · **65 primary questions** including 17 scenarios. [Operational runboo
 
 ### 26. [Terraform](../interview-questions/terraform.md)
 
-Expanded · **74 primary questions** including 15 scenarios. [Operational runbooks](../cheatsheets/terraform.md) · [1 lab](../interview-questions/terraform-scenarios-and-tricky.md#labs).
+Expanded · **74 primary questions** including 15 scenarios. [Operational runbooks](../cheatsheets/terraform.md) · [2 labs](../interview-questions/terraform-scenarios-and-tricky.md#labs).
 
 | Study area | Questions |
 | --- | --- |

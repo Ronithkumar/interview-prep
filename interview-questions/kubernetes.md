@@ -6,6 +6,18 @@
 
 Use a named authorized namespace and check cluster context before every action. Interview answers describe practical reasoning, not a claim of prior production Kubernetes ownership. Read by topic and practice a sandbox before using an unfamiliar operation.
 
+## Follow a Service request
+
+```mermaid
+flowchart TD
+  A["Client"] --> B["Service name or address"]
+  B --> C["Service dataplane"]
+  C --> D["Eligible workload endpoint"]
+  D --> E["Container listener"]
+```
+
+This diagram shows the logical path, not a mandatory proxy implementation. The cluster dataplane uses Service backend information, often EndpointSlices, to route traffic. Verify the real endpoint and port.
+
 ## Topic guide
 
 [Quick revision](#quick-revision) · [References](#references)
@@ -607,9 +619,9 @@ A Service abstracts backend network destinations. An Ingress resource describes 
 
 **Follow-up — Will creating an Ingress object alone start a proxy?**
 
-No; it needs a suitable controller.
+No; it needs a suitable controller. The Ingress API is frozen but not removed. The separate community ingress-nginx controller retired in March 2026; choose a maintained controller or Gateway API implementation for new labs.
 
-*References:* P1 · Original on a reported topic · [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) · [service](https://kubernetes.io/docs/concepts/services-networking/service/) · [gateway](https://kubernetes.io/docs/concepts/services-networking/gateway/) · [E59](../research/INTERVIEW-EXPERIENCES.md#e59)
+*References:* P1 · Original on a reported topic · [Ingress NGINX retirement](https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/) · [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) · [service](https://kubernetes.io/docs/concepts/services-networking/service/) · [gateway](https://kubernetes.io/docs/concepts/services-networking/gateway/) · [E59](../research/INTERVIEW-EXPERIENCES.md#e59)
 
 <a name="kb221"></a>
 ### 44. How does NetworkPolicy restrict traffic?

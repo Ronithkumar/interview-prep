@@ -759,7 +759,7 @@ If the pinned request works while normal resolution fails, I’d compare the sel
 
 No. TLS negotiation occurs before the HTTP header is sent.
 
-*P0 · References:* Documentation-based · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [curl](https://curl.se/docs/manpage.html) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066)
+*P0 · References:* Documentation-based · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [curl](https://curl.se/docs/manpage.html) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066)
 
 <a name="n504"></a>
 ### 29. Does an empty dig +short result prove the name does not exist?
@@ -889,7 +889,7 @@ Monitor served certificates, chain validity and expiry from outside the terminat
 
 [Commands and interpretation](../cheatsheets/networking.md#case-n404)
 
-*P0 · References:* Original scenario · [OpenSSL s_client](https://docs.openssl.org/3.0/man1/openssl-s_client/) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446)
+*P0 · References:* Original scenario · [OpenSSL s_client](https://docs.openssl.org/3.0/man1/openssl-s_client/) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066) · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846)
 
 <a name="n406"></a>
 ### 36. Only one client sees 429 while others see 200. Is the service down?
@@ -1064,7 +1064,7 @@ Track both client and server chain rotations and schedule removal of retired tru
 
 [Commands and interpretation](../cheatsheets/networking.md#case-n425)
 
-*P1 · References:* Original scenario · [ALB mTLS](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/mutual-authentication.html) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [RFC 5280](https://datatracker.ietf.org/doc/html/rfc5280) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525)
+*P1 · References:* Original scenario · [ALB mTLS](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/mutual-authentication.html) · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [RFC 5280](https://datatracker.ietf.org/doc/html/rfc5280) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525)
 
 **Tricky questions**
 
@@ -1171,7 +1171,7 @@ Only api.example.test matches the single wildcard label under ordinary service i
 
 Yes, with appropriate additional explicit SAN entries and a suitable trust chain.
 
-*P0 · References:* Documentation-based · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [ALB certificates](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/https-listener-certificates.html)
+*P0 · References:* Documentation-based · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [ALB certificates](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/https-listener-certificates.html)
 
 <a name="topic-5"></a>
 ## 5. Gateway, reverse proxy, ALB and CDN
