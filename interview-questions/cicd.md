@@ -6,6 +6,19 @@
 
 Learn the delivery pipeline end to end, then focus on release decisions, secure execution and recovery. Tool-specific implementation follows in Jenkins and GitHub Actions.
 
+## Follow the artifact
+
+```mermaid
+flowchart TD
+  A["Commit and review"] --> B["Build once"]
+  B --> C["Automated tests and scanning"]
+  C --> D["Record immutable artifact"]
+  D --> E["Deploy to approved target"]
+  E --> F["Verify and monitor"]
+```
+
+The pipeline moves a verified immutable artifact through approved environments. Failed checks stop promotion; a rollback must respect data and configuration compatibility.
+
 ## Topic guide
 
 [Quick revision](#quick-revision) · [References](#references)

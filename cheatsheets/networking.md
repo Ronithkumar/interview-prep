@@ -292,7 +292,7 @@ timeout 8 openssl s_client -connect api.example.test:443 -servername api.example
 
 **Prevent** — Monitor served certificates, chain validity and expiry from outside the termination layer.
 
-[OpenSSL s_client](https://docs.openssl.org/3.0/man1/openssl-s_client/) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446)
+[OpenSSL s_client](https://docs.openssl.org/3.0/man1/openssl-s_client/) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525) · [RFC 6066](https://datatracker.ietf.org/doc/html/rfc6066) · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846)
 
 [Symptoms ↑](#symptoms)
 
@@ -956,7 +956,7 @@ openssl x509 -in client-public.pem -noout -subject -issuer -dates
 
 **Prevent** — Track both client and server chain rotations and schedule removal of retired trust.
 
-[ALB mTLS](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/mutual-authentication.html) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) · [RFC 5280](https://datatracker.ietf.org/doc/html/rfc5280) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525)
+[ALB mTLS](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/mutual-authentication.html) · [RFC 9846 (TLS 1.3)](https://datatracker.ietf.org/doc/html/rfc9846) · [RFC 5280](https://datatracker.ietf.org/doc/html/rfc5280) · [RFC 9525](https://datatracker.ietf.org/doc/html/rfc9525)
 
 [Symptoms ↑](#symptoms)
 

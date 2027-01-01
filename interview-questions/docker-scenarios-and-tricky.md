@@ -930,11 +930,11 @@ These are isolated fixture and lab designs, not production commands. No Docker o
 
 ### Lab 1. Loopback port publishing (not executed)
 
-build a small synthetic image and run a named container listening on a loopback-bound host port; compare EXPOSE metadata vs actual published mapping and test the expected client path. No externally exposed ports; pin a trusted base artifact and use unique fixture names. Check before cleanup: no user containers affected.
+Prerequisite: Docker Engine and a trusted pinned base image in a disposable context. Build a small synthetic image and run a named container listening on a loopback-bound host port; compare EXPOSE metadata vs actual published mapping and test the expected client path. No externally exposed ports; pin a trusted base artifact and use unique fixture names. Acceptance: the client succeeds on the expected loopback port and no other interface is published. Clean up only the named lab container and lab image after verifying ownership.
 
 ### Lab 2. Compose discovery and readiness (not executed)
 
-an API peer resolves a database fixture by service name, not a container IP; demonstrate readiness dependency separately from network lookup, then verify expected response after controlled recreation. No real DB data or secrets; no down -v outside the named disposable project.
+Prerequisite: local Docker Engine and Compose plugin, trusted pinned images and a unique project name. An API peer resolves a database fixture by service name, not a container IP; demonstrate readiness dependency separately from network lookup, then verify expected response after controlled recreation. Acceptance: service-name resolution works, the readiness dependency is distinguishable from DNS, and recreation restores the expected client response. Remove only the verified disposable project and its own data if intentionally created for the lab. No real DB data or secrets.
 
 ### Lab 3. Synthetic incident decisions (executed)
 

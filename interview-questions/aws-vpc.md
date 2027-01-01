@@ -6,6 +6,17 @@
 
 Read by AWS-specific topic. Generic network protocols and Linux commands belong in the Networking round. Answers describe design and troubleshooting reasoning, not claimed personal work experience.
 
+## Follow a public application request
+
+```mermaid
+flowchart TD
+  A["Approved internet client"] --> B["Public load balancer"]
+  B --> C["Private application target"]
+  C --> D["Private data dependency"]
+```
+
+A common design exposes only the load balancer. The private application responds through the load balancer; routes, security groups, NACLs and target health still determine reachability.
+
 ## Topic guide
 
 [Quick revision](#quick-revision) · [References](#references)

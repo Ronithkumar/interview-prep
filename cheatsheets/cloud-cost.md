@@ -34,7 +34,7 @@ Use approved read-only billing/inventory reports. Never make cost commitments, d
 
 **Prevent** — Add usage anomaly alert and routing review.
 
-[ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [nat gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html) · [manage ad](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
+[AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [NAT gateway pricing](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html) · [AWS Cost Anomaly Detection](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html)
 
 ## Case FC402
 
@@ -54,7 +54,7 @@ Use approved read-only billing/inventory reports. Never make cost commitments, d
 
 **Prevent** — Inventory ownership and scaling/coverage review.
 
-[ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html)
+[AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html)
 
 ## Case FC403
 
@@ -74,7 +74,7 @@ Use approved read-only billing/inventory reports. Never make cost commitments, d
 
 **Prevent** — Owner tagging, lifecycle reviews and documented deletion policy.
 
-[what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/)
+[AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/)
 
 ## Case FC404
 
@@ -94,7 +94,7 @@ Use approved read-only billing/inventory reports. Never make cost commitments, d
 
 **Prevent** — Review baseline stability before future commitments.
 
-[what is savings plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+[AWS Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html) · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
 
 ## Case FC405
 
@@ -114,7 +114,7 @@ Use approved read-only billing/inventory reports. Never make cost commitments, d
 
 **Prevent** — Review resource requests and cluster cost labels during deployment.
 
-[docs](https://opencost.io/docs/) · [what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+[docs](https://opencost.io/docs/) · [AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 
 ## Case FC406
 
@@ -134,7 +134,7 @@ Use approved read-only billing/inventory reports. Never make cost commitments, d
 
 **Prevent** — Plan campaign budgets and expected seasonal alerts.
 
-[budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [manage ad](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+[AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) · [AWS Cost Anomaly Detection](https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html) · [unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 
 ## Case FC407
 
@@ -154,7 +154,7 @@ Use approved read-only billing/inventory reports. Never make cost commitments, d
 
 **Prevent** — Model object count, class characteristics and restore tests before changes.
 
-[object lifecycle mgmt](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [ce what is](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
+[S3 object lifecycle management](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) · [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
 
 ## Case FC408
 
@@ -194,4 +194,4 @@ Use approved read-only billing/inventory reports. Never make cost commitments, d
 
 **Prevent** — Owner-approved scheduling and exceptions.
 
-[what is compute optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/) · [budgets managing costs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+[AWS Compute Optimizer](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html) · [framework](https://www.finops.org/framework/) · [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
